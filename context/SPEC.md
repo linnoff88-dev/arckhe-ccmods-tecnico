@@ -250,4 +250,4 @@ Um mod prêÂ³prio do Rafa: comando `/x` + faixa ou painel + estado em `$.sta
 ## PrêÂ³ximos passos (4.4 têÂ³pico 6, e landing)
 
 - Curso bêÂ¡sico de mods (v6) ê¢â¬â "em breve" (sem link atêÂ© existir).
-- `https://linnoff88-dev.github.io/ (hooks clêÂ¡ssicos), `https://linnoff88-dev.github.io/ (plugins de produêÂ§êÂ£o), `https://linnoff88-dev.github.io/ (trilha 4: guarda e painel), repos `https://github.com/linnoff88-dev/ARCKHê-mods` e `https://github.com/linnoff88-dev/claude-mods-starter-kit`.
+- `https://linnoff88-dev.github.io/arckhe-ccmods-tecnico/ (hooks clêÂ¡ssicos), `https://linnoff88-dev.github.io/arckhe-ccmods-tecnico/ (plugins de produêÂ§êÂ£o), `https://linnoff88-dev.github.io/arckhe-ccmods-tecnico/ (trilha 4: guarda e painel), repos `https://github.com/linnoff88-dev/ARCKHê-mods` e `https://github.com/linnoff88-dev/claude-mods-starter-kit`.

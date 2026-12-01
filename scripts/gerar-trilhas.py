@@ -189,23 +189,23 @@ def svg_hero(n):
     p = f't{n}a-'
     defs = (f'<defs>\n            <pattern id="{p}grid" width="28" height="28" patternUnits="userSpaceOnUse"><circle cx="1.2" cy="1.2" r="1.2" fill="{c1}" opacity="0.12"/></pattern>\n'
             f'            <filter id="{p}glow" x="-40%" y="-40%" width="180%" height="180%"><feGaussianBlur stdDeviation="1.8" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>\n'
-            f'            <marker id="{p}seta" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 0L10 5L0 10z" fill="#38bdf8"/></marker>\n          </defs>')
+            f'            <marker id="{p}seta" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 0L10 5L0 10z" fill="#697B93"/></marker>\n          </defs>')
     if n == 1:
         label = 'Uma pasta de mod aberta: plugin.json aponta para hooks.json, que aponta para o mêÂ³dulo. Do mêÂ³dulo sai a funêÂ§êÂ£o register(on, options), e dela trêÂªs hooks com a forma ($, e, next).'
         corpo = f'''<g font-family="Inter,sans-serif" font-size="11">
             <rect x="20" y="20" width="150" height="200" rx="10" fill="{cbg}" stroke="{c1}" stroke-width="1.8"/>
             <text x="34" y="42" fill="{c1}" font-weight="600">ê°Å¸âÂ meu-mod/</text>
-            <rect x="34" y="56" width="124" height="26" rx="6" fill="#0b1f2e" stroke="#38bdf8" stroke-width="1.5"/><text x="96" y="73" text-anchor="middle" fill="#bae6fd">plugin.json</text>
-            <rect x="34" y="104" width="124" height="26" rx="6" fill="#0b1f2e" stroke="#38bdf8" stroke-width="1.5"/><text x="96" y="121" text-anchor="middle" fill="#bae6fd">hooks.json</text>
+            <rect x="34" y="56" width="124" height="26" rx="6" fill="#0b1f2e" stroke="#697B93" stroke-width="1.5"/><text x="96" y="73" text-anchor="middle" fill="#bae6fd">plugin.json</text>
+            <rect x="34" y="104" width="124" height="26" rx="6" fill="#0b1f2e" stroke="#697B93" stroke-width="1.5"/><text x="96" y="121" text-anchor="middle" fill="#bae6fd">hooks.json</text>
             <g filter="url(#{p}glow)"><rect x="34" y="152" width="124" height="26" rx="6" fill="{cbg}" stroke="{c1}" stroke-width="2"/></g><text x="96" y="169" text-anchor="middle" fill="{c2}">starter.mjs</text>
-            <line x1="96" y1="82" x2="96" y2="102" stroke="#38bdf8" stroke-width="1.6" marker-end="url(#{p}seta)"/>
-            <line x1="96" y1="130" x2="96" y2="150" stroke="#38bdf8" stroke-width="1.6" marker-end="url(#{p}seta)"/>
+            <line x1="96" y1="82" x2="96" y2="102" stroke="#697B93" stroke-width="1.6" marker-end="url(#{p}seta)"/>
+            <line x1="96" y1="130" x2="96" y2="150" stroke="#697B93" stroke-width="1.6" marker-end="url(#{p}seta)"/>
             <text x="96" y="205" text-anchor="middle" fill="{c2}" font-size="10">trêÂªs arquivos</text>
             <line class="wf-flow" x1="158" y1="165" x2="206" y2="120" stroke="{c1}" stroke-width="2" marker-end="url(#{p}seta)"/>
             <rect x="208" y="98" width="156" height="34" rx="8" fill="{cbg}" stroke="{c1}" stroke-width="2"/><text x="286" y="120" text-anchor="middle" fill="{c1}" font-weight="600">register(on, options)</text>
-            <rect class="wf-a" x="200" y="30" width="54" height="26" rx="6" fill="#0b1f2e" stroke="#38bdf8" stroke-width="1.5"/><text x="227" y="47" text-anchor="middle" fill="#bae6fd">$</text>
-            <rect class="wf-a" x="260" y="30" width="54" height="26" rx="6" fill="#0b1f2e" stroke="#38bdf8" stroke-width="1.5"/><text x="287" y="47" text-anchor="middle" fill="#bae6fd">e</text>
-            <rect class="wf-a" x="320" y="30" width="54" height="26" rx="6" fill="#0b1f2e" stroke="#38bdf8" stroke-width="1.5"/><text x="347" y="47" text-anchor="middle" fill="#bae6fd">next</text>
+            <rect class="wf-a" x="200" y="30" width="54" height="26" rx="6" fill="#0b1f2e" stroke="#697B93" stroke-width="1.5"/><text x="227" y="47" text-anchor="middle" fill="#bae6fd">$</text>
+            <rect class="wf-a" x="260" y="30" width="54" height="26" rx="6" fill="#0b1f2e" stroke="#697B93" stroke-width="1.5"/><text x="287" y="47" text-anchor="middle" fill="#bae6fd">e</text>
+            <rect class="wf-a" x="320" y="30" width="54" height="26" rx="6" fill="#0b1f2e" stroke="#697B93" stroke-width="1.5"/><text x="347" y="47" text-anchor="middle" fill="#bae6fd">next</text>
             <line x1="286" y1="98" x2="286" y2="60" stroke="{c1}" stroke-width="1.6" marker-end="url(#{p}seta)"/>
             <rect x="208" y="160" width="156" height="60" rx="8" fill="none" stroke="{c1}" stroke-width="1.4" stroke-dasharray="4 3"/>
             <text x="286" y="182" text-anchor="middle" fill="{c2}">on('tool.call', ê¢â¬Â¦)</text>
@@ -216,15 +216,15 @@ def svg_hero(n):
         label = 'Um evento entra pela esquerda e atravessa a cadeia: plugin A observa e chama next, plugin B reescreve e chama next, e o engine responde no fim. Embaixo, o estado mora em $.state durante a sessêÂ£o e em $.store entre sessêÂµes.'
         corpo = f'''<g font-family="Inter,sans-serif" font-size="11" text-anchor="middle">
             <g filter="url(#{p}glow)"><circle cx="40" cy="70" r="24" fill="{cbg}" stroke="{c1}" stroke-width="2"/></g><text x="40" y="74" fill="{c1}" font-weight="600">evento</text>
-            <rect class="wf-a" x="88" y="50" width="76" height="40" rx="8" fill="#0b1f2e" stroke="#38bdf8" stroke-width="1.6"/><text x="126" y="68" fill="#bae6fd">plugin A</text><text x="126" y="83" fill="#7dd3fc" font-size="9">observa</text>
-            <rect class="wf-a" x="188" y="50" width="76" height="40" rx="8" fill="#0b1f2e" stroke="#38bdf8" stroke-width="1.6"/><text x="226" y="68" fill="#bae6fd">plugin B</text><text x="226" y="83" fill="#7dd3fc" font-size="9">reescreve</text>
+            <rect class="wf-a" x="88" y="50" width="76" height="40" rx="8" fill="#0b1f2e" stroke="#697B93" stroke-width="1.6"/><text x="126" y="68" fill="#bae6fd">plugin A</text><text x="126" y="83" fill="#7dd3fc" font-size="9">observa</text>
+            <rect class="wf-a" x="188" y="50" width="76" height="40" rx="8" fill="#0b1f2e" stroke="#697B93" stroke-width="1.6"/><text x="226" y="68" fill="#bae6fd">plugin B</text><text x="226" y="83" fill="#7dd3fc" font-size="9">reescreve</text>
             <rect x="288" y="50" width="76" height="40" rx="8" fill="{cbg}" stroke="{c1}" stroke-width="2"/><text x="326" y="68" fill="{c1}">engine</text><text x="326" y="83" fill="{c2}" font-size="9">responde</text>
             <line class="wf-flow" x1="64" y1="70" x2="86" y2="70" stroke="{c1}" stroke-width="2" marker-end="url(#{p}seta)"/>
             <line class="wf-flow" x1="164" y1="70" x2="186" y2="70" stroke="{c1}" stroke-width="2" marker-end="url(#{p}seta)"/>
             <line class="wf-flow" x1="264" y1="70" x2="286" y2="70" stroke="{c1}" stroke-width="2" marker-end="url(#{p}seta)"/>
             <text x="175" y="40" fill="{c2}" font-size="10">next(e) ê¢â â next(e) ê¢â â resultado</text>
             <rect x="40" y="130" width="140" height="44" rx="10" fill="{cbg}" stroke="{c1}" stroke-width="1.8"/><text x="110" y="150" fill="{c1}" font-weight="600">$.state</text><text x="110" y="165" fill="{c2}" font-size="10">vale na sessêÂ£o</text>
-            <rect x="200" y="130" width="140" height="44" rx="10" fill="#0b1f2e" stroke="#38bdf8" stroke-width="1.8"/><text x="270" y="150" fill="#bae6fd" font-weight="600">$.store</text><text x="270" y="165" fill="#7dd3fc" font-size="10">volta amanhêÂ£</text>
+            <rect x="200" y="130" width="140" height="44" rx="10" fill="#0b1f2e" stroke="#697B93" stroke-width="1.8"/><text x="270" y="150" fill="#bae6fd" font-weight="600">$.store</text><text x="270" y="165" fill="#7dd3fc" font-size="10">volta amanhêÂ£</text>
             <rect x="40" y="190" width="300" height="34" rx="8" fill="none" stroke="#f87171" stroke-width="1.4" stroke-dasharray="4 3"/><text x="190" y="211" fill="#fca5a5">variêÂ¡vel de mêÂ³dulo: some no reload</text>
           </g>'''
     elif n == 3:
@@ -238,7 +238,7 @@ def svg_hero(n):
             <text x="225" y="50" text-anchor="middle" fill="{c1}" font-weight="600">Pane</text>
             <rect x="196" y="64" width="58" height="18" rx="4" fill="none" stroke="{c2}" stroke-width="1.2"/><text x="225" y="77" text-anchor="middle" fill="{c2}" font-size="10">[ a ] abrir</text>
             <rect x="196" y="90" width="58" height="18" rx="4" fill="none" stroke="{c2}" stroke-width="1.2"/><text x="225" y="103" text-anchor="middle" fill="{c2}" font-size="10">[ x ] fechar</text>
-            <rect class="wf-a" x="28" y="144" width="236" height="26" rx="6" fill="#0b1f2e" stroke="#38bdf8" stroke-width="1.8"/><text x="146" y="161" text-anchor="middle" fill="#bae6fd">AbovePrompt êÂ· faixa de todos</text>
+            <rect class="wf-a" x="28" y="144" width="236" height="26" rx="6" fill="#0b1f2e" stroke="#697B93" stroke-width="1.8"/><text x="146" y="161" text-anchor="middle" fill="#bae6fd">AbovePrompt êÂ· faixa de todos</text>
             <rect x="28" y="180" width="236" height="30" rx="6" fill="#111827" stroke="#475569" stroke-width="1.2"/><text x="40" y="199" fill="#94a3b8">&gt; /meu-comando</text>
             <g text-anchor="middle" font-size="10">
               <rect x="294" y="30" width="72" height="34" rx="8" fill="{cbg}" stroke="{c1}" stroke-width="1.6"/><text x="330" y="51" fill="{c2}">terminal</text>
@@ -254,11 +254,11 @@ def svg_hero(n):
             <line class="wf-flow" x1="126" y1="60" x2="160" y2="60" stroke="#f87171" stroke-width="2" marker-end="url(#{p}seta)"/>
             <g filter="url(#{p}glow)"><path d="M190 22 L230 34 L230 66 Q230 92 190 104 Q150 92 150 66 L150 34 Z" fill="{cbg}" stroke="{c1}" stroke-width="2.2"/></g>
             <text x="190" y="62" fill="{c1}" font-weight="600">mod</text><text x="190" y="78" fill="{c2}" font-size="10">guarda</text>
-            <line x1="230" y1="60" x2="262" y2="60" stroke="#38bdf8" stroke-width="2" marker-end="url(#{p}seta)"/>
-            <rect class="wf-a" x="264" y="36" width="104" height="48" rx="8" fill="#0b1f2e" stroke="#38bdf8" stroke-width="1.8"/><text x="316" y="56" fill="#bae6fd">$.ui.ask </text><text x="316" y="72" fill="#7dd3fc" font-size="10">prosseguir?</text>
+            <line x1="230" y1="60" x2="262" y2="60" stroke="#697B93" stroke-width="2" marker-end="url(#{p}seta)"/>
+            <rect class="wf-a" x="264" y="36" width="104" height="48" rx="8" fill="#0b1f2e" stroke="#697B93" stroke-width="1.8"/><text x="316" y="56" fill="#bae6fd">$.ui.ask </text><text x="316" y="72" fill="#7dd3fc" font-size="10">prosseguir?</text>
             <rect x="20" y="150" width="104" height="40" rx="8" fill="{cbg}" stroke="{c1}" stroke-width="1.8"/><text x="72" y="168" fill="{c2}">validate</text><text x="72" y="182" fill="{c2}" font-size="10">ê¢Åâ passed</text>
             <rect x="140" y="150" width="104" height="40" rx="8" fill="{cbg}" stroke="{c1}" stroke-width="1.8"/><text x="192" y="168" fill="{c2}">test</text><text x="192" y="182" fill="{c2}" font-size="10">0 fail</text>
-            <rect x="260" y="150" width="104" height="40" rx="8" fill="#0b1f2e" stroke="#38bdf8" stroke-width="1.8"/><text x="312" y="168" fill="#bae6fd">marketplace</text><text x="312" y="182" fill="#7dd3fc" font-size="10">install</text>
+            <rect x="260" y="150" width="104" height="40" rx="8" fill="#0b1f2e" stroke="#697B93" stroke-width="1.8"/><text x="312" y="168" fill="#bae6fd">marketplace</text><text x="312" y="182" fill="#7dd3fc" font-size="10">install</text>
             <line x1="124" y1="170" x2="138" y2="170" stroke="{c1}" stroke-width="2" marker-end="url(#{p}seta)"/>
             <line x1="244" y1="170" x2="258" y2="170" stroke="{c1}" stroke-width="2" marker-end="url(#{p}seta)"/>
             <text x="190" y="220" fill="{c2}" font-size="10">controlar ê¢â â testar ê¢â â distribuir</text>

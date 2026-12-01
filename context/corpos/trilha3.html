@@ -1,3 +1,31 @@
+<style>
+/* === ARCKHÉ Responsive === */
+@media (max-width: 768px) {
+    body { font-size: 15px; }
+    .wrap, .container, .maxw { padding: 0 1rem; }
+    h1 { font-size: 1.8rem; }
+    h2 { font-size: 1.4rem; }
+    h3 { font-size: 1.2rem; }
+    .grid, .cols { grid-template-columns: 1fr; }
+    .nav, .menu { flex-wrap: wrap; }
+    .btn, .cta { width: 100%; text-align: center; }
+    .hero, .banner { padding: 2rem 1rem; }
+    table { display: block; overflow-x: auto; }
+    pre { font-size: 0.8rem; overflow-x: auto; }
+    img, video { max-width: 100%; height: auto; }
+}
+@media (max-width: 480px) {
+    body { font-size: 14px; }
+    h1 { font-size: 1.5rem; }
+    h2 { font-size: 1.2rem; }
+    .grid, .cols { grid-template-columns: 1fr; }
+    .btn, .cta { padding: 0.7rem 1rem; }
+}
+@media (min-width: 1200px) {
+    .wrap, .container { max-width: 1100px; margin: 0 auto; }
+}
+/* Viewport meta (se não existir) */
+</style>
 <!--TITLE: Trilha 3 êÂ· Telas e comandos -->
   <header class="bg-gradient-to-br from-purple-900/30 via-dark-800 to-dark-800 py-12 border-b border-dark-600" data-ARCKHê-track="3">
     <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 lg:grid lg:grid-cols-[1fr_380px] lg:gap-10 lg:items-center">
@@ -21,7 +49,7 @@
           <defs>
             <pattern id="t3a-grid" width="28" height="28" patternUnits="userSpaceOnUse"><circle cx="1.2" cy="1.2" r="1.2" fill="#c084fc" opacity="0.12"/></pattern>
             <filter id="t3a-glow" x="-40%" y="-40%" width="180%" height="180%"><feGaussianBlur stdDeviation="1.8" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
-            <marker id="t3a-seta" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 0L10 5L0 10z" fill="#38bdf8"/></marker>
+            <marker id="t3a-seta" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 0L10 5L0 10z" fill="#697B93"/></marker>
           </defs>
           <rect x="0" y="0" width="380" height="240" fill="url(#t3a-grid)"/>
           <g font-family="Inter,sans-serif" font-size="11">
@@ -33,7 +61,7 @@
             <text x="225" y="50" text-anchor="middle" fill="#c084fc" font-weight="600">Pane</text>
             <rect x="196" y="64" width="58" height="18" rx="4" fill="none" stroke="#e9d5ff" stroke-width="1.2"/><text x="225" y="77" text-anchor="middle" fill="#e9d5ff" font-size="10">[ a ] abrir</text>
             <rect x="196" y="90" width="58" height="18" rx="4" fill="none" stroke="#e9d5ff" stroke-width="1.2"/><text x="225" y="103" text-anchor="middle" fill="#e9d5ff" font-size="10">[ x ] fechar</text>
-            <rect class="wf-a" x="28" y="144" width="236" height="26" rx="6" fill="#0b1f2e" stroke="#38bdf8" stroke-width="1.8"/><text x="146" y="161" text-anchor="middle" fill="#bae6fd">AbovePrompt êÂ· faixa de todos</text>
+            <rect class="wf-a" x="28" y="144" width="236" height="26" rx="6" fill="#0b1f2e" stroke="#697B93" stroke-width="1.8"/><text x="146" y="161" text-anchor="middle" fill="#bae6fd">AbovePrompt êÂ· faixa de todos</text>
             <rect x="28" y="180" width="236" height="30" rx="6" fill="#111827" stroke="#475569" stroke-width="1.2"/><text x="40" y="199" fill="#94a3b8">&gt; /meu-comando</text>
             <g text-anchor="middle" font-size="10">
               <rect x="294" y="30" width="72" height="34" rx="8" fill="#1e1233" stroke="#c084fc" stroke-width="1.6"/><text x="330" y="51" fill="#e9d5ff">terminal</text>

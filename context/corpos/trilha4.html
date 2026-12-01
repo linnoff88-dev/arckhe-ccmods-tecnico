@@ -1,3 +1,31 @@
+<style>
+/* === ARCKHÉ Responsive === */
+@media (max-width: 768px) {
+    body { font-size: 15px; }
+    .wrap, .container, .maxw { padding: 0 1rem; }
+    h1 { font-size: 1.8rem; }
+    h2 { font-size: 1.4rem; }
+    h3 { font-size: 1.2rem; }
+    .grid, .cols { grid-template-columns: 1fr; }
+    .nav, .menu { flex-wrap: wrap; }
+    .btn, .cta { width: 100%; text-align: center; }
+    .hero, .banner { padding: 2rem 1rem; }
+    table { display: block; overflow-x: auto; }
+    pre { font-size: 0.8rem; overflow-x: auto; }
+    img, video { max-width: 100%; height: auto; }
+}
+@media (max-width: 480px) {
+    body { font-size: 14px; }
+    h1 { font-size: 1.5rem; }
+    h2 { font-size: 1.2rem; }
+    .grid, .cols { grid-template-columns: 1fr; }
+    .btn, .cta { padding: 0.7rem 1rem; }
+}
+@media (min-width: 1200px) {
+    .wrap, .container { max-width: 1100px; margin: 0 auto; }
+}
+/* Viewport meta (se não existir) */
+</style>
 <!--TITLE: Trilha 4 êÂ· Controlar e distribuir -->
   <header class="bg-gradient-to-br from-amber-900/30 via-dark-800 to-dark-800 py-12 border-b border-dark-600" data-ARCKHê-track="4">
     <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 lg:grid lg:grid-cols-[1fr_380px] lg:gap-10 lg:items-center">
@@ -19,24 +47,24 @@
       <div class="mt-8 lg:mt-0 rounded-2xl border border-amber-500/30 bg-dark-900/40 p-3 overflow-hidden">
         <svg viewBox="0 0 380 240" class="w-full h-auto" role="img" aria-label="Uma chamada de ferramenta perigosa chega a um escudo, que pergunta ao humano antes de deixar passar. Abaixo, a esteira de entrega: validate, test com zero falhas e marketplace.">
           <defs>
-            <pattern id="t4a-grid" width="28" height="28" patternUnits="userSpaceOnUse"><circle cx="1.2" cy="1.2" r="1.2" fill="#fbbf24" opacity="0.12"/></pattern>
+            <pattern id="t4a-grid" width="28" height="28" patternUnits="userSpaceOnUse"><circle cx="1.2" cy="1.2" r="1.2" fill="#AA85B1" opacity="0.12"/></pattern>
             <filter id="t4a-glow" x="-40%" y="-40%" width="180%" height="180%"><feGaussianBlur stdDeviation="1.8" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
-            <marker id="t4a-seta" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 0L10 5L0 10z" fill="#38bdf8"/></marker>
+            <marker id="t4a-seta" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 0L10 5L0 10z" fill="#697B93"/></marker>
           </defs>
           <rect x="0" y="0" width="380" height="240" fill="url(#t4a-grid)"/>
           <g font-family="Inter,sans-serif" font-size="11" text-anchor="middle">
             <rect x="16" y="40" width="110" height="40" rx="8" fill="#2a0f0f" stroke="#f87171" stroke-width="1.8"/><text x="71" y="58" fill="#fca5a5">tool.call</text><text x="71" y="72" fill="#fca5a5" font-size="10">rm -rf build</text>
             <line class="wf-flow" x1="126" y1="60" x2="160" y2="60" stroke="#f87171" stroke-width="2" marker-end="url(#t4a-seta)"/>
-            <g filter="url(#t4a-glow)"><path d="M190 22 L230 34 L230 66 Q230 92 190 104 Q150 92 150 66 L150 34 Z" fill="#2a1d06" stroke="#fbbf24" stroke-width="2.2"/></g>
-            <text x="190" y="62" fill="#fbbf24" font-weight="600">mod</text><text x="190" y="78" fill="#fde68a" font-size="10">guarda</text>
-            <line x1="230" y1="60" x2="262" y2="60" stroke="#38bdf8" stroke-width="2" marker-end="url(#t4a-seta)"/>
-            <rect class="wf-a" x="264" y="36" width="104" height="48" rx="8" fill="#0b1f2e" stroke="#38bdf8" stroke-width="1.8"/><text x="316" y="56" fill="#bae6fd">$.ui.ask </text><text x="316" y="72" fill="#7dd3fc" font-size="10">prosseguir?</text>
-            <rect x="20" y="150" width="104" height="40" rx="8" fill="#2a1d06" stroke="#fbbf24" stroke-width="1.8"/><text x="72" y="168" fill="#fde68a">validate</text><text x="72" y="182" fill="#fde68a" font-size="10">ê¢Åâ passed</text>
-            <rect x="140" y="150" width="104" height="40" rx="8" fill="#2a1d06" stroke="#fbbf24" stroke-width="1.8"/><text x="192" y="168" fill="#fde68a">test</text><text x="192" y="182" fill="#fde68a" font-size="10">0 fail</text>
-            <rect x="260" y="150" width="104" height="40" rx="8" fill="#0b1f2e" stroke="#38bdf8" stroke-width="1.8"/><text x="312" y="168" fill="#bae6fd">marketplace</text><text x="312" y="182" fill="#7dd3fc" font-size="10">install</text>
-            <line x1="124" y1="170" x2="138" y2="170" stroke="#fbbf24" stroke-width="2" marker-end="url(#t4a-seta)"/>
-            <line x1="244" y1="170" x2="258" y2="170" stroke="#fbbf24" stroke-width="2" marker-end="url(#t4a-seta)"/>
-            <text x="190" y="220" fill="#fde68a" font-size="10">controlar ê¢â â testar ê¢â â distribuir</text>
+            <g filter="url(#t4a-glow)"><path d="M190 22 L230 34 L230 66 Q230 92 190 104 Q150 92 150 66 L150 34 Z" fill="#2a1d06" stroke="#AA85B1" stroke-width="2.2"/></g>
+            <text x="190" y="62" fill="#AA85B1" font-weight="600">mod</text><text x="190" y="78" fill="#AA85B1" font-size="10">guarda</text>
+            <line x1="230" y1="60" x2="262" y2="60" stroke="#697B93" stroke-width="2" marker-end="url(#t4a-seta)"/>
+            <rect class="wf-a" x="264" y="36" width="104" height="48" rx="8" fill="#0b1f2e" stroke="#697B93" stroke-width="1.8"/><text x="316" y="56" fill="#bae6fd">$.ui.ask </text><text x="316" y="72" fill="#7dd3fc" font-size="10">prosseguir?</text>
+            <rect x="20" y="150" width="104" height="40" rx="8" fill="#2a1d06" stroke="#AA85B1" stroke-width="1.8"/><text x="72" y="168" fill="#AA85B1">validate</text><text x="72" y="182" fill="#AA85B1" font-size="10">ê¢Åâ passed</text>
+            <rect x="140" y="150" width="104" height="40" rx="8" fill="#2a1d06" stroke="#AA85B1" stroke-width="1.8"/><text x="192" y="168" fill="#AA85B1">test</text><text x="192" y="182" fill="#AA85B1" font-size="10">0 fail</text>
+            <rect x="260" y="150" width="104" height="40" rx="8" fill="#0b1f2e" stroke="#697B93" stroke-width="1.8"/><text x="312" y="168" fill="#bae6fd">marketplace</text><text x="312" y="182" fill="#7dd3fc" font-size="10">install</text>
+            <line x1="124" y1="170" x2="138" y2="170" stroke="#AA85B1" stroke-width="2" marker-end="url(#t4a-seta)"/>
+            <line x1="244" y1="170" x2="258" y2="170" stroke="#AA85B1" stroke-width="2" marker-end="url(#t4a-seta)"/>
+            <text x="190" y="220" fill="#AA85B1" font-size="10">controlar ê¢â â testar ê¢â â distribuir</text>
           </g>
         </svg>
       </div>

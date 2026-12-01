@@ -1,3 +1,31 @@
+<style>
+/* === ARCKHÉ Responsive === */
+@media (max-width: 768px) {
+    body { font-size: 15px; }
+    .wrap, .container, .maxw { padding: 0 1rem; }
+    h1 { font-size: 1.8rem; }
+    h2 { font-size: 1.4rem; }
+    h3 { font-size: 1.2rem; }
+    .grid, .cols { grid-template-columns: 1fr; }
+    .nav, .menu { flex-wrap: wrap; }
+    .btn, .cta { width: 100%; text-align: center; }
+    .hero, .banner { padding: 2rem 1rem; }
+    table { display: block; overflow-x: auto; }
+    pre { font-size: 0.8rem; overflow-x: auto; }
+    img, video { max-width: 100%; height: auto; }
+}
+@media (max-width: 480px) {
+    body { font-size: 14px; }
+    h1 { font-size: 1.5rem; }
+    h2 { font-size: 1.2rem; }
+    .grid, .cols { grid-template-columns: 1fr; }
+    .btn, .cta { padding: 0.7rem 1rem; }
+}
+@media (min-width: 1200px) {
+    .wrap, .container { max-width: 1100px; margin: 0 auto; }
+}
+/* Viewport meta (se não existir) */
+</style>
 <!--TITLE: Trilha 2 êÂ· Eventos e estado -->
   <header class="bg-gradient-to-br from-blue-900/30 via-dark-800 to-dark-800 py-12 border-b border-dark-600" data-ARCKHê-track="2">
     <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 lg:grid lg:grid-cols-[1fr_380px] lg:gap-10 lg:items-center">
@@ -21,20 +49,20 @@
           <defs>
             <pattern id="t2a-grid" width="28" height="28" patternUnits="userSpaceOnUse"><circle cx="1.2" cy="1.2" r="1.2" fill="#60a5fa" opacity="0.12"/></pattern>
             <filter id="t2a-glow" x="-40%" y="-40%" width="180%" height="180%"><feGaussianBlur stdDeviation="1.8" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
-            <marker id="t2a-seta" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 0L10 5L0 10z" fill="#38bdf8"/></marker>
+            <marker id="t2a-seta" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 0L10 5L0 10z" fill="#697B93"/></marker>
           </defs>
           <rect x="0" y="0" width="380" height="240" fill="url(#t2a-grid)"/>
           <g font-family="Inter,sans-serif" font-size="11" text-anchor="middle">
             <g filter="url(#t2a-glow)"><circle cx="40" cy="70" r="24" fill="#0f1b33" stroke="#60a5fa" stroke-width="2"/></g><text x="40" y="74" fill="#60a5fa" font-weight="600">evento</text>
-            <rect class="wf-a" x="88" y="50" width="76" height="40" rx="8" fill="#0b1f2e" stroke="#38bdf8" stroke-width="1.6"/><text x="126" y="68" fill="#bae6fd">plugin A</text><text x="126" y="83" fill="#7dd3fc" font-size="9">observa</text>
-            <rect class="wf-a" x="188" y="50" width="76" height="40" rx="8" fill="#0b1f2e" stroke="#38bdf8" stroke-width="1.6"/><text x="226" y="68" fill="#bae6fd">plugin B</text><text x="226" y="83" fill="#7dd3fc" font-size="9">reescreve</text>
+            <rect class="wf-a" x="88" y="50" width="76" height="40" rx="8" fill="#0b1f2e" stroke="#697B93" stroke-width="1.6"/><text x="126" y="68" fill="#bae6fd">plugin A</text><text x="126" y="83" fill="#7dd3fc" font-size="9">observa</text>
+            <rect class="wf-a" x="188" y="50" width="76" height="40" rx="8" fill="#0b1f2e" stroke="#697B93" stroke-width="1.6"/><text x="226" y="68" fill="#bae6fd">plugin B</text><text x="226" y="83" fill="#7dd3fc" font-size="9">reescreve</text>
             <rect x="288" y="50" width="76" height="40" rx="8" fill="#0f1b33" stroke="#60a5fa" stroke-width="2"/><text x="326" y="68" fill="#60a5fa">engine</text><text x="326" y="83" fill="#bfdbfe" font-size="9">responde</text>
             <line class="wf-flow" x1="64" y1="70" x2="86" y2="70" stroke="#60a5fa" stroke-width="2" marker-end="url(#t2a-seta)"/>
             <line class="wf-flow" x1="164" y1="70" x2="186" y2="70" stroke="#60a5fa" stroke-width="2" marker-end="url(#t2a-seta)"/>
             <line class="wf-flow" x1="264" y1="70" x2="286" y2="70" stroke="#60a5fa" stroke-width="2" marker-end="url(#t2a-seta)"/>
             <text x="175" y="40" fill="#bfdbfe" font-size="10">next(e) ê¢â â next(e) ê¢â â resultado</text>
             <rect x="40" y="130" width="140" height="44" rx="10" fill="#0f1b33" stroke="#60a5fa" stroke-width="1.8"/><text x="110" y="150" fill="#60a5fa" font-weight="600">$.state</text><text x="110" y="165" fill="#bfdbfe" font-size="10">vale na sessêÂ£o</text>
-            <rect x="200" y="130" width="140" height="44" rx="10" fill="#0b1f2e" stroke="#38bdf8" stroke-width="1.8"/><text x="270" y="150" fill="#bae6fd" font-weight="600">$.store</text><text x="270" y="165" fill="#7dd3fc" font-size="10">volta amanhêÂ£</text>
+            <rect x="200" y="130" width="140" height="44" rx="10" fill="#0b1f2e" stroke="#697B93" stroke-width="1.8"/><text x="270" y="150" fill="#bae6fd" font-weight="600">$.store</text><text x="270" y="165" fill="#7dd3fc" font-size="10">volta amanhêÂ£</text>
             <rect x="40" y="190" width="300" height="34" rx="8" fill="none" stroke="#f87171" stroke-width="1.4" stroke-dasharray="4 3"/><text x="190" y="211" fill="#fca5a5">variêÂ¡vel de mêÂ³dulo: some no reload</text>
           </g>
         </svg>

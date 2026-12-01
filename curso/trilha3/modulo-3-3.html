@@ -1,6 +1,7 @@
 <!DOCTYPE html>
 <html lang="pt-BR" class="dark">
 <head>
+<link rel="icon" href="/capa/favicon.ico" type="image/x-icon">
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <meta name="ARCKHê-course" content="ccmt">
@@ -57,7 +58,7 @@
   <script src="https://cdn.tailwindcss.com"></script>
   <script>
     tailwind.config = { darkMode: 'class', theme: { extend: { colors: {
-      primary: '#FACC15', dark: { 900: '#111827', 800: '#1f2937', 700: '#374151', 600: '#4b5563' } } } } }
+      primary: '#6C67BD', dark: { 900: '#111827', 800: '#1f2937', 700: '#374151', 600: '#4b5563' } } } } }
   </script>
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="../../assets/learn.css">
@@ -114,15 +115,15 @@
     html:not(.dark) .hover\:text-purple-400:hover { color: #7c3aed; }
     html:not(.dark) .hover\:bg-purple-500\/10:hover { background-color: rgba(124, 58, 237, 0.08); }
     html:not(.dark) .group:hover .group-hover\:text-purple-400 { color: #7c3aed; }
-    html:not(.dark) .text-amber-400 { color: #92400e; }
+    html:not(.dark) .text-amber-400 { color: #6C67BD; }
     html:not(.dark) .bg-amber-500\/20 { background-color: rgba(217, 119, 6, 0.12); }
     html:not(.dark) .bg-amber-500\/10 { background-color: rgba(217, 119, 6, 0.08); }
     html:not(.dark) .bg-amber-900\/20 { background-color: rgba(217, 119, 6, 0.07); }
     html:not(.dark) .border-amber-500\/30 { border-color: rgba(217, 119, 6, 0.25); }
     html:not(.dark) .hover\:bg-amber-500\/30:hover { background-color: rgba(217, 119, 6, 0.18); }
-    html:not(.dark) .hover\:text-amber-400:hover { color: #92400e; }
+    html:not(.dark) .hover\:text-amber-400:hover { color: #6C67BD; }
     html:not(.dark) .hover\:bg-amber-500\/10:hover { background-color: rgba(217, 119, 6, 0.08); }
-    html:not(.dark) .group:hover .group-hover\:text-amber-400 { color: #92400e; }
+    html:not(.dark) .group:hover .group-hover\:text-amber-400 { color: #6C67BD; }
     html:not(.dark) .text-teal-400 { color: #0d9488; }
     html:not(.dark) .bg-teal-500\/20 { background-color: rgba(13, 148, 136, 0.12); }
     html:not(.dark) .bg-teal-500\/10 { background-color: rgba(13, 148, 136, 0.08); }
@@ -135,17 +136,17 @@
 
     /* Light mode - remove gradientes e cores especiais */
     html:not(.dark) [class*="bg-gradient-to"] { background-image: none !important; }
-    html:not(.dark) .text-primary { color: #a16207; }
-    html:not(.dark) .bg-primary\/10 { background-color: rgba(161, 98, 7, 0.08); }
-    html:not(.dark) .border-primary\/40 { border-color: rgba(161, 98, 7, 0.25); }
+    html:not(.dark) .text-primary { color: #6C67BD; }
+    html:not(.dark) .bg-primary\/10 { background-color: rgba(108, 103, 189, 0.12); }
+    html:not(.dark) .border-primary\/40 { border-color: rgba(108, 103, 189, 0.35); }
     html:not(.dark) .border-primary\/30 { border-color: rgba(161, 98, 7, 0.22); }
-    html:not(.dark) .text-sky-400 { color: #0369a1; }
-    html:not(.dark) .text-yellow-400 { color: #a16207; }
+    html:not(.dark) .text-sky-400 { color: #697B93; }
+    html:not(.dark) .text-yellow-400 { color: #6C67BD; }
     html:not(.dark) .text-red-400 { color: #b91c1c; }
     html:not(.dark) .bg-red-900\/20 { background-color: rgba(185, 28, 28, 0.06); }
     html:not(.dark) .border-red-500\/30 { border-color: rgba(185, 28, 28, 0.25); }
-    html:not(.dark) .hover\:text-sky-300:hover { color: #0284c7; }
-    html:not(.dark) .hover\:text-yellow-300:hover { color: #854d0e; }
+    html:not(.dark) .hover\:text-sky-300:hover { color: #697B93; }
+    html:not(.dark) .hover\:text-yellow-300:hover { color: #6C67BD; }
 
     /* Light mode - nav */
     html:not(.dark) .bg-dark-900\/95 { background-color: rgba(255, 255, 255, 0.95); }
@@ -407,7 +408,7 @@ export const register: Register = on =&gt; {
           <defs>
             <pattern id="m33a-grid" width="32" height="32" patternUnits="userSpaceOnUse"><circle cx="1.3" cy="1.3" r="1.3" fill="#c084fc" opacity="0.10"/></pattern>
             <filter id="m33a-glow" x="-40%" y="-40%" width="180%" height="180%"><feGaussianBlur stdDeviation="1.8" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
-            <marker id="m33a-arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#38bdf8"/></marker>
+            <marker id="m33a-arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#697B93"/></marker>
           </defs>
           <rect x="0" y="0" width="800" height="240" fill="url(#m33a-grid)"/>
           <g font-family="Inter,sans-serif" font-size="12">
@@ -416,7 +417,7 @@ export const register: Register = on =&gt; {
             <rect x="35" y="170" width="230" height="26" rx="5" fill="#1f2937" stroke="#6b7280"/><text x="45" y="188" fill="#e5e7eb">&gt; _</text>
             <g filter="url(#m33a-glow)"><rect x="280" y="30" width="170" height="170" rx="8" fill="#1e1233" stroke="#c084fc" stroke-width="2"/></g>
             <text x="365" y="52" text-anchor="middle" fill="#c084fc" font-weight="600">placement: dock</text>
-            <line x1="292" y1="120" x2="438" y2="120" stroke="#38bdf8" stroke-width="2" marker-start="url(#m33a-arrow)" marker-end="url(#m33a-arrow)"/>
+            <line x1="292" y1="120" x2="438" y2="120" stroke="#697B93" stroke-width="2" marker-start="url(#m33a-arrow)" marker-end="url(#m33a-arrow)"/>
             <text x="365" y="110" text-anchor="middle" fill="#bae6fd" font-family="JetBrains Mono,monospace" font-size="11">bodyColumns</text>
             <text x="365" y="150" text-anchor="middle" fill="#e9d5ff" font-size="11">tela cheia, larga</text>
             <text x="240" y="228" text-anchor="middle" fill="#9ca3af">terminal em tela cheia</text>
@@ -424,7 +425,7 @@ export const register: Register = on =&gt; {
             <text x="505" y="45" fill="#9ca3af">conversa</text>
             <g filter="url(#m33a-glow)"><rect x="502" y="70" width="266" height="90" rx="8" fill="#1e1233" stroke="#c084fc" stroke-width="2"/></g>
             <text x="635" y="95" text-anchor="middle" fill="#c084fc" font-weight="600">placement: inline</text>
-            <line x1="514" y1="130" x2="756" y2="130" stroke="#38bdf8" stroke-width="2" marker-start="url(#m33a-arrow)" marker-end="url(#m33a-arrow)"/>
+            <line x1="514" y1="130" x2="756" y2="130" stroke="#697B93" stroke-width="2" marker-start="url(#m33a-arrow)" marker-end="url(#m33a-arrow)"/>
             <text x="635" y="122" text-anchor="middle" fill="#bae6fd" font-family="JetBrains Mono,monospace" font-size="11">bodyColumns</text>
             <rect x="502" y="170" width="266" height="26" rx="5" fill="#1f2937" stroke="#6b7280"/><text x="512" y="188" fill="#e5e7eb">&gt; _</text>
             <text x="635" y="228" text-anchor="middle" fill="#9ca3af">tela comum ou estreita</text>
@@ -631,23 +632,23 @@ export const register: Register = on =&gt; {
           <defs>
             <pattern id="m33b-grid" width="32" height="32" patternUnits="userSpaceOnUse"><circle cx="1.3" cy="1.3" r="1.3" fill="#c084fc" opacity="0.10"/></pattern>
             <filter id="m33b-glow" x="-40%" y="-40%" width="180%" height="180%"><feGaussianBlur stdDeviation="1.8" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
-            <marker id="m33b-arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#38bdf8"/></marker>
+            <marker id="m33b-arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#697B93"/></marker>
           </defs>
           <rect x="0" y="0" width="800" height="220" fill="url(#m33b-grid)"/>
           <g font-family="JetBrains Mono,monospace" font-size="12" text-anchor="middle">
             <rect x="20" y="20" width="140" height="40" rx="8" fill="#1f2937" stroke="#6b7280" stroke-width="1.5"/><text x="90" y="45" fill="#e5e7eb">plugin</text>
             <rect x="20" y="80" width="140" height="40" rx="8" fill="#1f2937" stroke="#6b7280" stroke-width="1.5"/><text x="90" y="105" fill="#e5e7eb">person</text>
-            <rect x="20" y="160" width="140" height="40" rx="8" fill="#1f2937" stroke="#f59e0b" stroke-width="1.5"/><text x="90" y="185" fill="#fde68a">unload</text>
-            <line class="wf-flow" x1="162" y1="40" x2="268" y2="72" stroke="#38bdf8" stroke-width="2" marker-end="url(#m33b-arrow)"/>
-            <line class="wf-flow" x1="162" y1="100" x2="268" y2="88" stroke="#38bdf8" stroke-width="2" marker-end="url(#m33b-arrow)"/>
+            <rect x="20" y="160" width="140" height="40" rx="8" fill="#1f2937" stroke="#6C67BD" stroke-width="1.5"/><text x="90" y="185" fill="#AA85B1">unload</text>
+            <line class="wf-flow" x1="162" y1="40" x2="268" y2="72" stroke="#697B93" stroke-width="2" marker-end="url(#m33b-arrow)"/>
+            <line class="wf-flow" x1="162" y1="100" x2="268" y2="88" stroke="#697B93" stroke-width="2" marker-end="url(#m33b-arrow)"/>
             <g filter="url(#m33b-glow)"><rect x="272" y="50" width="170" height="60" rx="12" fill="#1e1233" stroke="#c084fc" stroke-width="2"/></g>
             <text x="357" y="76" fill="#c084fc" font-weight="600">ui.close</text><text x="357" y="96" fill="#e9d5ff" font-size="11" font-family="Inter,sans-serif">hooks dos mods</text>
-            <line class="wf-flow" x1="444" y1="70" x2="568" y2="45" stroke="#38bdf8" stroke-width="2" marker-end="url(#m33b-arrow)"/>
+            <line class="wf-flow" x1="444" y1="70" x2="568" y2="45" stroke="#697B93" stroke-width="2" marker-end="url(#m33b-arrow)"/>
             <line x1="444" y1="92" x2="568" y2="115" stroke="#9ca3af" stroke-width="2" marker-end="url(#m33b-arrow)"/>
-            <rect class="wf-a" x="572" y="20" width="208" height="46" rx="10" fill="#0b1f2e" stroke="#38bdf8" stroke-width="2"/><text x="676" y="48" fill="#bae6fd">next(e): painel fecha</text>
+            <rect class="wf-a" x="572" y="20" width="208" height="46" rx="10" fill="#0b1f2e" stroke="#697B93" stroke-width="2"/><text x="676" y="48" fill="#bae6fd">next(e): painel fecha</text>
             <rect x="572" y="94" width="208" height="46" rx="10" fill="#1f2937" stroke="#6b7280" stroke-width="2"/><text x="676" y="122" fill="#e5e7eb">sem next: fica aberto</text>
-            <line x1="162" y1="180" x2="568" y2="180" stroke="#f59e0b" stroke-width="2" stroke-dasharray="5 4" marker-end="url(#m33b-arrow)"/>
-            <rect x="572" y="160" width="208" height="40" rx="10" fill="#2a1d06" stroke="#f59e0b" stroke-width="2"/><text x="676" y="185" fill="#fde68a">fecha sempre</text>
+            <line x1="162" y1="180" x2="568" y2="180" stroke="#6C67BD" stroke-width="2" stroke-dasharray="5 4" marker-end="url(#m33b-arrow)"/>
+            <rect x="572" y="160" width="208" height="40" rx="10" fill="#2a1d06" stroke="#6C67BD" stroke-width="2"/><text x="676" y="185" fill="#AA85B1">fecha sempre</text>
           </g>
         </svg>
       </div>

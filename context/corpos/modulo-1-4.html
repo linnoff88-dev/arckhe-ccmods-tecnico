@@ -1,3 +1,31 @@
+<style>
+/* === ARCKHÉ Responsive === */
+@media (max-width: 768px) {
+    body { font-size: 15px; }
+    .wrap, .container, .maxw { padding: 0 1rem; }
+    h1 { font-size: 1.8rem; }
+    h2 { font-size: 1.4rem; }
+    h3 { font-size: 1.2rem; }
+    .grid, .cols { grid-template-columns: 1fr; }
+    .nav, .menu { flex-wrap: wrap; }
+    .btn, .cta { width: 100%; text-align: center; }
+    .hero, .banner { padding: 2rem 1rem; }
+    table { display: block; overflow-x: auto; }
+    pre { font-size: 0.8rem; overflow-x: auto; }
+    img, video { max-width: 100%; height: auto; }
+}
+@media (max-width: 480px) {
+    body { font-size: 14px; }
+    h1 { font-size: 1.5rem; }
+    h2 { font-size: 1.2rem; }
+    .grid, .cols { grid-template-columns: 1fr; }
+    .btn, .cta { padding: 0.7rem 1rem; }
+}
+@media (min-width: 1200px) {
+    .wrap, .container { max-width: 1100px; margin: 0 auto; }
+}
+/* Viewport meta (se não existir) */
+</style>
 <!--TITLE: Seu primeiro mod: comando e contador -->
   <nav aria-label="Trilha de navegaêÂ§êÂ£o" class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-4">
     <div class="flex items-center space-x-2 text-sm text-neutral-400">
@@ -121,15 +149,15 @@ export function register(on) {
           <defs>
             <pattern id="m14a-grid" width="32" height="32" patternUnits="userSpaceOnUse"><circle cx="1.3" cy="1.3" r="1.3" fill="#34d399" opacity="0.10"/></pattern>
             <filter id="m14a-glow" x="-40%" y="-40%" width="180%" height="180%"><feGaussianBlur stdDeviation="1.8" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
-            <marker id="m14a-arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#38bdf8"/></marker>
+            <marker id="m14a-arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#697B93"/></marker>
           </defs>
           <rect x="0" y="0" width="800" height="220" fill="url(#m14a-grid)"/>
           <g font-family="Inter,sans-serif" font-size="12" text-anchor="middle">
             <rect x="20" y="70" width="140" height="56" rx="12" fill="#1f2937" stroke="#6b7280" stroke-width="2"/><text x="90" y="95" fill="#e5e7eb">Read chega</text><text x="90" y="113" fill="#9ca3af" font-size="11">matcher tool=Read</text>
-            <line class="wf-flow" x1="162" y1="98" x2="203" y2="98" stroke="#38bdf8" stroke-width="2" marker-end="url(#m14a-arrow)"/>
-            <rect class="wf-a" x="208" y="70" width="150" height="56" rx="12" fill="#0b1f2e" stroke="#38bdf8" stroke-width="2"/><text x="283" y="95" fill="#bae6fd" font-family="JetBrains Mono,monospace">await next(e)</text><text x="283" y="113" fill="#7dd3fc" font-size="11">a leitura acontece</text>
-            <line class="wf-flow" x1="360" y1="98" x2="401" y2="98" stroke="#38bdf8" stroke-width="2" marker-end="url(#m14a-arrow)"/>
-            <rect class="wf-a" x="406" y="70" width="150" height="56" rx="12" fill="#0b1f2e" stroke="#38bdf8" stroke-width="2"/><text x="481" y="95" fill="#bae6fd">result</text><text x="481" y="113" fill="#7dd3fc" font-size="11">isError? deny?</text>
+            <line class="wf-flow" x1="162" y1="98" x2="203" y2="98" stroke="#697B93" stroke-width="2" marker-end="url(#m14a-arrow)"/>
+            <rect class="wf-a" x="208" y="70" width="150" height="56" rx="12" fill="#0b1f2e" stroke="#697B93" stroke-width="2"/><text x="283" y="95" fill="#bae6fd" font-family="JetBrains Mono,monospace">await next(e)</text><text x="283" y="113" fill="#7dd3fc" font-size="11">a leitura acontece</text>
+            <line class="wf-flow" x1="360" y1="98" x2="401" y2="98" stroke="#697B93" stroke-width="2" marker-end="url(#m14a-arrow)"/>
+            <rect class="wf-a" x="406" y="70" width="150" height="56" rx="12" fill="#0b1f2e" stroke="#697B93" stroke-width="2"/><text x="481" y="95" fill="#bae6fd">result</text><text x="481" y="113" fill="#7dd3fc" font-size="11">isError? deny?</text>
             <line x1="558" y1="90" x2="600" y2="45" stroke="#34d399" stroke-width="2" marker-end="url(#m14a-arrow)"/>
             <line x1="558" y1="108" x2="600" y2="155" stroke="#6b7280" stroke-width="2" marker-end="url(#m14a-arrow)"/>
             <g filter="url(#m14a-glow)"><rect x="605" y="20" width="170" height="50" rx="12" fill="#0e2018" stroke="#34d399" stroke-width="2"/></g><text x="690" y="50" fill="#a7f3d0">deu certo: count += 1</text>
@@ -230,16 +258,16 @@ claude plugin test ../meu-contador</pre>
           <defs>
             <pattern id="m14b-grid" width="32" height="32" patternUnits="userSpaceOnUse"><circle cx="1.3" cy="1.3" r="1.3" fill="#34d399" opacity="0.10"/></pattern>
             <filter id="m14b-glow" x="-40%" y="-40%" width="180%" height="180%"><feGaussianBlur stdDeviation="1.8" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
-            <marker id="m14b-arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#38bdf8"/></marker>
+            <marker id="m14b-arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#697B93"/></marker>
           </defs>
           <rect x="0" y="0" width="800" height="210" fill="url(#m14b-grid)"/>
           <g font-family="Inter,sans-serif" font-size="12" text-anchor="middle">
             <rect x="20" y="30" width="150" height="50" rx="10" fill="#1f2937" stroke="#6b7280" stroke-width="2"/><text x="95" y="60" fill="#e5e7eb">carrega do zero</text>
-            <line class="wf-flow" x1="172" y1="55" x2="213" y2="55" stroke="#38bdf8" stroke-width="2" marker-end="url(#m14b-arrow)"/>
-            <rect class="wf-a" x="218" y="30" width="170" height="50" rx="10" fill="#0b1f2e" stroke="#38bdf8" stroke-width="2"/><text x="303" y="52" fill="#bae6fd" font-family="JetBrains Mono,monospace" font-size="11">session.start</text><text x="303" y="69" fill="#7dd3fc" font-size="11">registra /readcount</text>
-            <line class="wf-flow" x1="390" y1="55" x2="431" y2="55" stroke="#38bdf8" stroke-width="2" marker-end="url(#m14b-arrow)"/>
+            <line class="wf-flow" x1="172" y1="55" x2="213" y2="55" stroke="#697B93" stroke-width="2" marker-end="url(#m14b-arrow)"/>
+            <rect class="wf-a" x="218" y="30" width="170" height="50" rx="10" fill="#0b1f2e" stroke="#697B93" stroke-width="2"/><text x="303" y="52" fill="#bae6fd" font-family="JetBrains Mono,monospace" font-size="11">session.start</text><text x="303" y="69" fill="#7dd3fc" font-size="11">registra /readcount</text>
+            <line class="wf-flow" x1="390" y1="55" x2="431" y2="55" stroke="#697B93" stroke-width="2" marker-end="url(#m14b-arrow)"/>
             <g filter="url(#m14b-glow)"><rect x="436" y="30" width="170" height="50" rx="10" fill="#0e2018" stroke="#34d399" stroke-width="2"/></g><text x="521" y="52" fill="#34d399" font-family="JetBrains Mono,monospace" font-size="11">command.run</text><text x="521" y="69" fill="#a7f3d0" font-size="11">responde { text }</text>
-            <line class="wf-flow" x1="608" y1="55" x2="649" y2="55" stroke="#38bdf8" stroke-width="2" marker-end="url(#m14b-arrow)"/>
+            <line class="wf-flow" x1="608" y1="55" x2="649" y2="55" stroke="#697B93" stroke-width="2" marker-end="url(#m14b-arrow)"/>
             <rect x="654" y="30" width="126" height="50" rx="10" fill="#1f2937" stroke="#6b7280" stroke-width="2"/><text x="717" y="60" fill="#e5e7eb">count = 0</text>
             <rect x="218" y="120" width="388" height="50" rx="10" fill="#111827" stroke="#4b5563" stroke-width="1.5" stroke-dasharray="5 4"/>
             <text x="412" y="150" fill="#6b7280">turno ê¢â â modelo ê¢â â ferramenta Read</text>

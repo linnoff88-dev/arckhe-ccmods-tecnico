@@ -1,3 +1,31 @@
+<style>
+/* === ARCKHÉ Responsive === */
+@media (max-width: 768px) {
+    body { font-size: 15px; }
+    .wrap, .container, .maxw { padding: 0 1rem; }
+    h1 { font-size: 1.8rem; }
+    h2 { font-size: 1.4rem; }
+    h3 { font-size: 1.2rem; }
+    .grid, .cols { grid-template-columns: 1fr; }
+    .nav, .menu { flex-wrap: wrap; }
+    .btn, .cta { width: 100%; text-align: center; }
+    .hero, .banner { padding: 2rem 1rem; }
+    table { display: block; overflow-x: auto; }
+    pre { font-size: 0.8rem; overflow-x: auto; }
+    img, video { max-width: 100%; height: auto; }
+}
+@media (max-width: 480px) {
+    body { font-size: 14px; }
+    h1 { font-size: 1.5rem; }
+    h2 { font-size: 1.2rem; }
+    .grid, .cols { grid-template-columns: 1fr; }
+    .btn, .cta { padding: 0.7rem 1rem; }
+}
+@media (min-width: 1200px) {
+    .wrap, .container { max-width: 1100px; margin: 0 auto; }
+}
+/* Viewport meta (se não existir) */
+</style>
 <!--TITLE: Comandos, ferramentas e configuraêÂ§êÂ£o -->
   <nav aria-label="Trilha de navegaêÂ§êÂ£o" class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-4">
     <div class="flex items-center space-x-2 text-sm text-neutral-400">
@@ -87,17 +115,17 @@
           <defs>
             <pattern id="m34a-grid" width="32" height="32" patternUnits="userSpaceOnUse"><circle cx="1.3" cy="1.3" r="1.3" fill="#c084fc" opacity="0.10"/></pattern>
             <filter id="m34a-glow" x="-40%" y="-40%" width="180%" height="180%"><feGaussianBlur stdDeviation="1.8" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
-            <marker id="m34a-arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#38bdf8"/></marker>
+            <marker id="m34a-arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#697B93"/></marker>
           </defs>
           <rect x="0" y="0" width="800" height="230" fill="url(#m34a-grid)"/>
           <g font-family="Inter,sans-serif" font-size="12" text-anchor="middle">
             <rect x="20" y="80" width="130" height="56" rx="12" fill="#1f2937" stroke="#6b7280" stroke-width="2"/><text x="85" y="104" fill="#e5e7eb" font-family="JetBrains Mono,monospace">/recibo</text><text x="85" y="122" fill="#9ca3af" font-size="11">a pessoa digita</text>
-            <line class="wf-flow" x1="152" y1="108" x2="198" y2="108" stroke="#38bdf8" stroke-width="2" marker-end="url(#m34a-arrow)"/>
+            <line class="wf-flow" x1="152" y1="108" x2="198" y2="108" stroke="#697B93" stroke-width="2" marker-end="url(#m34a-arrow)"/>
             <g filter="url(#m34a-glow)"><rect x="202" y="72" width="190" height="72" rx="14" fill="#1e1233" stroke="#c084fc" stroke-width="2"/></g>
             <text x="297" y="100" fill="#c084fc" font-weight="600" font-family="JetBrains Mono,monospace">command.run</text><text x="297" y="122" fill="#e9d5ff" font-size="11">hook do mod responde</text>
-            <line class="wf-flow" x1="394" y1="96" x2="508" y2="58" stroke="#38bdf8" stroke-width="2" marker-end="url(#m34a-arrow)"/>
+            <line class="wf-flow" x1="394" y1="96" x2="508" y2="58" stroke="#697B93" stroke-width="2" marker-end="url(#m34a-arrow)"/>
             <line x1="394" y1="120" x2="508" y2="160" stroke="#9ca3af" stroke-width="2" marker-end="url(#m34a-arrow)"/>
-            <rect class="wf-a" x="512" y="25" width="268" height="62" rx="12" fill="#0b1f2e" stroke="#38bdf8" stroke-width="2"/><text x="646" y="51" fill="#bae6fd" font-family="JetBrains Mono,monospace">text</text><text x="646" y="71" fill="#7dd3fc" font-size="11">linha na conversa: pessoa e modelo leem</text>
+            <rect class="wf-a" x="512" y="25" width="268" height="62" rx="12" fill="#0b1f2e" stroke="#697B93" stroke-width="2"/><text x="646" y="51" fill="#bae6fd" font-family="JetBrains Mono,monospace">text</text><text x="646" y="71" fill="#7dd3fc" font-size="11">linha na conversa: pessoa e modelo leem</text>
             <rect x="512" y="130" width="268" height="62" rx="12" fill="#1f2937" stroke="#6b7280" stroke-width="2"/><text x="646" y="156" fill="#e5e7eb" font-family="JetBrains Mono,monospace">context</text><text x="646" y="176" fill="#9ca3af" font-size="11">nota escondida: sêÂ³ o modelo lêÂª</text>
             <text x="297" y="200" fill="#9ca3af" font-size="11">nenhuma chamada ao modelo</text>
           </g>
@@ -187,16 +215,16 @@ claude -p "/recibo" --plugin-dir mods/recibo-sessao</pre>
           <defs>
             <pattern id="m34b-grid" width="32" height="32" patternUnits="userSpaceOnUse"><circle cx="1.3" cy="1.3" r="1.3" fill="#c084fc" opacity="0.10"/></pattern>
             <filter id="m34b-glow" x="-40%" y="-40%" width="180%" height="180%"><feGaussianBlur stdDeviation="1.8" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
-            <marker id="m34b-arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#38bdf8"/></marker>
+            <marker id="m34b-arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#697B93"/></marker>
           </defs>
           <rect x="0" y="0" width="800" height="220" fill="url(#m34b-grid)"/>
           <g font-family="Inter,sans-serif" font-size="12" text-anchor="middle">
             <g filter="url(#m34b-glow)"><rect x="20" y="60" width="170" height="70" rx="12" fill="#1e1233" stroke="#c084fc" stroke-width="2"/></g>
             <text x="105" y="88" fill="#c084fc" font-weight="600">session.start</text><text x="105" y="108" fill="#e9d5ff" font-size="11" font-family="JetBrains Mono,monospace">tool.register</text>
-            <line class="wf-flow" x1="192" y1="95" x2="226" y2="95" stroke="#38bdf8" stroke-width="2" marker-end="url(#m34b-arrow)"/>
-            <rect class="wf-a" x="230" y="60" width="250" height="70" rx="12" fill="#0b1f2e" stroke="#38bdf8" stroke-width="2"/>
+            <line class="wf-flow" x1="192" y1="95" x2="226" y2="95" stroke="#697B93" stroke-width="2" marker-end="url(#m34b-arrow)"/>
+            <rect class="wf-a" x="230" y="60" width="250" height="70" rx="12" fill="#0b1f2e" stroke="#697B93" stroke-width="2"/>
             <text x="355" y="88" fill="#bae6fd">o modelo vêÂª</text><text x="355" y="108" fill="#7dd3fc" font-size="10" font-family="JetBrains Mono,monospace">mcp__meus-comandos__contar_linhas</text>
-            <line class="wf-flow" x1="482" y1="95" x2="516" y2="95" stroke="#38bdf8" stroke-width="2" marker-end="url(#m34b-arrow)"/>
+            <line class="wf-flow" x1="482" y1="95" x2="516" y2="95" stroke="#697B93" stroke-width="2" marker-end="url(#m34b-arrow)"/>
             <g filter="url(#m34b-glow)"><rect x="520" y="60" width="260" height="70" rx="12" fill="#1e1233" stroke="#c084fc" stroke-width="2"/></g>
             <text x="650" y="88" fill="#c084fc" font-weight="600" font-family="JetBrains Mono,monospace">tool.call (matcher)</text><text x="650" y="108" fill="#e9d5ff" font-size="11">o hook devolve { result }</text>
             <text x="105" y="160" fill="#9ca3af" font-size="11">1. declarar</text>

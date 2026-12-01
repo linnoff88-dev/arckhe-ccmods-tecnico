@@ -1,3 +1,31 @@
+<style>
+/* === ARCKHÉ Responsive === */
+@media (max-width: 768px) {
+    body { font-size: 15px; }
+    .wrap, .container, .maxw { padding: 0 1rem; }
+    h1 { font-size: 1.8rem; }
+    h2 { font-size: 1.4rem; }
+    h3 { font-size: 1.2rem; }
+    .grid, .cols { grid-template-columns: 1fr; }
+    .nav, .menu { flex-wrap: wrap; }
+    .btn, .cta { width: 100%; text-align: center; }
+    .hero, .banner { padding: 2rem 1rem; }
+    table { display: block; overflow-x: auto; }
+    pre { font-size: 0.8rem; overflow-x: auto; }
+    img, video { max-width: 100%; height: auto; }
+}
+@media (max-width: 480px) {
+    body { font-size: 14px; }
+    h1 { font-size: 1.5rem; }
+    h2 { font-size: 1.2rem; }
+    .grid, .cols { grid-template-columns: 1fr; }
+    .btn, .cta { padding: 0.7rem 1rem; }
+}
+@media (min-width: 1200px) {
+    .wrap, .container { max-width: 1100px; margin: 0 auto; }
+}
+/* Viewport meta (se não existir) */
+</style>
 <!--TITLE: Carregar, recarregar e instalar -->
   <nav aria-label="Trilha de navegaêÂ§êÂ£o" class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-4">
     <div class="flex items-center space-x-2 text-sm text-neutral-400">
@@ -94,20 +122,20 @@
           <defs>
             <pattern id="m13a-grid" width="32" height="32" patternUnits="userSpaceOnUse"><circle cx="1.3" cy="1.3" r="1.3" fill="#34d399" opacity="0.10"/></pattern>
             <filter id="m13a-glow" x="-40%" y="-40%" width="180%" height="180%"><feGaussianBlur stdDeviation="1.8" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
-            <marker id="m13a-arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#38bdf8"/></marker>
+            <marker id="m13a-arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#697B93"/></marker>
           </defs>
           <rect x="0" y="0" width="800" height="250" fill="url(#m13a-grid)"/>
           <g font-family="Inter,sans-serif" font-size="12">
             <text x="20" y="40" fill="#e5e7eb">vocêÂª salva no editor</text>
             <line x1="20" y1="70" x2="780" y2="70" stroke="#4b5563" stroke-width="2"/>
-            <circle cx="160" cy="70" r="8" fill="#38bdf8"/><text x="160" y="95" text-anchor="middle" fill="#7dd3fc" font-size="11">salvou</text>
-            <line class="wf-flow" x1="172" y1="70" x2="300" y2="70" stroke="#38bdf8" stroke-width="2" marker-end="url(#m13a-arrow)"/>
+            <circle cx="160" cy="70" r="8" fill="#697B93"/><text x="160" y="95" text-anchor="middle" fill="#7dd3fc" font-size="11">salvou</text>
+            <line class="wf-flow" x1="172" y1="70" x2="300" y2="70" stroke="#697B93" stroke-width="2" marker-end="url(#m13a-arrow)"/>
             <text x="236" y="58" text-anchor="middle" fill="#9ca3af" font-size="11">êÂ¼ s quieta</text>
             <g filter="url(#m13a-glow)"><circle cx="315" cy="70" r="10" fill="#34d399"/></g><text x="315" y="95" text-anchor="middle" fill="#a7f3d0" font-size="11">recarrega</text>
             <text x="20" y="145" fill="#e5e7eb">o Claude salva durante o turno</text>
-            <rect x="120" y="160" width="420" height="28" rx="6" fill="#0b1f2e" stroke="#38bdf8" stroke-width="1.5"/><text x="330" y="179" text-anchor="middle" fill="#7dd3fc" font-size="11">turno em andamento</text>
-            <circle cx="200" cy="174" r="6" fill="#38bdf8"/><circle cx="300" cy="174" r="6" fill="#38bdf8"/><circle cx="420" cy="174" r="6" fill="#38bdf8"/>
-            <line class="wf-flow" x1="542" y1="174" x2="590" y2="174" stroke="#38bdf8" stroke-width="2" marker-end="url(#m13a-arrow)"/>
+            <rect x="120" y="160" width="420" height="28" rx="6" fill="#0b1f2e" stroke="#697B93" stroke-width="1.5"/><text x="330" y="179" text-anchor="middle" fill="#7dd3fc" font-size="11">turno em andamento</text>
+            <circle cx="200" cy="174" r="6" fill="#697B93"/><circle cx="300" cy="174" r="6" fill="#697B93"/><circle cx="420" cy="174" r="6" fill="#697B93"/>
+            <line class="wf-flow" x1="542" y1="174" x2="590" y2="174" stroke="#697B93" stroke-width="2" marker-end="url(#m13a-arrow)"/>
             <g filter="url(#m13a-glow)"><circle cx="605" cy="174" r="10" fill="#34d399"/></g><text x="605" y="205" text-anchor="middle" fill="#a7f3d0" font-size="11">recarrega uma vez</text>
           </g>
           <text x="400" y="238" text-anchor="middle" fill="#9ca3af" font-family="Inter,sans-serif" font-size="12">verde = register roda de novo, num ambiente novo</text>
@@ -228,24 +256,24 @@ claude plugin list</pre>
           <defs>
             <pattern id="m13b-grid" width="32" height="32" patternUnits="userSpaceOnUse"><circle cx="1.3" cy="1.3" r="1.3" fill="#34d399" opacity="0.10"/></pattern>
             <filter id="m13b-glow" x="-40%" y="-40%" width="180%" height="180%"><feGaussianBlur stdDeviation="1.8" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
-            <marker id="m13b-arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#38bdf8"/></marker>
+            <marker id="m13b-arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#697B93"/></marker>
           </defs>
           <rect x="0" y="0" width="800" height="250" fill="url(#m13b-grid)"/>
           <g font-family="Inter,sans-serif" font-size="12" text-anchor="middle">
             <text x="20" y="30" text-anchor="start" fill="#34d399" font-weight="600">marketplace de pasta</text>
             <rect x="20" y="45" width="170" height="50" rx="10" fill="#1f2937" stroke="#6b7280" stroke-width="2"/><text x="105" y="75" fill="#e5e7eb">edita a pasta</text>
-            <line class="wf-flow" x1="192" y1="70" x2="253" y2="70" stroke="#38bdf8" stroke-width="2" marker-end="url(#m13b-arrow)"/>
-            <rect class="wf-a" x="258" y="45" width="170" height="50" rx="10" fill="#0b1f2e" stroke="#38bdf8" stroke-width="2"/><text x="343" y="75" fill="#bae6fd" font-family="JetBrains Mono,monospace">/reload-plugins</text>
-            <line class="wf-flow" x1="430" y1="70" x2="491" y2="70" stroke="#38bdf8" stroke-width="2" marker-end="url(#m13b-arrow)"/>
+            <line class="wf-flow" x1="192" y1="70" x2="253" y2="70" stroke="#697B93" stroke-width="2" marker-end="url(#m13b-arrow)"/>
+            <rect class="wf-a" x="258" y="45" width="170" height="50" rx="10" fill="#0b1f2e" stroke="#697B93" stroke-width="2"/><text x="343" y="75" fill="#bae6fd" font-family="JetBrains Mono,monospace">/reload-plugins</text>
+            <line class="wf-flow" x1="430" y1="70" x2="491" y2="70" stroke="#697B93" stroke-width="2" marker-end="url(#m13b-arrow)"/>
             <g filter="url(#m13b-glow)"><rect x="496" y="45" width="170" height="50" rx="10" fill="#0e2018" stroke="#34d399" stroke-width="2"/></g><text x="581" y="75" fill="#a7f3d0">sessêÂ£o lêÂª a pasta</text>
-            <text x="20" y="140" text-anchor="start" fill="#fbbf24" font-weight="600">marketplace de repositêÂ³rio</text>
+            <text x="20" y="140" text-anchor="start" fill="#AA85B1" font-weight="600">marketplace de repositêÂ³rio</text>
             <rect x="20" y="155" width="140" height="50" rx="10" fill="#1f2937" stroke="#6b7280" stroke-width="2"/><text x="90" y="185" fill="#e5e7eb">versêÂ£o nova</text>
-            <line class="wf-flow" x1="162" y1="180" x2="203" y2="180" stroke="#38bdf8" stroke-width="2" marker-end="url(#m13b-arrow)"/>
-            <rect class="wf-a" x="208" y="155" width="180" height="50" rx="10" fill="#0b1f2e" stroke="#38bdf8" stroke-width="2"/><text x="298" y="185" fill="#bae6fd" font-family="JetBrains Mono,monospace" font-size="11">claude plugin update</text>
-            <line class="wf-flow" x1="390" y1="180" x2="431" y2="180" stroke="#38bdf8" stroke-width="2" marker-end="url(#m13b-arrow)"/>
-            <rect class="wf-a" x="436" y="155" width="150" height="50" rx="10" fill="#0b1f2e" stroke="#38bdf8" stroke-width="2"/><text x="511" y="185" fill="#bae6fd" font-family="JetBrains Mono,monospace" font-size="11">/reload-plugins</text>
-            <line class="wf-flow" x1="588" y1="180" x2="629" y2="180" stroke="#38bdf8" stroke-width="2" marker-end="url(#m13b-arrow)"/>
-            <rect x="634" y="155" width="150" height="50" rx="10" fill="#2a1d06" stroke="#fbbf24" stroke-width="2"/><text x="709" y="185" fill="#fde68a">nova cêÂ³pia</text>
+            <line class="wf-flow" x1="162" y1="180" x2="203" y2="180" stroke="#697B93" stroke-width="2" marker-end="url(#m13b-arrow)"/>
+            <rect class="wf-a" x="208" y="155" width="180" height="50" rx="10" fill="#0b1f2e" stroke="#697B93" stroke-width="2"/><text x="298" y="185" fill="#bae6fd" font-family="JetBrains Mono,monospace" font-size="11">claude plugin update</text>
+            <line class="wf-flow" x1="390" y1="180" x2="431" y2="180" stroke="#697B93" stroke-width="2" marker-end="url(#m13b-arrow)"/>
+            <rect class="wf-a" x="436" y="155" width="150" height="50" rx="10" fill="#0b1f2e" stroke="#697B93" stroke-width="2"/><text x="511" y="185" fill="#bae6fd" font-family="JetBrains Mono,monospace" font-size="11">/reload-plugins</text>
+            <line class="wf-flow" x1="588" y1="180" x2="629" y2="180" stroke="#697B93" stroke-width="2" marker-end="url(#m13b-arrow)"/>
+            <rect x="634" y="155" width="150" height="50" rx="10" fill="#2a1d06" stroke="#AA85B1" stroke-width="2"/><text x="709" y="185" fill="#AA85B1">nova cêÂ³pia</text>
           </g>
           <text x="400" y="238" text-anchor="middle" fill="#9ca3af" font-family="Inter,sans-serif" font-size="12">editar a cêÂ³pia de trabalho nêÂ£o muda um plugin instalado de repositêÂ³rio</text>
         </svg>

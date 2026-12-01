@@ -1,3 +1,31 @@
+<style>
+/* === ARCKHÉ Responsive === */
+@media (max-width: 768px) {
+    body { font-size: 15px; }
+    .wrap, .container, .maxw { padding: 0 1rem; }
+    h1 { font-size: 1.8rem; }
+    h2 { font-size: 1.4rem; }
+    h3 { font-size: 1.2rem; }
+    .grid, .cols { grid-template-columns: 1fr; }
+    .nav, .menu { flex-wrap: wrap; }
+    .btn, .cta { width: 100%; text-align: center; }
+    .hero, .banner { padding: 2rem 1rem; }
+    table { display: block; overflow-x: auto; }
+    pre { font-size: 0.8rem; overflow-x: auto; }
+    img, video { max-width: 100%; height: auto; }
+}
+@media (max-width: 480px) {
+    body { font-size: 14px; }
+    h1 { font-size: 1.5rem; }
+    h2 { font-size: 1.2rem; }
+    .grid, .cols { grid-template-columns: 1fr; }
+    .btn, .cta { padding: 0.7rem 1rem; }
+}
+@media (min-width: 1200px) {
+    .wrap, .container { max-width: 1100px; margin: 0 auto; }
+}
+/* Viewport meta (se não existir) */
+</style>
 <!--TITLE: Mods do Claude Code ê¢â¬â o curso têÂ©cnico | ARCKHê AI -->
   <!-- HERO -->
   <header class="bg-gradient-to-br from-emerald-900/20 via-dark-800 to-dark-900 border-b border-dark-600">
@@ -19,7 +47,7 @@
       <div class="mt-10 lg:mt-0 rounded-2xl border border-primary/30 bg-dark-900/40 p-3 overflow-hidden">
         <svg viewBox="0 0 460 340" class="w-full h-auto" role="img" aria-label="No centro, um mod: a funêÂ§êÂ£o register ligando hooks. êâ¬ esquerda, trêÂªs eventos chegam a ele: tool.call, command.run e ui.render. êâ¬ direita, o que o mod faz: decide numa ferramenta, responde um comando sem modelo e desenha uma faixa ou painel. Embaixo, a esteira de entrega: validate, test e marketplace.">
           <defs>
-            <pattern id="lp-grid" width="30" height="30" patternUnits="userSpaceOnUse"><circle cx="1.3" cy="1.3" r="1.3" fill="#FACC15" opacity="0.10"/></pattern>
+            <pattern id="lp-grid" width="30" height="30" patternUnits="userSpaceOnUse"><circle cx="1.3" cy="1.3" r="1.3" fill="#6C67BD" opacity="0.10"/></pattern>
             <filter id="lp-glow" x="-40%" y="-40%" width="180%" height="180%"><feGaussianBlur stdDeviation="1.8" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
           </defs>
           <rect x="0" y="0" width="460" height="340" fill="url(#lp-grid)"/>
@@ -30,21 +58,21 @@
             <line class="wf-flow" x1="136" y1="67" x2="176" y2="110" stroke="#34d399" stroke-width="2"/>
             <line class="wf-flow" x1="136" y1="127" x2="176" y2="127" stroke="#60a5fa" stroke-width="2"/>
             <line class="wf-flow" x1="136" y1="187" x2="176" y2="145" stroke="#c084fc" stroke-width="2"/>
-            <g filter="url(#lp-glow)"><rect x="176" y="90" width="120" height="74" rx="16" fill="#1f1a07" stroke="#FACC15" stroke-width="2"/></g>
-            <text x="236" y="122" fill="#FACC15" font-weight="600" font-size="14">seu mod</text>
-            <text x="236" y="142" fill="#fde68a" font-size="11">register(on, options)</text>
-            <line class="wf-flow" x1="296" y1="110" x2="330" y2="67" stroke="#38bdf8" stroke-width="2"/>
-            <rect class="wf-a" x="324" y="50" width="122" height="34" rx="8" fill="#0b1f2e" stroke="#38bdf8" stroke-width="1.8"/><text x="385" y="72" fill="#bae6fd">ê°Å¸âºÂ¡ê¯Â¸Â decide</text>
-            <line class="wf-flow" x1="296" y1="127" x2="324" y2="127" stroke="#38bdf8" stroke-width="2"/>
-            <rect class="wf-a" x="324" y="110" width="122" height="34" rx="8" fill="#0b1f2e" stroke="#38bdf8" stroke-width="1.8"/><text x="385" y="132" fill="#bae6fd">ê¢ÅÂ¨ê¯Â¸Â /comando</text>
-            <line class="wf-flow" x1="296" y1="145" x2="330" y2="187" stroke="#38bdf8" stroke-width="2"/>
-            <rect class="wf-a" x="324" y="170" width="122" height="34" rx="8" fill="#0b1f2e" stroke="#38bdf8" stroke-width="1.8"/><text x="385" y="192" fill="#bae6fd">ê°Å¸ÂªÅ¸ faixa êÂ· painel</text>
-            <rect x="40" y="262" width="110" height="34" rx="10" fill="#2a1d06" stroke="#fbbf24" stroke-width="1.8"/><text x="95" y="284" fill="#fde68a">validate ê¢Åâ</text>
-            <rect x="175" y="262" width="110" height="34" rx="10" fill="#2a1d06" stroke="#fbbf24" stroke-width="1.8"/><text x="230" y="284" fill="#fde68a">test 0 fail</text>
-            <rect x="310" y="262" width="110" height="34" rx="10" fill="#2a1d06" stroke="#fbbf24" stroke-width="1.8"/><text x="365" y="284" fill="#fde68a">marketplace</text>
-            <line x1="150" y1="279" x2="175" y2="279" stroke="#fbbf24" stroke-width="2"/>
-            <line x1="285" y1="279" x2="310" y2="279" stroke="#fbbf24" stroke-width="2"/>
-            <line x1="236" y1="164" x2="236" y2="258" stroke="#FACC15" stroke-width="1.6" stroke-dasharray="4 3"/>
+            <g filter="url(#lp-glow)"><rect x="176" y="90" width="120" height="74" rx="16" fill="#1f1a07" stroke="#6C67BD" stroke-width="2"/></g>
+            <text x="236" y="122" fill="#6C67BD" font-weight="600" font-size="14">seu mod</text>
+            <text x="236" y="142" fill="#AA85B1" font-size="11">register(on, options)</text>
+            <line class="wf-flow" x1="296" y1="110" x2="330" y2="67" stroke="#697B93" stroke-width="2"/>
+            <rect class="wf-a" x="324" y="50" width="122" height="34" rx="8" fill="#0b1f2e" stroke="#697B93" stroke-width="1.8"/><text x="385" y="72" fill="#bae6fd">ê°Å¸âºÂ¡ê¯Â¸Â decide</text>
+            <line class="wf-flow" x1="296" y1="127" x2="324" y2="127" stroke="#697B93" stroke-width="2"/>
+            <rect class="wf-a" x="324" y="110" width="122" height="34" rx="8" fill="#0b1f2e" stroke="#697B93" stroke-width="1.8"/><text x="385" y="132" fill="#bae6fd">ê¢ÅÂ¨ê¯Â¸Â /comando</text>
+            <line class="wf-flow" x1="296" y1="145" x2="330" y2="187" stroke="#697B93" stroke-width="2"/>
+            <rect class="wf-a" x="324" y="170" width="122" height="34" rx="8" fill="#0b1f2e" stroke="#697B93" stroke-width="1.8"/><text x="385" y="192" fill="#bae6fd">ê°Å¸ÂªÅ¸ faixa êÂ· painel</text>
+            <rect x="40" y="262" width="110" height="34" rx="10" fill="#2a1d06" stroke="#AA85B1" stroke-width="1.8"/><text x="95" y="284" fill="#AA85B1">validate ê¢Åâ</text>
+            <rect x="175" y="262" width="110" height="34" rx="10" fill="#2a1d06" stroke="#AA85B1" stroke-width="1.8"/><text x="230" y="284" fill="#AA85B1">test 0 fail</text>
+            <rect x="310" y="262" width="110" height="34" rx="10" fill="#2a1d06" stroke="#AA85B1" stroke-width="1.8"/><text x="365" y="284" fill="#AA85B1">marketplace</text>
+            <line x1="150" y1="279" x2="175" y2="279" stroke="#AA85B1" stroke-width="2"/>
+            <line x1="285" y1="279" x2="310" y2="279" stroke="#AA85B1" stroke-width="2"/>
+            <line x1="236" y1="164" x2="236" y2="258" stroke="#6C67BD" stroke-width="1.6" stroke-dasharray="4 3"/>
           </g>
         </svg>
       </div>
@@ -166,9 +194,9 @@
     <section class="mb-16">
       <h2 class="text-2xl font-bold mb-6">Depois do curso</h2>
       <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4">
-        <a href="https://linnoff88-dev.github.io/ target="_blank" class="bg-dark-800 rounded-xl p-5 border border-dark-600 hover:border-primary/30 transition-all"><div class="font-semibold mb-1">ê°Å¸ÂªÂ cchooks</div><p class="text-xs text-neutral-400">Os hooks clêÂ¡ssicos do <code>settings.json</code>, a fundo.</p></a>
-        <a href="https://linnoff88-dev.github.io/ target="_blank" class="bg-dark-800 rounded-xl p-5 border border-dark-600 hover:border-primary/30 transition-all"><div class="font-semibold mb-1">ê°Å¸ÂÂ­ MakeClaudeX</div><p class="text-xs text-neutral-400">Plugins de produêÂ§êÂ£o para o Claude Code.</p></a>
-        <a href="https://linnoff88-dev.github.io/ target="_blank" class="bg-dark-800 rounded-xl p-5 border border-dark-600 hover:border-primary/30 transition-all"><div class="font-semibold mb-1">ê°Å¸Â§Â­ curso-agent-runtime</div><p class="text-xs text-neutral-400">Trilha 4: guarda e painel para agentes que usam ferramentas.</p></a>
+        <a href="https://linnoff88-dev.github.io/arckhe-ccmods-tecnico/ target="_blank" class="bg-dark-800 rounded-xl p-5 border border-dark-600 hover:border-primary/30 transition-all"><div class="font-semibold mb-1">ê°Å¸ÂªÂ cchooks</div><p class="text-xs text-neutral-400">Os hooks clêÂ¡ssicos do <code>settings.json</code>, a fundo.</p></a>
+        <a href="https://linnoff88-dev.github.io/arckhe-ccmods-tecnico/ target="_blank" class="bg-dark-800 rounded-xl p-5 border border-dark-600 hover:border-primary/30 transition-all"><div class="font-semibold mb-1">ê°Å¸ÂÂ­ MakeClaudeX</div><p class="text-xs text-neutral-400">Plugins de produêÂ§êÂ£o para o Claude Code.</p></a>
+        <a href="https://linnoff88-dev.github.io/arckhe-ccmods-tecnico/ target="_blank" class="bg-dark-800 rounded-xl p-5 border border-dark-600 hover:border-primary/30 transition-all"><div class="font-semibold mb-1">ê°Å¸Â§Â­ curso-agent-runtime</div><p class="text-xs text-neutral-400">Trilha 4: guarda e painel para agentes que usam ferramentas.</p></a>
         <div class="bg-dark-800 rounded-xl p-5 border border-dark-600 opacity-80"><div class="font-semibold mb-1">ê°Å¸ÅÂ± Curso bêÂ¡sico de mods</div><p class="text-xs text-neutral-400">Para quem nêÂ£o programa. Em breve.</p></div>
       </div>
     </section>

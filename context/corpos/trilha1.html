@@ -1,3 +1,31 @@
+<style>
+/* === ARCKHÉ Responsive === */
+@media (max-width: 768px) {
+    body { font-size: 15px; }
+    .wrap, .container, .maxw { padding: 0 1rem; }
+    h1 { font-size: 1.8rem; }
+    h2 { font-size: 1.4rem; }
+    h3 { font-size: 1.2rem; }
+    .grid, .cols { grid-template-columns: 1fr; }
+    .nav, .menu { flex-wrap: wrap; }
+    .btn, .cta { width: 100%; text-align: center; }
+    .hero, .banner { padding: 2rem 1rem; }
+    table { display: block; overflow-x: auto; }
+    pre { font-size: 0.8rem; overflow-x: auto; }
+    img, video { max-width: 100%; height: auto; }
+}
+@media (max-width: 480px) {
+    body { font-size: 14px; }
+    h1 { font-size: 1.5rem; }
+    h2 { font-size: 1.2rem; }
+    .grid, .cols { grid-template-columns: 1fr; }
+    .btn, .cta { padding: 0.7rem 1rem; }
+}
+@media (min-width: 1200px) {
+    .wrap, .container { max-width: 1100px; margin: 0 auto; }
+}
+/* Viewport meta (se não existir) */
+</style>
 <!--TITLE: Trilha 1 êÂ· Anatomia -->
   <header class="bg-gradient-to-br from-emerald-900/30 via-dark-800 to-dark-800 py-12 border-b border-dark-600" data-ARCKHê-track="1">
     <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 lg:grid lg:grid-cols-[1fr_380px] lg:gap-10 lg:items-center">
@@ -21,23 +49,23 @@
           <defs>
             <pattern id="t1a-grid" width="28" height="28" patternUnits="userSpaceOnUse"><circle cx="1.2" cy="1.2" r="1.2" fill="#34d399" opacity="0.12"/></pattern>
             <filter id="t1a-glow" x="-40%" y="-40%" width="180%" height="180%"><feGaussianBlur stdDeviation="1.8" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
-            <marker id="t1a-seta" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 0L10 5L0 10z" fill="#38bdf8"/></marker>
+            <marker id="t1a-seta" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 0L10 5L0 10z" fill="#697B93"/></marker>
           </defs>
           <rect x="0" y="0" width="380" height="240" fill="url(#t1a-grid)"/>
           <g font-family="Inter,sans-serif" font-size="11">
             <rect x="20" y="20" width="150" height="200" rx="10" fill="#0e2018" stroke="#34d399" stroke-width="1.8"/>
             <text x="34" y="42" fill="#34d399" font-weight="600">ê°Å¸âÂ meu-mod/</text>
-            <rect x="34" y="56" width="124" height="26" rx="6" fill="#0b1f2e" stroke="#38bdf8" stroke-width="1.5"/><text x="96" y="73" text-anchor="middle" fill="#bae6fd">plugin.json</text>
-            <rect x="34" y="104" width="124" height="26" rx="6" fill="#0b1f2e" stroke="#38bdf8" stroke-width="1.5"/><text x="96" y="121" text-anchor="middle" fill="#bae6fd">hooks.json</text>
+            <rect x="34" y="56" width="124" height="26" rx="6" fill="#0b1f2e" stroke="#697B93" stroke-width="1.5"/><text x="96" y="73" text-anchor="middle" fill="#bae6fd">plugin.json</text>
+            <rect x="34" y="104" width="124" height="26" rx="6" fill="#0b1f2e" stroke="#697B93" stroke-width="1.5"/><text x="96" y="121" text-anchor="middle" fill="#bae6fd">hooks.json</text>
             <g filter="url(#t1a-glow)"><rect x="34" y="152" width="124" height="26" rx="6" fill="#0e2018" stroke="#34d399" stroke-width="2"/></g><text x="96" y="169" text-anchor="middle" fill="#a7f3d0">starter.mjs</text>
-            <line x1="96" y1="82" x2="96" y2="102" stroke="#38bdf8" stroke-width="1.6" marker-end="url(#t1a-seta)"/>
-            <line x1="96" y1="130" x2="96" y2="150" stroke="#38bdf8" stroke-width="1.6" marker-end="url(#t1a-seta)"/>
+            <line x1="96" y1="82" x2="96" y2="102" stroke="#697B93" stroke-width="1.6" marker-end="url(#t1a-seta)"/>
+            <line x1="96" y1="130" x2="96" y2="150" stroke="#697B93" stroke-width="1.6" marker-end="url(#t1a-seta)"/>
             <text x="96" y="205" text-anchor="middle" fill="#a7f3d0" font-size="10">trêÂªs arquivos</text>
             <line class="wf-flow" x1="158" y1="165" x2="206" y2="120" stroke="#34d399" stroke-width="2" marker-end="url(#t1a-seta)"/>
             <rect x="208" y="98" width="156" height="34" rx="8" fill="#0e2018" stroke="#34d399" stroke-width="2"/><text x="286" y="120" text-anchor="middle" fill="#34d399" font-weight="600">register(on, options)</text>
-            <rect class="wf-a" x="200" y="30" width="54" height="26" rx="6" fill="#0b1f2e" stroke="#38bdf8" stroke-width="1.5"/><text x="227" y="47" text-anchor="middle" fill="#bae6fd">$</text>
-            <rect class="wf-a" x="260" y="30" width="54" height="26" rx="6" fill="#0b1f2e" stroke="#38bdf8" stroke-width="1.5"/><text x="287" y="47" text-anchor="middle" fill="#bae6fd">e</text>
-            <rect class="wf-a" x="320" y="30" width="54" height="26" rx="6" fill="#0b1f2e" stroke="#38bdf8" stroke-width="1.5"/><text x="347" y="47" text-anchor="middle" fill="#bae6fd">next</text>
+            <rect class="wf-a" x="200" y="30" width="54" height="26" rx="6" fill="#0b1f2e" stroke="#697B93" stroke-width="1.5"/><text x="227" y="47" text-anchor="middle" fill="#bae6fd">$</text>
+            <rect class="wf-a" x="260" y="30" width="54" height="26" rx="6" fill="#0b1f2e" stroke="#697B93" stroke-width="1.5"/><text x="287" y="47" text-anchor="middle" fill="#bae6fd">e</text>
+            <rect class="wf-a" x="320" y="30" width="54" height="26" rx="6" fill="#0b1f2e" stroke="#697B93" stroke-width="1.5"/><text x="347" y="47" text-anchor="middle" fill="#bae6fd">next</text>
             <line x1="286" y1="98" x2="286" y2="60" stroke="#34d399" stroke-width="1.6" marker-end="url(#t1a-seta)"/>
             <rect x="208" y="160" width="156" height="60" rx="8" fill="none" stroke="#34d399" stroke-width="1.4" stroke-dasharray="4 3"/>
             <text x="286" y="182" text-anchor="middle" fill="#a7f3d0">on('tool.call', ê¢â¬Â¦)</text>

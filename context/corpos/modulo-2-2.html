@@ -1,3 +1,31 @@
+<style>
+/* === ARCKHÉ Responsive === */
+@media (max-width: 768px) {
+    body { font-size: 15px; }
+    .wrap, .container, .maxw { padding: 0 1rem; }
+    h1 { font-size: 1.8rem; }
+    h2 { font-size: 1.4rem; }
+    h3 { font-size: 1.2rem; }
+    .grid, .cols { grid-template-columns: 1fr; }
+    .nav, .menu { flex-wrap: wrap; }
+    .btn, .cta { width: 100%; text-align: center; }
+    .hero, .banner { padding: 2rem 1rem; }
+    table { display: block; overflow-x: auto; }
+    pre { font-size: 0.8rem; overflow-x: auto; }
+    img, video { max-width: 100%; height: auto; }
+}
+@media (max-width: 480px) {
+    body { font-size: 14px; }
+    h1 { font-size: 1.5rem; }
+    h2 { font-size: 1.2rem; }
+    .grid, .cols { grid-template-columns: 1fr; }
+    .btn, .cta { padding: 0.7rem 1rem; }
+}
+@media (min-width: 1200px) {
+    .wrap, .container { max-width: 1100px; margin: 0 auto; }
+}
+/* Viewport meta (se não existir) */
+</style>
 <!--TITLE: A cadeia: next, reescrever e responder -->
   <nav aria-label="Trilha de navegaêÂ§êÂ£o" class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-4">
     <div class="flex items-center space-x-2 text-sm text-neutral-400">
@@ -52,7 +80,7 @@
           <defs>
             <pattern id="m22a-grid" width="32" height="32" patternUnits="userSpaceOnUse"><circle cx="1.3" cy="1.3" r="1.3" fill="#60a5fa" opacity="0.10"/></pattern>
             <filter id="m22a-glow" x="-40%" y="-40%" width="180%" height="180%"><feGaussianBlur stdDeviation="1.8" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
-            <marker id="m22a-arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#38bdf8"/></marker>
+            <marker id="m22a-arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#697B93"/></marker>
           </defs>
           <rect x="0" y="0" width="800" height="270" fill="url(#m22a-grid)"/>
           <g font-family="JetBrains Mono,monospace" font-size="12">
@@ -61,10 +89,10 @@
             <text x="66" y="74" fill="#60a5fa" font-weight="600">user êÂ· os seus mods</text>
             <rect x="80" y="84" width="440" height="144" rx="12" fill="#111827" stroke="#6b7280" stroke-width="2"/><text x="96" y="106" fill="#9ca3af">append êÂ· gerenciados (depois)</text>
             <rect x="110" y="116" width="380" height="102" rx="10" fill="#111827" stroke="#6b7280" stroke-width="2"/><text x="126" y="138" fill="#9ca3af">builtin êÂ· plugins de fêÂ¡brica</text>
-            <rect class="wf-a" x="200" y="150" width="200" height="56" rx="10" fill="#0b1f2e" stroke="#38bdf8" stroke-width="2"/><text x="300" y="175" text-anchor="middle" fill="#bae6fd">core</text><text x="300" y="194" text-anchor="middle" fill="#7dd3fc" font-family="Inter,sans-serif" font-size="11">permissêÂ£o + ferramenta</text>
+            <rect class="wf-a" x="200" y="150" width="200" height="56" rx="10" fill="#0b1f2e" stroke="#697B93" stroke-width="2"/><text x="300" y="175" text-anchor="middle" fill="#bae6fd">core</text><text x="300" y="194" text-anchor="middle" fill="#7dd3fc" font-family="Inter,sans-serif" font-size="11">permissêÂ£o + ferramenta</text>
           </g>
           <g font-family="JetBrains Mono,monospace" font-size="12">
-            <line class="wf-flow" x1="780" y1="110" x2="600" y2="110" stroke="#38bdf8" stroke-width="2" marker-end="url(#m22a-arrow)"/>
+            <line class="wf-flow" x1="780" y1="110" x2="600" y2="110" stroke="#697B93" stroke-width="2" marker-end="url(#m22a-arrow)"/>
             <text x="690" y="100" text-anchor="middle" fill="#bae6fd">next(e) ê¢â â</text>
             <line x1="600" y1="180" x2="780" y2="180" stroke="#bfdbfe" stroke-width="2" marker-end="url(#m22a-arrow)"/>
             <text x="690" y="205" text-anchor="middle" fill="#bfdbfe">resultado ê¢â â</text>
@@ -351,7 +379,7 @@ export const register: Register = (on, options) =&gt; {
           <defs>
             <pattern id="m22b-grid" width="32" height="32" patternUnits="userSpaceOnUse"><circle cx="1.3" cy="1.3" r="1.3" fill="#60a5fa" opacity="0.10"/></pattern>
             <pattern id="m22b-stripes" width="8" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><rect width="4" height="8" fill="#60a5fa"/></pattern>
-            <marker id="m22b-arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#38bdf8"/></marker>
+            <marker id="m22b-arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#697B93"/></marker>
           </defs>
           <rect x="0" y="0" width="800" height="220" fill="url(#m22b-grid)"/>
           <g font-family="Inter,sans-serif" font-size="11">
@@ -362,7 +390,7 @@ export const register: Register = (on, options) =&gt; {
             <rect x="550" y="70" width="140" height="40" rx="6" fill="url(#m22b-stripes)" stroke="#60a5fa" stroke-width="2"/><text x="620" y="128" text-anchor="middle" fill="#bfdbfe">clock.sleep: conta</text>
             <line x1="740" y1="40" x2="740" y2="150" stroke="#f87171" stroke-width="2" stroke-dasharray="5 4"/>
             <text x="740" y="32" text-anchor="middle" fill="#fca5a5">10 s</text>
-            <line class="wf-flow" x1="690" y1="90" x2="734" y2="90" stroke="#38bdf8" stroke-width="2" marker-end="url(#m22b-arrow)"/>
+            <line class="wf-flow" x1="690" y1="90" x2="734" y2="90" stroke="#697B93" stroke-width="2" marker-end="url(#m22b-arrow)"/>
             <text x="400" y="180" text-anchor="middle" fill="#9ca3af" font-size="12">sêÂ³ o azul enche o orêÂ§amento; no limite, next.signal aborta e o hook conta como ausente</text>
           </g>
         </svg>

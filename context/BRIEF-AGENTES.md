@@ -1,6 +1,6 @@
 # Brief para os agentes que escrevem pêÂ¡ginas (curso ccmods-tecnico)
 
-VocêÂª escreve CORPOS em `~/projetos/ccmods-tecnico/context/corpos/`. Nunca edite `curso/**` nem `index.html` (sêÂ£o gerados), nem o modelo `context/corpos/modulo-1-1.html`, nem a SPEC, nem os scripts.
+VocêÂª escreve CORPOS em `~/projetos/arckhe-ccmods-tecnico/context/corpos/`. Nunca edite `curso/**` nem `index.html` (sêÂ£o gerados), nem o modelo `context/corpos/modulo-1-1.html`, nem a SPEC, nem os scripts.
 
 ## Leia antes de escrever
 1. `context/SPEC.md` ê¢â¬â pêÂºblico, tom, vocabulêÂ¡rio, **mapa congelado** (têÂ­tulos dos 6 têÂ³picos de cada mêÂ³dulo = os h2, verbatim), COMANDOS PERMITIDOS e saêÂ­das reais.
@@ -9,7 +9,7 @@ VocêÂª escreve CORPOS em `~/projetos/ccmods-tecnico/context/corpos/`. Nunca
 
 ## Regras de cada mêÂ³dulo (o lint confere)
 - Primeira linha: `<!--TITLE: <têÂ­tulo do mêÂ³dulo> -->`.
-- Cor da trilha: T1 emerald, T2 blue, T3 purple, T4 amber (troque todas as classes `emerald` do modelo; ciano `#38bdf8` continua secundêÂ¡rio nos SVG). Cores SVG da trilha: emerald #34d399/#a7f3d0/#0e2018 êÂ· blue #60a5fa/#bfdbfe/#0f1b33 êÂ· purple #c084fc/#e9d5ff/#1e1233 êÂ· amber #fbbf24/#fde68a/#2a1d06.
+- Cor da trilha: T1 emerald, T2 blue, T3 purple, T4 amber (troque todas as classes `emerald` do modelo; ciano `#697B93` continua secundêÂ¡rio nos SVG). Cores SVG da trilha: emerald #34d399/#a7f3d0/#0e2018 êÂ· blue #60a5fa/#bfdbfe/#0f1b33 êÂ· purple #c084fc/#e9d5ff/#1e1233 êÂ· amber #fbbf24/#fde68a/#2a1d06.
 - Exatamente 6 `<section id="topico-N" data-ARCKHê-topic="modulo-X-Y#topico-N">`, com `<h2 class="text-2xl font-bold flex-1">` = têÂ­tulo da SPEC, verbatim.
 - `data-ARCKHê-module="X-Y"` e `data-ARCKHê-track="X"` no header e no main; `data-ARCKHê-block="mX-Y-tN-pM"` êÂºnicos nos parêÂ¡grafos; botêÂ£o "Tenho dêÂºvida" e "Marcar como lido" em cada têÂ³pico (copiar do modelo).
 - **ê¢â°Â¥2 SVG** `role="img"` com `aria-label` que ensina, cada um seguido de "Como ler o desenho". IDs de `pattern/filter/marker/gradient` êÂºnicos na pêÂ¡gina: prefixo `m<XY><letra>-` (ex.: `m23a-grid`, `m23b-glow`).

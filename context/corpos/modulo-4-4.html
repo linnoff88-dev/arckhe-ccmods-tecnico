@@ -1,3 +1,31 @@
+<style>
+/* === ARCKHÉ Responsive === */
+@media (max-width: 768px) {
+    body { font-size: 15px; }
+    .wrap, .container, .maxw { padding: 0 1rem; }
+    h1 { font-size: 1.8rem; }
+    h2 { font-size: 1.4rem; }
+    h3 { font-size: 1.2rem; }
+    .grid, .cols { grid-template-columns: 1fr; }
+    .nav, .menu { flex-wrap: wrap; }
+    .btn, .cta { width: 100%; text-align: center; }
+    .hero, .banner { padding: 2rem 1rem; }
+    table { display: block; overflow-x: auto; }
+    pre { font-size: 0.8rem; overflow-x: auto; }
+    img, video { max-width: 100%; height: auto; }
+}
+@media (max-width: 480px) {
+    body { font-size: 14px; }
+    h1 { font-size: 1.5rem; }
+    h2 { font-size: 1.2rem; }
+    .grid, .cols { grid-template-columns: 1fr; }
+    .btn, .cta { padding: 0.7rem 1rem; }
+}
+@media (min-width: 1200px) {
+    .wrap, .container { max-width: 1100px; margin: 0 auto; }
+}
+/* Viewport meta (se não existir) */
+</style>
 <!--TITLE: Distribuir e projeto final -->
   <nav aria-label="Trilha de navegaêÂ§êÂ£o" class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-4">
     <div class="flex items-center space-x-2 text-sm text-neutral-400">
@@ -101,19 +129,19 @@
       <div class="rounded-2xl border border-amber-500/30 bg-dark-900/40 p-3 sm:p-4 mb-3 overflow-hidden">
         <svg viewBox="0 0 800 210" class="w-full h-auto" role="img" aria-label="Caminho da distribuiêÂ§êÂ£o em quatro passos: o repositêÂ³rio com marketplace.json na raiz; o comando marketplace add, que registra o catêÂ¡logo; o comando install, que copia o plugin escolhido; e a sessêÂ£o nova, onde o mod carrega.">
           <defs>
-            <pattern id="m44a-grid" width="32" height="32" patternUnits="userSpaceOnUse"><circle cx="1.3" cy="1.3" r="1.3" fill="#fbbf24" opacity="0.10"/></pattern>
+            <pattern id="m44a-grid" width="32" height="32" patternUnits="userSpaceOnUse"><circle cx="1.3" cy="1.3" r="1.3" fill="#AA85B1" opacity="0.10"/></pattern>
             <filter id="m44a-glow" x="-40%" y="-40%" width="180%" height="180%"><feGaussianBlur stdDeviation="1.8" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
-            <marker id="m44a-arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#38bdf8"/></marker>
+            <marker id="m44a-arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#697B93"/></marker>
           </defs>
           <rect x="0" y="0" width="800" height="210" fill="url(#m44a-grid)"/>
           <g font-family="Inter,sans-serif" font-size="12" text-anchor="middle">
-            <g filter="url(#m44a-glow)"><rect x="20" y="70" width="160" height="70" rx="12" fill="#2a1d06" stroke="#fbbf24" stroke-width="2"/></g>
-            <text x="100" y="96" fill="#fbbf24" font-weight="600">repositêÂ³rio</text><text x="100" y="114" fill="#fde68a" font-size="11">marketplace.json</text><text x="100" y="130" fill="#fde68a" font-size="11">mods/&lt;nome&gt;/</text>
-            <line class="wf-flow" x1="182" y1="105" x2="213" y2="105" stroke="#38bdf8" stroke-width="2" marker-end="url(#m44a-arrow)"/>
-            <rect class="wf-a" x="218" y="70" width="170" height="70" rx="12" fill="#0b1f2e" stroke="#38bdf8" stroke-width="2"/><text x="303" y="98" fill="#bae6fd">marketplace add</text><text x="303" y="117" fill="#7dd3fc" font-size="11">registra o catêÂ¡logo</text>
-            <line class="wf-flow" x1="390" y1="105" x2="421" y2="105" stroke="#38bdf8" stroke-width="2" marker-end="url(#m44a-arrow)"/>
-            <rect class="wf-a" x="426" y="70" width="170" height="70" rx="12" fill="#0b1f2e" stroke="#38bdf8" stroke-width="2"/><text x="511" y="98" fill="#bae6fd">install</text><text x="511" y="117" fill="#7dd3fc" font-size="11">plugin@marketplace</text>
-            <line class="wf-flow" x1="598" y1="105" x2="629" y2="105" stroke="#38bdf8" stroke-width="2" marker-end="url(#m44a-arrow)"/>
+            <g filter="url(#m44a-glow)"><rect x="20" y="70" width="160" height="70" rx="12" fill="#2a1d06" stroke="#AA85B1" stroke-width="2"/></g>
+            <text x="100" y="96" fill="#AA85B1" font-weight="600">repositêÂ³rio</text><text x="100" y="114" fill="#AA85B1" font-size="11">marketplace.json</text><text x="100" y="130" fill="#AA85B1" font-size="11">mods/&lt;nome&gt;/</text>
+            <line class="wf-flow" x1="182" y1="105" x2="213" y2="105" stroke="#697B93" stroke-width="2" marker-end="url(#m44a-arrow)"/>
+            <rect class="wf-a" x="218" y="70" width="170" height="70" rx="12" fill="#0b1f2e" stroke="#697B93" stroke-width="2"/><text x="303" y="98" fill="#bae6fd">marketplace add</text><text x="303" y="117" fill="#7dd3fc" font-size="11">registra o catêÂ¡logo</text>
+            <line class="wf-flow" x1="390" y1="105" x2="421" y2="105" stroke="#697B93" stroke-width="2" marker-end="url(#m44a-arrow)"/>
+            <rect class="wf-a" x="426" y="70" width="170" height="70" rx="12" fill="#0b1f2e" stroke="#697B93" stroke-width="2"/><text x="511" y="98" fill="#bae6fd">install</text><text x="511" y="117" fill="#7dd3fc" font-size="11">plugin@marketplace</text>
+            <line class="wf-flow" x1="598" y1="105" x2="629" y2="105" stroke="#697B93" stroke-width="2" marker-end="url(#m44a-arrow)"/>
             <rect x="634" y="70" width="146" height="70" rx="12" fill="#1f2937" stroke="#6b7280" stroke-width="2"/><text x="707" y="98" fill="#e5e7eb">sessêÂ£o nova</text><text x="707" y="117" fill="#9ca3af" font-size="11">o mod carrega</text>
             <text x="400" y="180" fill="#9ca3af" font-size="11">o --scope escolhe onde vale: user, project ou local</text>
           </g>
@@ -281,26 +309,26 @@ claude plugin install terminal-pet@claude-mods-kit --scope user</pre>
       <div class="rounded-2xl border border-amber-500/30 bg-dark-900/40 p-3 sm:p-4 mb-3 overflow-hidden">
         <svg viewBox="0 0 800 230" class="w-full h-auto" role="img" aria-label="O mod do projeto final no centro, ligado a sete peêÂ§as: comando de barra, faixa ou painel, estado em cifrêÂ£o state, botêÂ£o ou comando de desligar, README, testes com claude plugin test e validate. Embaixo, as duas provas: zero falhas no test e o comando respondendo no claude -p.">
           <defs>
-            <pattern id="m44b-grid" width="32" height="32" patternUnits="userSpaceOnUse"><circle cx="1.3" cy="1.3" r="1.3" fill="#fbbf24" opacity="0.10"/></pattern>
+            <pattern id="m44b-grid" width="32" height="32" patternUnits="userSpaceOnUse"><circle cx="1.3" cy="1.3" r="1.3" fill="#AA85B1" opacity="0.10"/></pattern>
             <filter id="m44b-glow" x="-40%" y="-40%" width="180%" height="180%"><feGaussianBlur stdDeviation="1.8" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
           </defs>
           <rect x="0" y="0" width="800" height="230" fill="url(#m44b-grid)"/>
           <g font-family="Inter,sans-serif" font-size="12" text-anchor="middle">
-            <g filter="url(#m44b-glow)"><rect x="320" y="70" width="160" height="56" rx="14" fill="#2a1d06" stroke="#fbbf24" stroke-width="2"/></g>
-            <text x="400" y="94" fill="#fbbf24" font-weight="600">seu mod</text><text x="400" y="112" fill="#fde68a" font-size="11">projeto final</text>
-            <g stroke="#38bdf8" stroke-width="1.5" stroke-dasharray="3 3">
+            <g filter="url(#m44b-glow)"><rect x="320" y="70" width="160" height="56" rx="14" fill="#2a1d06" stroke="#AA85B1" stroke-width="2"/></g>
+            <text x="400" y="94" fill="#AA85B1" font-weight="600">seu mod</text><text x="400" y="112" fill="#AA85B1" font-size="11">projeto final</text>
+            <g stroke="#697B93" stroke-width="1.5" stroke-dasharray="3 3">
               <line x1="320" y1="84" x2="190" y2="34"/><line x1="320" y1="98" x2="190" y2="98"/><line x1="320" y1="112" x2="190" y2="160"/>
               <line x1="480" y1="84" x2="610" y2="34"/><line x1="480" y1="98" x2="610" y2="98"/><line x1="480" y1="112" x2="610" y2="160"/>
               <line x1="400" y1="68" x2="400" y2="36"/>
             </g>
-            <rect class="wf-a" x="80" y="16" width="110" height="34" rx="8" fill="#0b1f2e" stroke="#38bdf8" stroke-width="1.5"/><text x="135" y="38" fill="#bae6fd">/comando</text>
-            <rect class="wf-a" x="80" y="81" width="110" height="34" rx="8" fill="#0b1f2e" stroke="#38bdf8" stroke-width="1.5"/><text x="135" y="103" fill="#bae6fd">faixa ou painel</text>
-            <rect class="wf-a" x="80" y="143" width="110" height="34" rx="8" fill="#0b1f2e" stroke="#38bdf8" stroke-width="1.5"/><text x="135" y="165" fill="#bae6fd">$.state</text>
-            <rect class="wf-a" x="345" y="2" width="110" height="34" rx="8" fill="#0b1f2e" stroke="#38bdf8" stroke-width="1.5"/><text x="400" y="24" fill="#bae6fd">desligar</text>
-            <rect class="wf-a" x="610" y="16" width="110" height="34" rx="8" fill="#0b1f2e" stroke="#38bdf8" stroke-width="1.5"/><text x="665" y="38" fill="#bae6fd">testes</text>
-            <rect class="wf-a" x="610" y="81" width="110" height="34" rx="8" fill="#0b1f2e" stroke="#38bdf8" stroke-width="1.5"/><text x="665" y="103" fill="#bae6fd">validate ok</text>
-            <rect class="wf-a" x="610" y="143" width="110" height="34" rx="8" fill="#0b1f2e" stroke="#38bdf8" stroke-width="1.5"/><text x="665" y="165" fill="#bae6fd">README</text>
-            <text x="400" y="214" fill="#fde68a" font-family="JetBrains Mono,monospace" font-size="11">prova: 0 fail  êÂ·  claude -p "/comando" responde</text>
+            <rect class="wf-a" x="80" y="16" width="110" height="34" rx="8" fill="#0b1f2e" stroke="#697B93" stroke-width="1.5"/><text x="135" y="38" fill="#bae6fd">/comando</text>
+            <rect class="wf-a" x="80" y="81" width="110" height="34" rx="8" fill="#0b1f2e" stroke="#697B93" stroke-width="1.5"/><text x="135" y="103" fill="#bae6fd">faixa ou painel</text>
+            <rect class="wf-a" x="80" y="143" width="110" height="34" rx="8" fill="#0b1f2e" stroke="#697B93" stroke-width="1.5"/><text x="135" y="165" fill="#bae6fd">$.state</text>
+            <rect class="wf-a" x="345" y="2" width="110" height="34" rx="8" fill="#0b1f2e" stroke="#697B93" stroke-width="1.5"/><text x="400" y="24" fill="#bae6fd">desligar</text>
+            <rect class="wf-a" x="610" y="16" width="110" height="34" rx="8" fill="#0b1f2e" stroke="#697B93" stroke-width="1.5"/><text x="665" y="38" fill="#bae6fd">testes</text>
+            <rect class="wf-a" x="610" y="81" width="110" height="34" rx="8" fill="#0b1f2e" stroke="#697B93" stroke-width="1.5"/><text x="665" y="103" fill="#bae6fd">validate ok</text>
+            <rect class="wf-a" x="610" y="143" width="110" height="34" rx="8" fill="#0b1f2e" stroke="#697B93" stroke-width="1.5"/><text x="665" y="165" fill="#bae6fd">README</text>
+            <text x="400" y="214" fill="#AA85B1" font-family="JetBrains Mono,monospace" font-size="11">prova: 0 fail  êÂ·  claude -p "/comando" responde</text>
           </g>
         </svg>
       </div>
@@ -353,19 +381,19 @@ claude -p "/&lt;comando&gt;" --plugin-dir &lt;pasta&gt;</pre>
           <div class="text-3xl mb-3">ê°Å¸ÂªÂ</div>
           <h3 class="font-semibold text-lg mb-2">AutomaêÂ§êÂ£o &amp; Hooks no Claude Code</h3>
           <p class="text-neutral-300 text-sm mb-3">Os hooks clêÂ¡ssicos do <code>settings.json</code>, que o mod enxerga como <code>classic.&lt;Nome&gt;</code>.</p>
-          <p class="text-xs text-neutral-400"><a href="https://linnoff88-dev.github.io/ target="_blank" class="text-sky-400 hover:text-sky-300">linnoff88-dev.github.io/
+          <p class="text-xs text-neutral-400"><a href="https://linnoff88-dev.github.io/arckhe-ccmods-tecnico/ target="_blank" class="text-sky-400 hover:text-sky-300">https://linnoff88-dev.github.io/arckhe-ccmods-tecnico/
         </div>
         <div class="bg-dark-800 rounded-xl border border-dark-600 p-6">
           <div class="text-3xl mb-3">ê°Å¸ÂÂ­</div>
           <h3 class="font-semibold text-lg mb-2">Plugins de produêÂ§êÂ£o</h3>
           <p class="text-neutral-300 text-sm mb-3">O passo seguinte ao mod: plugins do Claude Code pensados para uso em produêÂ§êÂ£o.</p>
-          <p class="text-xs text-neutral-400"><a href="https://linnoff88-dev.github.io/ target="_blank" class="text-sky-400 hover:text-sky-300">linnoff88-dev.github.io/
+          <p class="text-xs text-neutral-400"><a href="https://linnoff88-dev.github.io/arckhe-ccmods-tecnico/ target="_blank" class="text-sky-400 hover:text-sky-300">https://linnoff88-dev.github.io/arckhe-ccmods-tecnico/
         </div>
         <div class="bg-dark-800 rounded-xl border border-dark-600 p-6">
           <div class="text-3xl mb-3">ê°Å¸âºÂ¡ê¯Â¸Â</div>
           <h3 class="font-semibold text-lg mb-2">Curso ARCKHê Agent Runtime</h3>
           <p class="text-neutral-300 text-sm mb-3">A trilha 4 trata de guarda e painel para agentes, o mesmo terreno do mêÂ³dulo 4.1.</p>
-          <p class="text-xs text-neutral-400"><a href="https://linnoff88-dev.github.io/ target="_blank" class="text-sky-400 hover:text-sky-300">linnoff88-dev.github.io/
+          <p class="text-xs text-neutral-400"><a href="https://linnoff88-dev.github.io/arckhe-ccmods-tecnico/ target="_blank" class="text-sky-400 hover:text-sky-300">https://linnoff88-dev.github.io/arckhe-ccmods-tecnico/
         </div>
         <div class="bg-dark-800 rounded-xl border border-dark-600 p-6">
           <div class="text-3xl mb-3">ê°Å¸ÅÂ±</div>
