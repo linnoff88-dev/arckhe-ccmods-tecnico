@@ -4,43 +4,43 @@
 <link rel="icon" href="/capa/favicon.ico" type="image/x-icon">
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="ARCKHê-course" content="ccmt">
+  <meta name="ARCKHÉ-course" content="ccmt">
   <title>Depurar e as pegadinhas | Mods do Claude Code ê¢â¬â têÂ©cnico</title>
-  <meta name="description" content="Curso têÂ©cnico gratuito do ARCKHê AI: escreva, teste e distribua mods do Claude Code ê¢â¬â register, eventos, cadeia com next, estado, faixa, painêÂ©is, comandos, guardas e claude plugin test.">
+  <meta name="description" content="Curso têÂ©cnico gratuito do ARCKHÉ AI: escreva, teste e distribua mods do Claude Code ê¢â¬â register, eventos, cadeia com next, estado, faixa, painêÂ©is, comandos, guardas e claude plugin test.">
 
   <!-- ANTI-FOUC: bloqueante, ANTES do Tailwind -->
   <script>
   (function () {
     try {
       var html = document.documentElement;
-      var DEF = { theme: 'ARCKHê-dark', font: 'inter', fontScale: 100, lineWidth: 68, leading: 1.7, accent: 'emerald' };
+      var DEF = { theme: 'ARCKHÉ-dark', font: 'inter', fontScale: 100, lineWidth: 68, leading: 1.7, accent: 'emerald' };
       function clone(o) { var r = {}; for (var x in o) r[x] = o[x]; return r; }
       var p = clone(DEF);
       try {
-        var raw = localStorage.getItem('ARCKHê.prefs');
+        var raw = localStorage.getItem('ARCKHÉ.prefs');
         if (raw) {
           var parsed = JSON.parse(raw);
           if (parsed && typeof parsed === 'object') { for (var k in DEF) if (parsed[k] != null) p[k] = parsed[k]; }
         } else {
           var legacy = localStorage.getItem('theme');
-          if (legacy === 'light') p.theme = 'claro'; else if (legacy === 'dark') p.theme = 'ARCKHê-dark';
+          if (legacy === 'light') p.theme = 'claro'; else if (legacy === 'dark') p.theme = 'ARCKHÉ-dark';
         }
       } catch (e) { p = clone(DEF); }
       var THEMES = {
-        'ARCKHê-dark': { dark: true,  attr: null,        cs: 'dark'  },
+        'ARCKHÉ-dark': { dark: true,  attr: null,        cs: 'dark'  },
         'claro':      { dark: false, attr: null,        cs: 'light' },
         'sepia':      { dark: false, attr: 'sepia',     cs: 'light' },
         'foco':       { dark: null,  attr: 'foco',      cs: null    },
         'contraste':  { dark: true,  attr: 'contraste', cs: 'dark'  }
       };
-      var t = THEMES[p.theme] || THEMES['ARCKHê-dark'];
+      var t = THEMES[p.theme] || THEMES['ARCKHÉ-dark'];
       if (t.dark === true) html.classList.add('dark'); else if (t.dark === false) html.classList.remove('dark');
       if (t.attr) html.setAttribute('data-theme', t.attr); else html.removeAttribute('data-theme');
       html.style.colorScheme = (t.cs ? t.cs : (html.classList.contains('dark') ? 'dark' : 'light'));
       html.setAttribute('data-font', p.font || 'inter');
       html.setAttribute('data-accent', p.accent || 'emerald');
       var s = html.style; var scale = (+p.fontScale || 100);
-      s.setProperty('--ARCKHê-font-scale', (scale / 100).toString());
+      s.setProperty('--ARCKHÉ-font-scale', (scale / 100).toString());
       s.setProperty('font-size', scale + '%');
       s.setProperty('--measure', (+p.lineWidth || 68) + 'ch');
       s.setProperty('--lh-body', (+p.leading || 1.7).toString());
@@ -64,7 +64,7 @@
   <link rel="stylesheet" href="../../assets/learn.css">
 
   <!-- Manifesto do curso (OBRIGATORIO em TODA pagina, identico) -->
-  <script type="application/json" data-ARCKHê-manifest>
+  <script type="application/json" data-ARCKHÉ-manifest>
   {"course":"ccmt","tracks":[{"n":"1","title":"Anatomia","modules":[{"id":"1-1","title":"O que êÂ© um mod por dentro","topics":6,"href":"curso/trilha1/modulo-1-1.html"},{"id":"1-2","title":"Estrutura de arquivos e manifesto","topics":6,"href":"curso/trilha1/modulo-1-2.html"},{"id":"1-3","title":"Carregar, recarregar e instalar","topics":6,"href":"curso/trilha1/modulo-1-3.html"},{"id":"1-4","title":"Seu primeiro mod: comando e contador","topics":6,"href":"curso/trilha1/modulo-1-4.html"}]},{"n":"2","title":"Eventos e estado","modules":[{"id":"2-1","title":"O mapa de eventos","topics":6,"href":"curso/trilha2/modulo-2-1.html"},{"id":"2-2","title":"A cadeia: next, reescrever e responder","topics":6,"href":"curso/trilha2/modulo-2-2.html"},{"id":"2-3","title":"Estado que sobrevive","topics":6,"href":"curso/trilha2/modulo-2-3.html"},{"id":"2-4","title":"Trabalho fora do dispatch","topics":6,"href":"curso/trilha2/modulo-2-4.html"}]},{"n":"3","title":"Telas e comandos","modules":[{"id":"3-1","title":"ui.render e as superfêÂ­cies","topics":6,"href":"curso/trilha3/modulo-3-1.html"},{"id":"3-2","title":"Faixa, status e avisos","topics":6,"href":"curso/trilha3/modulo-3-2.html"},{"id":"3-3","title":"PainêÂ©is e botêÂµes","topics":6,"href":"curso/trilha3/modulo-3-3.html"},{"id":"3-4","title":"Comandos, ferramentas e configuraêÂ§êÂ£o","topics":6,"href":"curso/trilha3/modulo-3-4.html"}]},{"n":"4","title":"Controlar e distribuir","modules":[{"id":"4-1","title":"Mods que mudam o fluxo","topics":6,"href":"curso/trilha4/modulo-4-1.html"},{"id":"4-2","title":"Testar com claude plugin test","topics":6,"href":"curso/trilha4/modulo-4-2.html"},{"id":"4-3","title":"Depurar e as pegadinhas","topics":6,"href":"curso/trilha4/modulo-4-3.html"},{"id":"4-4","title":"Distribuir e projeto final","topics":6,"href":"curso/trilha4/modulo-4-4.html"}]}]}
   </script>
 
@@ -156,7 +156,7 @@
     .dark .divide-dark-600 > :not([hidden]) ~ :not([hidden]) { border-color: #374151; }
 
     /* Alvos de ancora abaixo do nav sticky */
-    [data-ARCKHê-topic], [id^="modulo-"], [id^="topico-"] { scroll-margin-top: 72px; }
+    [data-ARCKHÉ-topic], [id^="modulo-"], [id^="topico-"] { scroll-margin-top: 72px; }
 
     /* SVG light mode + animacao */
     html:not(.dark) svg[role="img"] { filter: saturate(0.82) brightness(0.96); }
@@ -173,10 +173,10 @@
     .topic-explanation { display: none; }
     .topic-explanation.active { display: block; }
     /* Popover de aparêÂªncia ancorado êÂ  direita e fora do layout quando fechado (sem transbordo) */
-    .ARCKHê-appearance-pop { right: 0; }
+    .ARCKHÉ-appearance-pop { right: 0; }
     main code, main pre { overflow-wrap: anywhere; }
     main .flex-1 { min-width: 0; }
-    .ARCKHê-appearance-pop:not([data-open="true"]) { visibility: hidden; display: none; }
+    .ARCKHÉ-appearance-pop:not([data-open="true"]) { visibility: hidden; display: none; }
   </style>
 </head>
 <body class="bg-dark-900 text-neutral-100 min-h-screen">
@@ -191,9 +191,9 @@
             <span class="font-bold text-lg hidden lg:inline">Mods têÂ©cnico</span>
           </a>
           <span class="text-neutral-600 hidden sm:inline">|</span>
-          <a href="https://ARCKHê AI" target="_blank" class="text-sky-400 hover:text-sky-300 text-sm font-medium">ARCKHê AI</a>
+          <a href="https://ARCKHÉ AI" target="_blank" class="text-sky-400 hover:text-sky-300 text-sm font-medium">ARCKHÉ AI</a>
           <span class="text-neutral-600">-</span>
-          <a href="https://ARCKHê.pro" target="_blank" class="text-amber-700 hover:text-amber-600 dark:text-slate-300 dark:hover:text-slate-200 text-sm font-medium">PRO</a>
+          <a href="https://ARCKHÉ.pro" target="_blank" class="text-amber-700 hover:text-amber-600 dark:text-slate-300 dark:hover:text-slate-200 text-sm font-medium">PRO</a>
         </div>
         <div class="flex items-center sm:space-x-1">
           <a href="../trilha1/index.html" class="px-1.5 sm:px-2.5 py-1.5 rounded-lg text-sm font-semibold text-neutral-400 hover:text-emerald-400 hover:bg-emerald-500/10 transition-colors">
@@ -208,40 +208,40 @@
           <a href="index.html" class="px-1.5 sm:px-2.5 py-1.5 rounded-lg text-sm font-semibold text-amber-400 bg-amber-500/10">
             <span class="xl:hidden">T4</span><span class="hidden xl:inline">Controlar e distribuir</span>
           </a>
-          <button type="button" data-ARCKHê-journey-open class="hidden sm:inline-flex items-center gap-1 px-2.5 py-1.5 rounded-lg text-sm text-neutral-300 hover:text-neutral-100 transition-colors" title="Minha jornada">
+          <button type="button" data-ARCKHÉ-journey-open class="hidden sm:inline-flex items-center gap-1 px-2.5 py-1.5 rounded-lg text-sm text-neutral-300 hover:text-neutral-100 transition-colors" title="Minha jornada">
             <span aria-hidden="true">ê¢âÂ·</span><span class="hidden md:inline">Jornada</span>
-            <span class="ARCKHê-journey-badge" data-ARCKHê-journey-badge data-count="0"></span>
+            <span class="ARCKHÉ-journey-badge" data-ARCKHÉ-journey-badge data-count="0"></span>
           </button>
           <div class="relative">
-            <button type="button" data-ARCKHê-appearance-toggle="#aparencia" aria-expanded="false" aria-controls="aparencia" class="p-2 rounded-lg text-neutral-300 hover:text-neutral-100 transition-colors" title="AparêÂªncia">
+            <button type="button" data-ARCKHÉ-appearance-toggle="#aparencia" aria-expanded="false" aria-controls="aparencia" class="p-2 rounded-lg text-neutral-300 hover:text-neutral-100 transition-colors" title="AparêÂªncia">
               <span aria-hidden="true" class="text-sm font-semibold">Aa</span><span class="sr-only">AparêÂªncia</span>
             </button>
-            <div id="aparencia" data-ARCKHê-appearance class="ARCKHê-appearance-pop">
-              <div class="ARCKHê-segment" aria-label="Tema">
-                <button type="button" data-ARCKHê-set-theme="ARCKHê-dark">Escuro</button>
-                <button type="button" data-ARCKHê-set-theme="claro">Claro</button>
-                <button type="button" data-ARCKHê-set-theme="sepia">SêÂ©pia</button>
-                <button type="button" data-ARCKHê-set-theme="foco">Foco</button>
-                <button type="button" data-ARCKHê-set-theme="contraste">Alto contraste</button>
+            <div id="aparencia" data-ARCKHÉ-appearance class="ARCKHÉ-appearance-pop">
+              <div class="ARCKHÉ-segment" aria-label="Tema">
+                <button type="button" data-ARCKHÉ-set-theme="ARCKHÉ-dark">Escuro</button>
+                <button type="button" data-ARCKHÉ-set-theme="claro">Claro</button>
+                <button type="button" data-ARCKHÉ-set-theme="sepia">SêÂ©pia</button>
+                <button type="button" data-ARCKHÉ-set-theme="foco">Foco</button>
+                <button type="button" data-ARCKHÉ-set-theme="contraste">Alto contraste</button>
               </div>
-              <div class="ARCKHê-segment" aria-label="Fonte">
-                <button type="button" data-ARCKHê-set-font="inter">Inter</button>
-                <button type="button" data-ARCKHê-set-font="system">Sistema</button>
-                <button type="button" data-ARCKHê-set-font="leitura">Leitura</button>
+              <div class="ARCKHÉ-segment" aria-label="Fonte">
+                <button type="button" data-ARCKHÉ-set-font="inter">Inter</button>
+                <button type="button" data-ARCKHÉ-set-font="system">Sistema</button>
+                <button type="button" data-ARCKHÉ-set-font="leitura">Leitura</button>
               </div>
-              <div class="ARCKHê-segment" aria-label="Tamanho do texto">
-                <button type="button" data-ARCKHê-set-fontscale="100">A</button>
-                <button type="button" data-ARCKHê-set-fontscale="112">A+</button>
-                <button type="button" data-ARCKHê-set-fontscale="125">A++</button>
+              <div class="ARCKHÉ-segment" aria-label="Tamanho do texto">
+                <button type="button" data-ARCKHÉ-set-fontscale="100">A</button>
+                <button type="button" data-ARCKHÉ-set-fontscale="112">A+</button>
+                <button type="button" data-ARCKHÉ-set-fontscale="125">A++</button>
               </div>
-              <div class="ARCKHê-segment" aria-label="Largura da linha">
-                <button type="button" data-ARCKHê-set-linewidth="60">Estreito</button>
-                <button type="button" data-ARCKHê-set-linewidth="68">MêÂ©dio</button>
-                <button type="button" data-ARCKHê-set-linewidth="75">Largo</button>
+              <div class="ARCKHÉ-segment" aria-label="Largura da linha">
+                <button type="button" data-ARCKHÉ-set-linewidth="60">Estreito</button>
+                <button type="button" data-ARCKHÉ-set-linewidth="68">MêÂ©dio</button>
+                <button type="button" data-ARCKHÉ-set-linewidth="75">Largo</button>
               </div>
-              <div class="ARCKHê-segment" aria-label="Entrelinha">
-                <button type="button" data-ARCKHê-set-leading="1.45">Compacto</button>
-                <button type="button" data-ARCKHê-set-leading="1.7">ConfortêÂ¡vel</button>
+              <div class="ARCKHÉ-segment" aria-label="Entrelinha">
+                <button type="button" data-ARCKHÉ-set-leading="1.45">Compacto</button>
+                <button type="button" data-ARCKHÉ-set-leading="1.7">ConfortêÂ¡vel</button>
               </div>
             </div>
           </div>
@@ -262,40 +262,40 @@
     </div>
   </nav>
 
-  <header class="bg-gradient-to-br from-amber-900/30 via-dark-800 to-dark-800 py-12 border-b border-dark-600" data-ARCKHê-module="4-3" data-ARCKHê-track="4">
+  <header class="bg-gradient-to-br from-amber-900/30 via-dark-800 to-dark-800 py-12 border-b border-dark-600" data-ARCKHÉ-module="4-3" data-ARCKHÉ-track="4">
     <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
       <span class="inline-block px-3 py-1 bg-amber-500/20 text-amber-400 text-xs font-semibold rounded-full mb-4">MêâDULO 4.3</span>
       <h1 class="text-3xl sm:text-4xl font-bold mb-4">ê°Å¸âÂ Depurar e as pegadinhas</h1>
-      <p class="text-lg text-neutral-400 max-w-3xl">Um mod que "nêÂ£o faz nada" quase sempre jêÂ¡ recebeu o motivo: o engine pulou um hook, recusou uma êÂ¡rvore ou nem carregou o mêÂ³dulo, e escreveu isso em algum lugar. Este mêÂ³dulo ensina onde olhar e passa pelas pegadinhas que o ARCKHê-mods jêÂ¡ pagou para aprender.</p>
+      <p class="text-lg text-neutral-400 max-w-3xl">Um mod que "nêÂ£o faz nada" quase sempre jêÂ¡ recebeu o motivo: o engine pulou um hook, recusou uma êÂ¡rvore ou nem carregou o mêÂ³dulo, e escreveu isso em algum lugar. Este mêÂ³dulo ensina onde olhar e passa pelas pegadinhas que o ARCKHÉ-mods jêÂ¡ pagou para aprender.</p>
       <div class="grid grid-cols-2 sm:grid-cols-4 gap-4 mt-8 max-w-2xl">
         <div class="bg-dark-800/50 rounded-lg p-3 border border-dark-600"><div class="text-xl font-bold text-amber-400">6</div><div class="text-xs text-neutral-400">TêÂ³picos</div></div>
         <div class="bg-dark-800/50 rounded-lg p-3 border border-dark-600"><div class="text-xl font-bold text-amber-400">~35</div><div class="text-xs text-neutral-400">Minutos</div></div>
         <div class="bg-dark-800/50 rounded-lg p-3 border border-dark-600"><div class="text-xl font-bold text-amber-400">AvanêÂ§ado</div><div class="text-xs text-neutral-400">NêÂ­vel</div></div>
         <div class="bg-dark-800/50 rounded-lg p-3 border border-dark-600"><div class="text-xl font-bold text-amber-400">PrêÂ¡tico</div><div class="text-xs text-neutral-400">Tipo</div></div>
       </div>
-      <div data-ARCKHê-meter="modulo:4-3" class="mt-6 max-w-2xl" role="progressbar" aria-valuemin="0" aria-valuemax="100" aria-label="Progresso do mêÂ³dulo 4.3">
-        <div class="flex justify-between text-xs text-neutral-400 mb-1"><span data-ARCKHê-meter-frac>0 de 6</span><span data-ARCKHê-meter-pct>0%</span></div>
-        <div class="ARCKHê-bar"><div class="ARCKHê-bar__fill" data-ARCKHê-meter-fill></div></div>
+      <div data-ARCKHÉ-meter="modulo:4-3" class="mt-6 max-w-2xl" role="progressbar" aria-valuemin="0" aria-valuemax="100" aria-label="Progresso do mêÂ³dulo 4.3">
+        <div class="flex justify-between text-xs text-neutral-400 mb-1"><span data-ARCKHÉ-meter-frac>0 de 6</span><span data-ARCKHÉ-meter-pct>0%</span></div>
+        <div class="ARCKHÉ-bar"><div class="ARCKHÉ-bar__fill" data-ARCKHÉ-meter-fill></div></div>
       </div>
     </div>
   </header>
 
   <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-12 lg:grid lg:grid-cols-[1fr_220px] lg:gap-10">
-  <main id="conteudo" class="min-w-0" data-ARCKHê-module="4-3" data-ARCKHê-track="4">
+  <main id="conteudo" class="min-w-0" data-ARCKHÉ-module="4-3" data-ARCKHÉ-track="4">
 
     <div class="bg-amber-900/20 rounded-xl border border-amber-500/30 p-5 mb-10 text-sm text-neutral-300">
-      <strong class="text-amber-400">VersêÂ£o conferida:</strong> as mensagens citadas aqui estêÂ£o na referêÂªncia oficial do <strong>Claude Code 2.1.289</strong>; as pegadinhas, no <code>docs/COMO-FAZER-UM-MOD.md</code> do ARCKHê-mods (05/10/2026). O texto exato de um log pode mudar entre versêÂµes: guie-se pelo sentido.
+      <strong class="text-amber-400">VersêÂ£o conferida:</strong> as mensagens citadas aqui estêÂ£o na referêÂªncia oficial do <strong>Claude Code 2.1.289</strong>; as pegadinhas, no <code>docs/COMO-FAZER-UM-MOD.md</code> do ARCKHÉ-mods (05/10/2026). O texto exato de um log pode mudar entre versêÂµes: guie-se pelo sentido.
     </div>
 
     <!-- ===================== TOPICO 1 ===================== -->
-    <section id="topico-1" data-ARCKHê-topic="modulo-4-3#topico-1" class="mb-16">
+    <section id="topico-1" data-ARCKHÉ-topic="modulo-4-3#topico-1" class="mb-16">
       <div class="flex flex-wrap items-center gap-4 mb-6">
         <span class="flex items-center justify-center w-12 h-12 rounded-full bg-amber-500/20 text-amber-400 font-bold text-xl">1</span>
         <h2 class="text-2xl font-bold flex-1">Ligue o --debug</h2>
-        <button type="button" data-ARCKHê-doubt-toggle aria-pressed="false" class="inline-flex items-center gap-1 px-3 py-1.5 rounded-lg bg-dark-700 border border-dark-600 text-neutral-300 hover:bg-dark-600 transition-colors text-sm"><span aria-hidden="true">?</span><span>Tenho dêÂºvida</span></button>
+        <button type="button" data-ARCKHÉ-doubt-toggle aria-pressed="false" class="inline-flex items-center gap-1 px-3 py-1.5 rounded-lg bg-dark-700 border border-dark-600 text-neutral-300 hover:bg-dark-600 transition-colors text-sm"><span aria-hidden="true">?</span><span>Tenho dêÂºvida</span></button>
       </div>
-      <p data-ARCKHê-block="m4-3-t1-p1" class="text-neutral-300 mb-4 leading-relaxed">A referêÂªncia oficial dêÂ¡ o conselho em uma linha: rode com <code>claude --debug</code> enquanto desenvolve. O <strong class="text-amber-400">log de depuraêÂ§êÂ£o</strong> tem uma linha para cada vez que algo deu errado e para cada resultado que o engine recusou.</p>
-      <p data-ARCKHê-block="m4-3-t1-p2" class="text-neutral-300 mb-6 leading-relaxed">Sem o debug vocêÂª ainda vêÂª parte disso, mas sêÂ³ em certas sessêÂµes. A tabela mostra onde cada sinal aparece.</p>
+      <p data-ARCKHÉ-block="m4-3-t1-p1" class="text-neutral-300 mb-4 leading-relaxed">A referêÂªncia oficial dêÂ¡ o conselho em uma linha: rode com <code>claude --debug</code> enquanto desenvolve. O <strong class="text-amber-400">log de depuraêÂ§êÂ£o</strong> tem uma linha para cada vez que algo deu errado e para cada resultado que o engine recusou.</p>
+      <p data-ARCKHÉ-block="m4-3-t1-p2" class="text-neutral-300 mb-6 leading-relaxed">Sem o debug vocêÂª ainda vêÂª parte disso, mas sêÂ³ em certas sessêÂµes. A tabela mostra onde cada sinal aparece.</p>
 
       <div class="bg-amber-900/20 rounded-xl border border-amber-500/30 p-6 mb-6">
         <h3 class="text-base font-semibold text-amber-400 mb-2 flex items-center"><span class="mr-2">ê°Å¸â â¢</span> Novo aqui? Log de depuraêÂ§êÂ£o e linha apagada</h3>
@@ -327,21 +327,21 @@
         <div class="bg-dark-800 rounded-xl p-4 border border-dark-600 text-center"><div class="text-2xl mb-1">ê¢Åâ¦</div><div class="text-sm font-semibold text-amber-400">validate</div><p class="text-xs text-neutral-400 mt-1">antes de carregar</p></div>
       </div>
       <div class="flex justify-start mt-6">
-        <button type="button" data-ARCKHê-read-toggle aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-amber-500/20 border border-amber-500/30 text-amber-400 hover:bg-amber-500/30 transition-colors">
-          <span class="ARCKHê-read-icon" aria-hidden="true">ê¢ââ¹</span><span class="ARCKHê-read-label">Marcar como lido</span>
+        <button type="button" data-ARCKHÉ-read-toggle aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-amber-500/20 border border-amber-500/30 text-amber-400 hover:bg-amber-500/30 transition-colors">
+          <span class="ARCKHÉ-read-icon" aria-hidden="true">ê¢ââ¹</span><span class="ARCKHÉ-read-label">Marcar como lido</span>
         </button>
       </div>
     </section>
 
     <!-- ===================== TOPICO 2 ===================== -->
-    <section id="topico-2" data-ARCKHê-topic="modulo-4-3#topico-2" class="mb-16">
+    <section id="topico-2" data-ARCKHÉ-topic="modulo-4-3#topico-2" class="mb-16">
       <div class="flex flex-wrap items-center gap-4 mb-6">
         <span class="flex items-center justify-center w-12 h-12 rounded-full bg-amber-500/20 text-amber-400 font-bold text-xl">2</span>
         <h2 class="text-2xl font-bold flex-1">Leia a linha de hook pulado</h2>
-        <button type="button" data-ARCKHê-doubt-toggle aria-pressed="false" class="inline-flex items-center gap-1 px-3 py-1.5 rounded-lg bg-dark-700 border border-dark-600 text-neutral-300 hover:bg-dark-600 transition-colors text-sm"><span aria-hidden="true">?</span><span>Tenho dêÂºvida</span></button>
+        <button type="button" data-ARCKHÉ-doubt-toggle aria-pressed="false" class="inline-flex items-center gap-1 px-3 py-1.5 rounded-lg bg-dark-700 border border-dark-600 text-neutral-300 hover:bg-dark-600 transition-colors text-sm"><span aria-hidden="true">?</span><span>Tenho dêÂºvida</span></button>
       </div>
-      <p data-ARCKHê-block="m4-3-t2-p1" class="text-neutral-300 mb-4 leading-relaxed">Um hook que lanêÂ§a erro, estoura o orêÂ§amento de tempo ou devolve uma forma errada êÂ© <strong class="text-amber-400">pulado</strong>. A cadeia segue sem ele: os hooks de baixo e o nêÂºcleo rodam no lugar, ou vale o êÂºltimo resultado do <code>next</code> que ele chegou a chamar.</p>
-      <p data-ARCKHê-block="m4-3-t2-p2" class="text-neutral-300 mb-6 leading-relaxed">Por isso o sintoma êÂ© silencioso: o Claude Code continua normal, sêÂ³ que sem o seu mod. A exceêÂ§êÂ£o êÂ© o <code>.catch</code> do registro, que responde no lugar do hook que falhou (mêÂ³dulo 2.2).</p>
+      <p data-ARCKHÉ-block="m4-3-t2-p1" class="text-neutral-300 mb-4 leading-relaxed">Um hook que lanêÂ§a erro, estoura o orêÂ§amento de tempo ou devolve uma forma errada êÂ© <strong class="text-amber-400">pulado</strong>. A cadeia segue sem ele: os hooks de baixo e o nêÂºcleo rodam no lugar, ou vale o êÂºltimo resultado do <code>next</code> que ele chegou a chamar.</p>
+      <p data-ARCKHÉ-block="m4-3-t2-p2" class="text-neutral-300 mb-6 leading-relaxed">Por isso o sintoma êÂ© silencioso: o Claude Code continua normal, sêÂ³ que sem o seu mod. A exceêÂ§êÂ£o êÂ© o <code>.catch</code> do registro, que responde no lugar do hook que falhou (mêÂ³dulo 2.2).</p>
 
       <div class="rounded-2xl border border-amber-500/30 bg-dark-900/40 p-3 sm:p-4 mb-3 overflow-hidden">
         <svg viewBox="0 0 800 230" class="w-full h-auto" role="img" aria-label="Uma cadeia de trêÂªs caixas: plugin A, o seu hook e o nêÂºcleo. O seu hook estêÂ¡ riscado em vermelho porque lanêÂ§ou um erro. A seta do plugin A desvia por cima dele e chega ao nêÂºcleo. Abaixo, a linha do log de depuraêÂ§êÂ£o guarda o nome do erro e o tamanho da mensagem, nêÂ£o o texto.">
@@ -388,24 +388,24 @@
 
       <div class="bg-primary/10 rounded-xl border border-primary/30 p-6">
         <h3 class="text-lg font-semibold text-primary mb-2 flex items-center"><span class="mr-2">ê°Å¸âÂ¡</span> Um .catch por comando registrado</h3>
-        <p class="text-neutral-300 text-sm">Visto ao vivo no ARCKHê-mods: se a pessoa jêÂ¡ tem uma skill ou comando com o mesmo nome, o <code>$.command.register</code> êÂ© recusado e o erro derruba o hook <code>session.start</code> inteiro, levando junto tudo o que vinha depois. Registre cada comando com o seu prêÂ³prio <code>.catch(...)</code> e escolha nomes pouco comuns.</p>
+        <p class="text-neutral-300 text-sm">Visto ao vivo no ARCKHÉ-mods: se a pessoa jêÂ¡ tem uma skill ou comando com o mesmo nome, o <code>$.command.register</code> êÂ© recusado e o erro derruba o hook <code>session.start</code> inteiro, levando junto tudo o que vinha depois. Registre cada comando com o seu prêÂ³prio <code>.catch(...)</code> e escolha nomes pouco comuns.</p>
       </div>
       <div class="flex justify-start mt-6">
-        <button type="button" data-ARCKHê-read-toggle aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-amber-500/20 border border-amber-500/30 text-amber-400 hover:bg-amber-500/30 transition-colors">
-          <span class="ARCKHê-read-icon" aria-hidden="true">ê¢ââ¹</span><span class="ARCKHê-read-label">Marcar como lido</span>
+        <button type="button" data-ARCKHÉ-read-toggle aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-amber-500/20 border border-amber-500/30 text-amber-400 hover:bg-amber-500/30 transition-colors">
+          <span class="ARCKHÉ-read-icon" aria-hidden="true">ê¢ââ¹</span><span class="ARCKHÉ-read-label">Marcar como lido</span>
         </button>
       </div>
     </section>
 
     <!-- ===================== TOPICO 3 ===================== -->
-    <section id="topico-3" data-ARCKHê-topic="modulo-4-3#topico-3" class="mb-16">
+    <section id="topico-3" data-ARCKHÉ-topic="modulo-4-3#topico-3" class="mb-16">
       <div class="flex flex-wrap items-center gap-4 mb-6">
         <span class="flex items-center justify-center w-12 h-12 rounded-full bg-amber-500/20 text-amber-400 font-bold text-xl">3</span>
         <h2 class="text-2xl font-bold flex-1">Corrija um mêÂ³dulo que nêÂ£o carrega</h2>
-        <button type="button" data-ARCKHê-doubt-toggle aria-pressed="false" class="inline-flex items-center gap-1 px-3 py-1.5 rounded-lg bg-dark-700 border border-dark-600 text-neutral-300 hover:bg-dark-600 transition-colors text-sm"><span aria-hidden="true">?</span><span>Tenho dêÂºvida</span></button>
+        <button type="button" data-ARCKHÉ-doubt-toggle aria-pressed="false" class="inline-flex items-center gap-1 px-3 py-1.5 rounded-lg bg-dark-700 border border-dark-600 text-neutral-300 hover:bg-dark-600 transition-colors text-sm"><span aria-hidden="true">?</span><span>Tenho dêÂºvida</span></button>
       </div>
-      <p data-ARCKHê-block="m4-3-t3-p1" class="text-neutral-300 mb-4 leading-relaxed">Pior que um hook pulado êÂ© um mêÂ³dulo que nem carrega: nenhum hook entra, nenhum comando aparece. As causas conhecidas sêÂ£o poucas e quase sempre <strong class="text-amber-400">estruturais</strong>, nêÂ£o de lêÂ³gica.</p>
-      <p data-ARCKHê-block="m4-3-t3-p2" class="text-neutral-300 mb-6 leading-relaxed">O <code>claude plugin validate</code> lêÂª o manifesto e o cêÂ³digo como o engine vai ler e relata o que o engine recusaria, antes de vocêÂª abrir uma sessêÂ£o. Rode-o primeiro, sempre.</p>
+      <p data-ARCKHÉ-block="m4-3-t3-p1" class="text-neutral-300 mb-4 leading-relaxed">Pior que um hook pulado êÂ© um mêÂ³dulo que nem carrega: nenhum hook entra, nenhum comando aparece. As causas conhecidas sêÂ£o poucas e quase sempre <strong class="text-amber-400">estruturais</strong>, nêÂ£o de lêÂ³gica.</p>
+      <p data-ARCKHÉ-block="m4-3-t3-p2" class="text-neutral-300 mb-6 leading-relaxed">O <code>claude plugin validate</code> lêÂª o manifesto e o cêÂ³digo como o engine vai ler e relata o que o engine recusaria, antes de vocêÂª abrir uma sessêÂ£o. Rode-o primeiro, sempre.</p>
 
       <div class="overflow-x-auto mb-6 rounded-xl border border-dark-600">
         <table class="w-full text-sm text-left">
@@ -451,26 +451,26 @@ export const register: Register = on =&gt; {
 
       <div class="bg-red-900/20 rounded-xl border border-red-500/30 p-6">
         <h3 class="text-base font-semibold text-red-400 mb-2 flex items-center"><span class="mr-2">ê¢Å¡Â ê¯Â¸Â</span> Fora isso, $ êÂ© sempre $.&lt;noun&gt;.&lt;mêÂ©todo&gt;</h3>
-        <p class="text-neutral-300 text-sm">A pegadinha 1 completa diz: <code>$</code> sêÂ³ pode ser passado para funêÂ§êÂ£o declarada no topo do arquivo; fora isso, use sempre a forma <code>$.&lt;noun&gt;.&lt;mêÂ©todo&gt;(ê¢â¬Â¦)</code>. êâ° por isso que todos os mods do ARCKHê-mods (e este curso desde a trilha 2) declaram <code>medir</code>, <code>registrar</code>, <code>aplicarModo</code> acima do <code>register</code>.</p>
+        <p class="text-neutral-300 text-sm">A pegadinha 1 completa diz: <code>$</code> sêÂ³ pode ser passado para funêÂ§êÂ£o declarada no topo do arquivo; fora isso, use sempre a forma <code>$.&lt;noun&gt;.&lt;mêÂ©todo&gt;(ê¢â¬Â¦)</code>. êâ° por isso que todos os mods do ARCKHÉ-mods (e este curso desde a trilha 2) declaram <code>medir</code>, <code>registrar</code>, <code>aplicarModo</code> acima do <code>register</code>.</p>
       </div>
       <div class="flex justify-start mt-6">
-        <button type="button" data-ARCKHê-read-toggle aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-amber-500/20 border border-amber-500/30 text-amber-400 hover:bg-amber-500/30 transition-colors">
-          <span class="ARCKHê-read-icon" aria-hidden="true">ê¢ââ¹</span><span class="ARCKHê-read-label">Marcar como lido</span>
+        <button type="button" data-ARCKHÉ-read-toggle aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-amber-500/20 border border-amber-500/30 text-amber-400 hover:bg-amber-500/30 transition-colors">
+          <span class="ARCKHÉ-read-icon" aria-hidden="true">ê¢ââ¹</span><span class="ARCKHÉ-read-label">Marcar como lido</span>
         </button>
       </div>
     </section>
 
     <!-- ===================== TOPICO 4 ===================== -->
-    <section id="topico-4" data-ARCKHê-topic="modulo-4-3#topico-4" class="mb-16">
+    <section id="topico-4" data-ARCKHÉ-topic="modulo-4-3#topico-4" class="mb-16">
       <div class="flex flex-wrap items-center gap-4 mb-6">
         <span class="flex items-center justify-center w-12 h-12 rounded-full bg-amber-500/20 text-amber-400 font-bold text-xl">4</span>
         <h2 class="text-2xl font-bold flex-1">Corrija uma êÂ¡rvore recusada</h2>
-        <button type="button" data-ARCKHê-doubt-toggle aria-pressed="false" class="inline-flex items-center gap-1 px-3 py-1.5 rounded-lg bg-dark-700 border border-dark-600 text-neutral-300 hover:bg-dark-600 transition-colors text-sm"><span aria-hidden="true">?</span><span>Tenho dêÂºvida</span></button>
+        <button type="button" data-ARCKHÉ-doubt-toggle aria-pressed="false" class="inline-flex items-center gap-1 px-3 py-1.5 rounded-lg bg-dark-700 border border-dark-600 text-neutral-300 hover:bg-dark-600 transition-colors text-sm"><span aria-hidden="true">?</span><span>Tenho dêÂºvida</span></button>
       </div>
-      <p data-ARCKHê-block="m4-3-t4-p1" class="text-neutral-300 mb-4 leading-relaxed">Quando um <code>ui.render</code> devolve uma êÂ¡rvore que <strong class="text-amber-400">nêÂ£o valida</strong> (um elemento que a superfêÂ­cie nêÂ£o tem, uma prop que ele nêÂ£o aceita, um filho onde nêÂ£o cabe filho), o engine nêÂ£o desenha a êÂ¡rvore. Ele desenha a dele no lugar e registra o motivo.</p>
-      <p data-ARCKHê-block="m4-3-t4-p2" class="text-neutral-300 mb-6 leading-relaxed">No log de depuraêÂ§êÂ£o a linha comeêÂ§a assim, seguida do motivo:</p>
+      <p data-ARCKHÉ-block="m4-3-t4-p1" class="text-neutral-300 mb-4 leading-relaxed">Quando um <code>ui.render</code> devolve uma êÂ¡rvore que <strong class="text-amber-400">nêÂ£o valida</strong> (um elemento que a superfêÂ­cie nêÂ£o tem, uma prop que ele nêÂ£o aceita, um filho onde nêÂ£o cabe filho), o engine nêÂ£o desenha a êÂ¡rvore. Ele desenha a dele no lugar e registra o motivo.</p>
+      <p data-ARCKHÉ-block="m4-3-t4-p2" class="text-neutral-300 mb-6 leading-relaxed">No log de depuraêÂ§êÂ£o a linha comeêÂ§a assim, seguida do motivo:</p>
       <pre class="font-mono text-sm text-neutral-200 whitespace-pre-wrap bg-dark-900/60 rounded-lg p-4 border border-dark-600 mb-4">ui.render (&lt;Component&gt;): a hook returned a tree that does not validate</pre>
-      <p data-ARCKHê-block="m4-3-t4-p3" class="text-neutral-300 mb-4 leading-relaxed">Numa sessêÂ£o que recarrega a pasta do mod a quente, a conversa mostra tambêÂ©m, uma vez por carga, componente e motivo:</p>
+      <p data-ARCKHÉ-block="m4-3-t4-p3" class="text-neutral-300 mb-4 leading-relaxed">Numa sessêÂ£o que recarrega a pasta do mod a quente, a conversa mostra tambêÂ©m, uma vez por carga, componente e motivo:</p>
       <pre class="font-mono text-sm text-neutral-200 whitespace-pre-wrap bg-dark-900/60 rounded-lg p-4 border border-dark-600 mb-6">&lt;plugin&gt;: ui.render (&lt;Component&gt;) refused: &lt;reason&gt;; the engine drew its own</pre>
 
       <div class="rounded-2xl border border-amber-500/30 bg-dark-900/40 p-3 sm:p-4 mb-3 overflow-hidden">
@@ -517,20 +517,20 @@ export const register: Register = on =&gt; {
         </div>
       </div>
       <div class="flex justify-start mt-6">
-        <button type="button" data-ARCKHê-read-toggle aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-amber-500/20 border border-amber-500/30 text-amber-400 hover:bg-amber-500/30 transition-colors">
-          <span class="ARCKHê-read-icon" aria-hidden="true">ê¢ââ¹</span><span class="ARCKHê-read-label">Marcar como lido</span>
+        <button type="button" data-ARCKHÉ-read-toggle aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-amber-500/20 border border-amber-500/30 text-amber-400 hover:bg-amber-500/30 transition-colors">
+          <span class="ARCKHÉ-read-icon" aria-hidden="true">ê¢ââ¹</span><span class="ARCKHÉ-read-label">Marcar como lido</span>
         </button>
       </div>
     </section>
 
     <!-- ===================== TOPICO 5 ===================== -->
-    <section id="topico-5" data-ARCKHê-topic="modulo-4-3#topico-5" class="mb-16">
+    <section id="topico-5" data-ARCKHÉ-topic="modulo-4-3#topico-5" class="mb-16">
       <div class="flex flex-wrap items-center gap-4 mb-6">
         <span class="flex items-center justify-center w-12 h-12 rounded-full bg-amber-500/20 text-amber-400 font-bold text-xl">5</span>
-        <h2 class="text-2xl font-bold flex-1">Percorra as pegadinhas do kit ARCKHê</h2>
-        <button type="button" data-ARCKHê-doubt-toggle aria-pressed="false" class="inline-flex items-center gap-1 px-3 py-1.5 rounded-lg bg-dark-700 border border-dark-600 text-neutral-300 hover:bg-dark-600 transition-colors text-sm"><span aria-hidden="true">?</span><span>Tenho dêÂºvida</span></button>
+        <h2 class="text-2xl font-bold flex-1">Percorra as pegadinhas do kit ARCKHÉ</h2>
+        <button type="button" data-ARCKHÉ-doubt-toggle aria-pressed="false" class="inline-flex items-center gap-1 px-3 py-1.5 rounded-lg bg-dark-700 border border-dark-600 text-neutral-300 hover:bg-dark-600 transition-colors text-sm"><span aria-hidden="true">?</span><span>Tenho dêÂºvida</span></button>
       </div>
-      <p data-ARCKHê-block="m4-3-t5-p1" class="text-neutral-300 mb-4 leading-relaxed">O <code>docs/COMO-FAZER-UM-MOD.md</code> do ARCKHê-mods lista <strong class="text-amber-400">23 pegadinhas</strong> que custaram tempo na construêÂ§êÂ£o dos 18 mods. Abaixo, o sentido de cada uma, agrupado. O nêÂºmero êÂ© o do arquivo (lêÂ¡ a 17 aparece por êÂºltimo).</p>
+      <p data-ARCKHÉ-block="m4-3-t5-p1" class="text-neutral-300 mb-4 leading-relaxed">O <code>docs/COMO-FAZER-UM-MOD.md</code> do ARCKHÉ-mods lista <strong class="text-amber-400">23 pegadinhas</strong> que custaram tempo na construêÂ§êÂ£o dos 18 mods. Abaixo, o sentido de cada uma, agrupado. O nêÂºmero êÂ© o do arquivo (lêÂ¡ a 17 aparece por êÂºltimo).</p>
 
       <div class="overflow-x-auto mb-6 rounded-xl border border-dark-600">
         <table class="w-full text-sm text-left">
@@ -557,24 +557,24 @@ export const register: Register = on =&gt; {
 
       <div class="bg-primary/10 rounded-xl border border-primary/30 p-6">
         <h3 class="text-lg font-semibold text-primary mb-2 flex items-center"><span class="mr-2">ê°Å¸âÂ¡</span> Leia o original</h3>
-        <p class="text-neutral-300 text-sm">Esta tabela resume. O texto completo, com os exemplos e as regras do kit (mod nunca chama modelo nem rede, mensagens em portuguêÂªs, tudo configurêÂ¡vel em <code>userConfig</code>), estêÂ¡ em <a href="https://github.com/linnoff88-dev/ARCKHê-mods" target="_blank" class="text-sky-400 hover:text-sky-300">github.com/linnoff88-dev/ARCKHê-mods</a>, arquivo <code>docs/COMO-FAZER-UM-MOD.md</code>.</p>
+        <p class="text-neutral-300 text-sm">Esta tabela resume. O texto completo, com os exemplos e as regras do kit (mod nunca chama modelo nem rede, mensagens em portuguêÂªs, tudo configurêÂ¡vel em <code>userConfig</code>), estêÂ¡ em <a href="https://github.com/linnoff88-dev/ARCKHÉ-mods" target="_blank" class="text-sky-400 hover:text-sky-300">github.com/linnoff88-dev/ARCKHÉ-mods</a>, arquivo <code>docs/COMO-FAZER-UM-MOD.md</code>.</p>
       </div>
       <div class="flex justify-start mt-6">
-        <button type="button" data-ARCKHê-read-toggle aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-amber-500/20 border border-amber-500/30 text-amber-400 hover:bg-amber-500/30 transition-colors">
-          <span class="ARCKHê-read-icon" aria-hidden="true">ê¢ââ¹</span><span class="ARCKHê-read-label">Marcar como lido</span>
+        <button type="button" data-ARCKHÉ-read-toggle aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-amber-500/20 border border-amber-500/30 text-amber-400 hover:bg-amber-500/30 transition-colors">
+          <span class="ARCKHÉ-read-icon" aria-hidden="true">ê¢ââ¹</span><span class="ARCKHÉ-read-label">Marcar como lido</span>
         </button>
       </div>
     </section>
 
     <!-- ===================== TOPICO 6 ===================== -->
-    <section id="topico-6" data-ARCKHê-topic="modulo-4-3#topico-6" class="mb-16">
+    <section id="topico-6" data-ARCKHÉ-topic="modulo-4-3#topico-6" class="mb-16">
       <div class="flex flex-wrap items-center gap-4 mb-6">
         <span class="flex items-center justify-center w-12 h-12 rounded-full bg-amber-500/20 text-amber-400 font-bold text-xl">6</span>
         <h2 class="text-2xl font-bold flex-1">FaêÂ§a um teste de fumaêÂ§a com claude -p</h2>
-        <button type="button" data-ARCKHê-doubt-toggle aria-pressed="false" class="inline-flex items-center gap-1 px-3 py-1.5 rounded-lg bg-dark-700 border border-dark-600 text-neutral-300 hover:bg-dark-600 transition-colors text-sm"><span aria-hidden="true">?</span><span>Tenho dêÂºvida</span></button>
+        <button type="button" data-ARCKHÉ-doubt-toggle aria-pressed="false" class="inline-flex items-center gap-1 px-3 py-1.5 rounded-lg bg-dark-700 border border-dark-600 text-neutral-300 hover:bg-dark-600 transition-colors text-sm"><span aria-hidden="true">?</span><span>Tenho dêÂºvida</span></button>
       </div>
-      <p data-ARCKHê-block="m4-3-t6-p1" class="text-neutral-300 mb-4 leading-relaxed">Os testes provam a lêÂ³gica. O teste de fumaêÂ§a prova que o mod <strong class="text-amber-400">carrega de verdade</strong> numa sessêÂ£o real. Um comando de mod responde sem chamar o modelo, entêÂ£o custa zero de cota.</p>
-      <p data-ARCKHê-block="m4-3-t6-p2" class="text-neutral-300 mb-6 leading-relaxed">O ARCKHê-mods junta os trêÂªs controles anteriores num script sêÂ³, <code>scripts/checar-mod.sh</code>: validate, <code>tsc</code> contra os tipos do engine e test. O Rafa roda os dois antes de dizer "pronto".</p>
+      <p data-ARCKHÉ-block="m4-3-t6-p1" class="text-neutral-300 mb-4 leading-relaxed">Os testes provam a lêÂ³gica. O teste de fumaêÂ§a prova que o mod <strong class="text-amber-400">carrega de verdade</strong> numa sessêÂ£o real. Um comando de mod responde sem chamar o modelo, entêÂ£o custa zero de cota.</p>
+      <p data-ARCKHÉ-block="m4-3-t6-p2" class="text-neutral-300 mb-6 leading-relaxed">O ARCKHÉ-mods junta os trêÂªs controles anteriores num script sêÂ³, <code>scripts/checar-mod.sh</code>: validate, <code>tsc</code> contra os tipos do engine e test. O Rafa roda os dois antes de dizer "pronto".</p>
 
       <div class="space-y-5 mb-6">
         <div class="flex items-start space-x-4">
@@ -598,7 +598,7 @@ export const register: Register = on =&gt; {
       <div class="bg-dark-800 rounded-xl border border-amber-500/30 overflow-hidden mb-6">
         <div class="px-5 py-3 bg-amber-900/20 border-b border-amber-500/30"><span class="text-amber-400 font-semibold text-sm">ê°Å¸Å½Â¯ Objetivo: provar que o recibo-sessao carrega e responde</span></div>
         <div class="p-5">
-          <p class="text-sm text-neutral-400 mb-3">No terminal, dentro da pasta <code>ARCKHê-mods</code>. Troque <code>&lt;caminho do tsc&gt;</code> pelo seu (ex.: o de um <code>node_modules/.bin</code>):</p>
+          <p class="text-sm text-neutral-400 mb-3">No terminal, dentro da pasta <code>ARCKHÉ-mods</code>. Troque <code>&lt;caminho do tsc&gt;</code> pelo seu (ex.: o de um <code>node_modules/.bin</code>):</p>
           <pre class="font-mono text-sm text-neutral-200 whitespace-pre-wrap bg-dark-900/60 rounded-lg p-4 border border-dark-600">TSC=&lt;caminho do tsc&gt; scripts/checar-mod.sh mods/recibo-sessao
 claude -p "/recibo" --plugin-dir mods/recibo-sessao</pre>
           <p class="text-xs text-neutral-500 mt-4 mb-2">SaêÂ­da real (05/10/2026, Claude Code 2.1.289):</p>
@@ -631,18 +631,18 @@ recibo-sessao: Nesta sessêÂ£o: nenhum arquivo criado ou alterado.</pre>
         </div>
       </div>
 
-      <div class="bg-dark-800 rounded-xl border border-dark-600 p-6 mb-6" data-ARCKHê-check="modulo-4-3#q1">
+      <div class="bg-dark-800 rounded-xl border border-dark-600 p-6 mb-6" data-ARCKHÉ-check="modulo-4-3#q1">
         <p class="font-medium mb-4">Teste rêÂ¡pido (opcional): o mod do Rafa abre com <code>--plugin-dir</code>, mas nenhum hook roda e o comando nêÂ£o aparece. A funêÂ§êÂ£o <code>contar($, e)</code> estêÂ¡ declarada dentro do <code>register</code>. Qual a causa provêÂ¡vel?</p>
         <div class="space-y-2">
-          <button type="button" data-ARCKHê-check-option="0" class="block w-full text-left px-4 py-2 rounded-lg bg-dark-700 border border-dark-600 hover:bg-dark-600 transition-colors text-sm">Pegadinha 1: funêÂ§êÂ£o que recebe <code>$</code> dentro do <code>register</code> impede o mêÂ³dulo de carregar.</button>
-          <button type="button" data-ARCKHê-check-option="1" class="block w-full text-left px-4 py-2 rounded-lg bg-dark-700 border border-dark-600 hover:bg-dark-600 transition-colors text-sm">O orêÂ§amento do dispatch êÂ© curto demais para o <code>session.start</code>.</button>
-          <button type="button" data-ARCKHê-check-option="2" class="block w-full text-left px-4 py-2 rounded-lg bg-dark-700 border border-dark-600 hover:bg-dark-600 transition-colors text-sm">Falta rodar com <code>--debug</code> para os hooks ligarem.</button>
+          <button type="button" data-ARCKHÉ-check-option="0" class="block w-full text-left px-4 py-2 rounded-lg bg-dark-700 border border-dark-600 hover:bg-dark-600 transition-colors text-sm">Pegadinha 1: funêÂ§êÂ£o que recebe <code>$</code> dentro do <code>register</code> impede o mêÂ³dulo de carregar.</button>
+          <button type="button" data-ARCKHÉ-check-option="1" class="block w-full text-left px-4 py-2 rounded-lg bg-dark-700 border border-dark-600 hover:bg-dark-600 transition-colors text-sm">O orêÂ§amento do dispatch êÂ© curto demais para o <code>session.start</code>.</button>
+          <button type="button" data-ARCKHÉ-check-option="2" class="block w-full text-left px-4 py-2 rounded-lg bg-dark-700 border border-dark-600 hover:bg-dark-600 transition-colors text-sm">Falta rodar com <code>--debug</code> para os hooks ligarem.</button>
         </div>
-        <div data-ARCKHê-check-feedback class="mt-4 text-sm" role="status" aria-live="polite"></div>
+        <div data-ARCKHÉ-check-feedback class="mt-4 text-sm" role="status" aria-live="polite"></div>
       </div>
       <div class="flex justify-start mt-6">
-        <button type="button" data-ARCKHê-read-toggle aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-amber-500/20 border border-amber-500/30 text-amber-400 hover:bg-amber-500/30 transition-colors">
-          <span class="ARCKHê-read-icon" aria-hidden="true">ê¢ââ¹</span><span class="ARCKHê-read-label">Marcar como lido</span>
+        <button type="button" data-ARCKHÉ-read-toggle aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-amber-500/20 border border-amber-500/30 text-amber-400 hover:bg-amber-500/30 transition-colors">
+          <span class="ARCKHÉ-read-icon" aria-hidden="true">ê¢ââ¹</span><span class="ARCKHÉ-read-label">Marcar como lido</span>
         </button>
       </div>
     </section>
@@ -671,8 +671,8 @@ recibo-sessao: Nesta sessêÂ£o: nenhum arquivo criado ou alterado.</pre>
   </main>
 
   <aside class="hidden lg:block">
-    <nav data-ARCKHê-toc aria-label="êÂndice da pêÂ¡gina" class="sticky top-24">
-      <p class="text-sm text-neutral-400 mb-3"><span data-ARCKHê-section-counter>SeêÂ§êÂ£o 1 de 6</span></p>
+    <nav data-ARCKHÉ-toc aria-label="êÂndice da pêÂ¡gina" class="sticky top-24">
+      <p class="text-sm text-neutral-400 mb-3"><span data-ARCKHÉ-section-counter>SeêÂ§êÂ£o 1 de 6</span></p>
       <ol class="space-y-2 text-sm">
         <li><a href="#topico-1" class="text-neutral-400 hover:text-amber-400">1. --debug</a></li>
         <li><a href="#topico-2" class="text-neutral-400 hover:text-amber-400">2. Hook pulado</a></li>
@@ -687,8 +687,8 @@ recibo-sessao: Nesta sessêÂ£o: nenhum arquivo criado ou alterado.</pre>
 
   <footer class="border-t border-dark-600 py-8 mt-16">
     <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 text-center text-neutral-500 text-sm">
-      <p>Mods do Claude Code ê¢â¬â têÂ©cnico êÂ· 2026 | <a href="https://ARCKHê AI" target="_blank" class="text-sky-400 hover:text-sky-300">ARCKHê AI</a> - <a href="https://ARCKHê.pro" target="_blank" class="text-amber-700 hover:text-amber-600 dark:text-slate-300 dark:hover:text-slate-200">PRO</a></p>
-      <p class="mt-2 text-xs">Kits usados no curso: <a href="https://github.com/linnoff88-dev/ARCKHê-mods" target="_blank" class="text-sky-400 hover:text-sky-300">linnoff88-dev/ARCKHê-mods</a> êÂ· <a href="https://github.com/promptadvisers/claude-mods-starter-kit" target="_blank" class="text-sky-400 hover:text-sky-300">Claude Mods Starter Kit</a> (Prompt Advisers, MIT)</p>
+      <p>Mods do Claude Code ê¢â¬â têÂ©cnico êÂ· 2026 | <a href="https://ARCKHÉ AI" target="_blank" class="text-sky-400 hover:text-sky-300">ARCKHÉ AI</a> - <a href="https://ARCKHÉ.pro" target="_blank" class="text-amber-700 hover:text-amber-600 dark:text-slate-300 dark:hover:text-slate-200">PRO</a></p>
+      <p class="mt-2 text-xs">Kits usados no curso: <a href="https://github.com/linnoff88-dev/ARCKHÉ-mods" target="_blank" class="text-sky-400 hover:text-sky-300">linnoff88-dev/ARCKHÉ-mods</a> êÂ· <a href="https://github.com/promptadvisers/claude-mods-starter-kit" target="_blank" class="text-sky-400 hover:text-sky-300">Claude Mods Starter Kit</a> (Prompt Advisers, MIT)</p>
     </div>
   </footer>
 
@@ -700,7 +700,7 @@ recibo-sessao: Nesta sessêÂ£o: nenhum arquivo criado ou alterado.</pre>
     if (!_html.classList.contains('dark')) { themeToggleDarkIcon.classList.remove('hidden'); }
     else { themeToggleLightIcon.classList.remove('hidden'); }
     themeToggle.addEventListener('click', () => {
-      if (window.ARCKHê && ARCKHê.setPref) { ARCKHê.setPref('theme', _html.classList.contains('dark') ? 'claro' : 'ARCKHê-dark'); }
+      if (window.ARCKHÉ && ARCKHÉ.setPref) { ARCKHÉ.setPref('theme', _html.classList.contains('dark') ? 'claro' : 'ARCKHÉ-dark'); }
       else { _html.classList.toggle('dark'); }
       themeToggleDarkIcon.classList.toggle('hidden', _html.classList.contains('dark'));
       themeToggleLightIcon.classList.toggle('hidden', !_html.classList.contains('dark'));
@@ -721,13 +721,13 @@ recibo-sessao: Nesta sessêÂ£o: nenhum arquivo criado ou alterado.</pre>
   </script>
   <script src="../../assets/learn.js"></script>
   <script>
-    if (window.ARCKHê && typeof window.ARCKHê.init === 'function') { window.ARCKHê.init(); }
+    if (window.ARCKHÉ && typeof window.ARCKHÉ.init === 'function') { window.ARCKHÉ.init(); }
   </script>
   <script>
     window.addEventListener('DOMContentLoaded', function () {
-      if (window.ARCKHê && ARCKHê.registerCheck) {
+      if (window.ARCKHÉ && ARCKHÉ.registerCheck) {
 
-        ARCKHê.registerCheck('modulo-4-3#q1', { answer: 0, explain: {
+        ARCKHÉ.registerCheck('modulo-4-3#q1', { answer: 0, explain: {
           '0': 'Isso. Pegadinha 1 do COMO-FAZER-UM-MOD.md: funêÂ§êÂ£o auxiliar dentro do register que recebe $ faz o mêÂ³dulo nêÂ£o carregar. Mova a funêÂ§êÂ£o para o topo do arquivo.',
           '1': 'OrêÂ§amento estourado pula um hook e deixa o resto do mod funcionando. Aqui nada do mod entrou, nem o comando: o problema êÂ© anterior, no carregamento.',
           '2': 'O --debug sêÂ³ mostra o motivo; ele nêÂ£o liga hook nenhum. Use-o para achar a causa, mas a correêÂ§êÂ£o êÂ© no cêÂ³digo.'

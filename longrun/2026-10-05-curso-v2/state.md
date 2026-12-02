@@ -8,7 +8,7 @@
 - Capa (flux, cena temêÂ¡tica). Repo linnoff88-dev/ccmods-tecnico publicado (05a9576), Pages via Actions configurado.
 
 ## Falta
-- Prompts de entrevista (ARCKHê-mods + prompts-prontos): ver ~/projetos/output/cursos-mods/CONTINUAR-PROMPTS-ENTREVISTA.md
+- Prompts de entrevista (ARCKHÉ-mods + prompts-prontos): ver ~/projetos/output/cursos-mods/CONTINUAR-PROMPTS-ENTREVISTA.md
 - Pages no ar (incidente do GitHub Actions: runners nêÂ£o alocam; vigia em scratchpad/vigia-pages.sh redispara). Depois: portal (curso em platformsData + trilha ê°Å¸âÂ¥ê¯Â¸Â Claude Code + updatesData + enrichment curso:ccmods-tecnico).
 - PendêÂªncias paralelas desta sessêÂ£o:
   - claude-mods-starter-kit: Pages travado no incidente do GitHub Actions; redisparado run 37368206172. Depois: registrar EN/ES em portal/src/data/translated-courses.ts.

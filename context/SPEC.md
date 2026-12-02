@@ -1,6 +1,6 @@
 # SPEC ê¢â¬â Mods do Claude Code: curso têÂ©cnico (formato-curso-v2)
 
-Curso ARCKHê AI (aberto e gratuito) para **quem programa** e quer escrever, testar e distribuir mods do Claude Code.
+Curso ARCKHÉ AI (aberto e gratuito) para **quem programa** e quer escrever, testar e distribuir mods do Claude Code.
 TêÂ­tulo exato: **Mods do Claude Code ê¢â¬â o curso têÂ©cnico**. courseId = `ccmt`. Repo `linnoff88-dev/ccmods-tecnico`.
 Skill de formato: `~/.claude/skills/formato-curso-v2/` (erros crêÂ­ticos #1ê¢â¬â#31 valem).
 
@@ -14,7 +14,7 @@ Skill de formato: `~/.claude/skills/formato-curso-v2/` (erros crêÂ­ticos #1
 1. ReferêÂªncia oficial (vem com o Claude Code): `/tmp/claude-1000/bundled-skills/2.1.289/4a690ea2f793d25136db54dac3d94b2a/plugin-authoring/reference.md` (182 linhas) e `.../plugin-authoring/examples/{band.tsx,band-state.d.ts,pane.tsx,pane-state.d.ts,tool-call.ts}`.
 2. Tipos (20 422 linhas ê¢â¬â use grep): `.../plugin-authoring/types/claude-code.d.ts`.
 3. Kit da Prompt Advisers (MIT, **dar crêÂ©dito**): `~/projetos/claude-mods-starter-kit` ê¢â¬â 10 plugins em `plugins/`, `templates/starter-mod/`, `scripts/{check.sh,try.sh,manage.sh}`, `prompts/`, `.claude-plugin/marketplace.json`.
-4. Kit ARCKHê: `~/projetos/ARCKHê-mods` ê¢â¬â 18 mods em `mods/`, `docs/COMO-FAZER-UM-MOD.md` (estrutura, verificaêÂ§êÂ£o e **23 pegadinhas** ê¢â¬â copiar o sentido, citar a fonte), `scripts/checar-mod.sh`, modelo `mods/recibo-sessao/`.
+4. Kit ARCKHÉ: `~/projetos/ARCKHÉ-mods` ê¢â¬â 18 mods em `mods/`, `docs/COMO-FAZER-UM-MOD.md` (estrutura, verificaêÂ§êÂ£o e **23 pegadinhas** ê¢â¬â copiar o sentido, citar a fonte), `scripts/checar-mod.sh`, modelo `mods/recibo-sessao/`.
 
 ## PêÂºblico e tom
 
@@ -27,7 +27,7 @@ Skill de formato: `~/.claude/skills/formato-curso-v2/` (erros crêÂ­ticos #1
 ## Forma do cêÂ³digo (congelado)
 
 - **Primeiro mod (T1)**: a forma do kit, `hooks/starter.mjs` com `export function register(on) {ê¢â¬Â¦}` ê¢â¬â sem compilaêÂ§êÂ£o, sem tipos.
-- **A partir da T2**: a forma tipada dos exemplos oficiais e do ARCKHê-mods: `hooks/register.tsx` (ou `.ts`) com `import type { Register } from 'claude-code'` e `export const register: Register = (on, options) => {ê¢â¬Â¦}`; JSX com `h` como fêÂ¡brica; tipos de estado em `types/index.d.ts` apontado por `"types"` no `plugin.json`.
+- **A partir da T2**: a forma tipada dos exemplos oficiais e do ARCKHÉ-mods: `hooks/register.tsx` (ou `.ts`) com `import type { Register } from 'claude-code'` e `export const register: Register = (on, options) => {ê¢â¬Â¦}`; JSX com `h` como fêÂ¡brica; tipos de estado em `types/index.d.ts` apontado por `"types"` no `plugin.json`.
 - Toda funêÂ§êÂ£o que recebe `$` êÂ© declarada no topo do arquivo (pegadinha 1).
 
 ## VocabulêÂ¡rio fixo (um nome por conceito)
@@ -50,7 +50,7 @@ Tier B = da referêÂªncia oficial ou da documentaêÂ§êÂ£o dos kits 
 |---|---|---|---|
 | `claude --version` | ê¢â¬â | A | `2.1.289 (Claude Code)` |
 | `git clone https://github.com/linnoff88-dev/claude-mods-starter-kit` êÂ· `cd claude-mods-starter-kit` | README do kit | ê¢â¬â | ê¢â¬â |
-| `git clone https://github.com/linnoff88-dev/ARCKHê-mods` êÂ· `cd ARCKHê-mods` | README ARCKHê-mods | ê¢â¬â | ê¢â¬â |
+| `git clone https://github.com/linnoff88-dev/ARCKHÉ-mods` êÂ· `cd ARCKHÉ-mods` | README ARCKHÉ-mods | ê¢â¬â | ê¢â¬â |
 | `claude plugin validate templates/starter-mod` | kit | A | bloco VALIDATE |
 | `claude plugin test templates/starter-mod` | kit | A | bloco TEST |
 | `claude plugin validate <pasta-do-mod>` êÂ· `claude plugin test <pasta-do-mod>` | reference.md | A | `ê¢Åâ Validation passed` êÂ· `N pass` / `0 fail` |
@@ -58,8 +58,8 @@ Tier B = da referêÂªncia oficial ou da documentaêÂ§êÂ£o dos kits 
 | `bash scripts/try.sh terminal-pet` | kit START-HERE | B | abre uma sessêÂ£o temporêÂ¡ria sêÂ³ com o mod |
 | `bash scripts/manage.sh install user all` êÂ· `bash scripts/manage.sh disable user all` | kit | B | ê¢â¬â |
 | `claude -p "/readcount" --plugin-dir templates/starter-mod` | kit | A | `read-counter-example: Successful reads observed: 0` |
-| `claude -p "/recibo" --plugin-dir mods/recibo-sessao` | ARCKHê-mods | A | `recibo-sessao: Nesta sessêÂ£o: nenhum arquivo criado ou alterado.` |
-| `TSC=<caminho do tsc> scripts/checar-mod.sh mods/recibo-sessao` | ARCKHê-mods | A | bloco CHECAR |
+| `claude -p "/recibo" --plugin-dir mods/recibo-sessao` | ARCKHÉ-mods | A | `recibo-sessao: Nesta sessêÂ£o: nenhum arquivo criado ou alterado.` |
+| `TSC=<caminho do tsc> scripts/checar-mod.sh mods/recibo-sessao` | ARCKHÉ-mods | A | bloco CHECAR |
 | `claude --plugin-dir <pasta>` (repita a flag para vêÂ¡rios) | reference.md | B | carrega sêÂ³ nesta sessêÂ£o; pasta vigiada (hot-reload) |
 | `CLAUDE_CODE_PLUGIN_DIRS=<caminho absoluto>` | reference.md | B | igual ao `--plugin-dir`, para desktop/SDK |
 | `CLAUDE_CODE_PLUGIN_DIR_WATCH=1` | reference.md | B | vigia tambêÂ©m sessêÂµes headless longas |
@@ -113,7 +113,7 @@ TABELA DO KIT (validate + test por plugin, 2.1.289): auto-handoff 15/0 êÂ· 
 - `templates/starter-mod/.claude-plugin/plugin.json` (`name: read-counter-example`).
 - `.claude-plugin/marketplace.json` do kit (`name: claude-mods-kit`, `plugins[].source: ./plugins/<nome>`).
 - `examples/band.tsx` e `examples/pane.tsx` da referêÂªncia oficial (trechos).
-- `ARCKHê-mods/mods/recibo-sessao/` (register.tsx, types, tests/mundo.ts) e `mods/freio-de-mao`, `mods/vigia-api`, `mods/guarda-colisao`, `mods/roteador-subagente` para os exemplos de controle (trechos curtos, sempre com o caminho).
+- `ARCKHÉ-mods/mods/recibo-sessao/` (register.tsx, types, tests/mundo.ts) e `mods/freio-de-mao`, `mods/vigia-api`, `mods/guarda-colisao`, `mods/roteador-subagente` para os exemplos de controle (trechos curtos, sempre com o caminho).
 
 ### Nomes de API
 
@@ -233,7 +233,7 @@ Cada mêÂ³dulo: 6 têÂ³picos, `~35 min`. Emoji do card entre colchetes.
   2. Leia a linha de hook pulado
   3. Corrija um mêÂ³dulo que nêÂ£o carrega
   4. Corrija uma êÂ¡rvore recusada
-  5. Percorra as pegadinhas do kit ARCKHê
+  5. Percorra as pegadinhas do kit ARCKHÉ
   6. FaêÂ§a um teste de fumaêÂ§a com claude -p
 - **4.4 [ê°Å¸âÂ¦] Distribuir e projeto final** ê¢â¬â "Seu mod no marketplace" êÂ· PrêÂ¡tico
   1. Monte o marketplace.json
@@ -250,4 +250,4 @@ Um mod prêÂ³prio do Rafa: comando `/x` + faixa ou painel + estado em `$.sta
 ## PrêÂ³ximos passos (4.4 têÂ³pico 6, e landing)
 
 - Curso bêÂ¡sico de mods (v6) ê¢â¬â "em breve" (sem link atêÂ© existir).
-- `https://linnoff88-dev.github.io/arckhe-ccmods-tecnico/ (hooks clêÂ¡ssicos), `https://linnoff88-dev.github.io/arckhe-ccmods-tecnico/ (plugins de produêÂ§êÂ£o), `https://linnoff88-dev.github.io/arckhe-ccmods-tecnico/ (trilha 4: guarda e painel), repos `https://github.com/linnoff88-dev/ARCKHê-mods` e `https://github.com/linnoff88-dev/claude-mods-starter-kit`.
+- `https://linnoff88-dev.github.io/arckhe-ccmods-tecnico/ (hooks clêÂ¡ssicos), `https://linnoff88-dev.github.io/arckhe-ccmods-tecnico/ (plugins de produêÂ§êÂ£o), `https://linnoff88-dev.github.io/arckhe-ccmods-tecnico/ (trilha 4: guarda e painel), repos `https://github.com/linnoff88-dev/ARCKHÉ-mods` e `https://github.com/linnoff88-dev/claude-mods-starter-kit`.

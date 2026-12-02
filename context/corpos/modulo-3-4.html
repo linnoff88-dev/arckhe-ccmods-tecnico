@@ -35,7 +35,7 @@
     </div>
   </nav>
 
-  <header class="bg-gradient-to-br from-purple-900/30 via-dark-800 to-dark-800 py-12 border-b border-dark-600" data-ARCKHê-module="3-4" data-ARCKHê-track="3">
+  <header class="bg-gradient-to-br from-purple-900/30 via-dark-800 to-dark-800 py-12 border-b border-dark-600" data-ARCKHÉ-module="3-4" data-ARCKHÉ-track="3">
     <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
       <span class="inline-block px-3 py-1 bg-purple-500/20 text-purple-400 text-xs font-semibold rounded-full mb-4">MêâDULO 3.4</span>
       <h1 class="text-3xl sm:text-4xl font-bold mb-4">ê¢ÅÂ¨ê¯Â¸Â Comandos, ferramentas e configuraêÂ§êÂ£o</h1>
@@ -46,29 +46,29 @@
         <div class="bg-dark-800/50 rounded-lg p-3 border border-dark-600"><div class="text-xl font-bold text-purple-400">MêÂ©dio</div><div class="text-xs text-neutral-400">NêÂ­vel</div></div>
         <div class="bg-dark-800/50 rounded-lg p-3 border border-dark-600"><div class="text-xl font-bold text-purple-400">PrêÂ¡tico</div><div class="text-xs text-neutral-400">Tipo</div></div>
       </div>
-      <div data-ARCKHê-meter="modulo:3-4" class="mt-6 max-w-2xl" role="progressbar" aria-valuemin="0" aria-valuemax="100" aria-label="Progresso do mêÂ³dulo 3.4">
-        <div class="flex justify-between text-xs text-neutral-400 mb-1"><span data-ARCKHê-meter-frac>0 de 6</span><span data-ARCKHê-meter-pct>0%</span></div>
-        <div class="ARCKHê-bar"><div class="ARCKHê-bar__fill" data-ARCKHê-meter-fill></div></div>
+      <div data-ARCKHÉ-meter="modulo:3-4" class="mt-6 max-w-2xl" role="progressbar" aria-valuemin="0" aria-valuemax="100" aria-label="Progresso do mêÂ³dulo 3.4">
+        <div class="flex justify-between text-xs text-neutral-400 mb-1"><span data-ARCKHÉ-meter-frac>0 de 6</span><span data-ARCKHÉ-meter-pct>0%</span></div>
+        <div class="ARCKHÉ-bar"><div class="ARCKHÉ-bar__fill" data-ARCKHÉ-meter-fill></div></div>
       </div>
     </div>
   </header>
 
   <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-12 lg:grid lg:grid-cols-[1fr_220px] lg:gap-10">
-  <main id="conteudo" class="min-w-0" data-ARCKHê-module="3-4" data-ARCKHê-track="3">
+  <main id="conteudo" class="min-w-0" data-ARCKHÉ-module="3-4" data-ARCKHÉ-track="3">
 
     <div class="bg-amber-900/20 rounded-xl border border-amber-500/30 p-5 mb-10 text-sm text-neutral-300">
       <strong class="text-amber-400">VersêÂ£o conferida:</strong> <code>CommandSpec</code>, <code>CommandRunResult</code>, <code>ToolSpec</code> e o componente <code>CommandOutput</code> conferidos no <code>claude-code.d.ts</code> do <strong>Claude Code 2.1.289</strong>, em 05/10/2026. O <code>/recibo</code> do têÂ³pico 2 foi rodado nessa versêÂ£o; o mod de exemplo do têÂ³pico 6 passou no <code>claude plugin validate</code>.
     </div>
 
     <!-- ===================== TOPICO 1 ===================== -->
-    <section id="topico-1" data-ARCKHê-topic="modulo-3-4#topico-1" class="mb-16">
+    <section id="topico-1" data-ARCKHÉ-topic="modulo-3-4#topico-1" class="mb-16">
       <div class="flex flex-wrap items-center gap-4 mb-6">
         <span class="flex items-center justify-center w-12 h-12 rounded-full bg-purple-500/20 text-purple-400 font-bold text-xl">1</span>
         <h2 class="text-2xl font-bold flex-1">Registre um comando de barra</h2>
-        <button type="button" data-ARCKHê-doubt-toggle aria-pressed="false" class="inline-flex items-center gap-1 px-3 py-1.5 rounded-lg bg-dark-700 border border-dark-600 text-neutral-300 hover:bg-dark-600 transition-colors text-sm"><span aria-hidden="true">?</span><span>Tenho dêÂºvida</span></button>
+        <button type="button" data-ARCKHÉ-doubt-toggle aria-pressed="false" class="inline-flex items-center gap-1 px-3 py-1.5 rounded-lg bg-dark-700 border border-dark-600 text-neutral-300 hover:bg-dark-600 transition-colors text-sm"><span aria-hidden="true">?</span><span>Tenho dêÂºvida</span></button>
       </div>
-      <p data-ARCKHê-block="m3-4-t1-p1" class="text-neutral-300 mb-4 leading-relaxed">Um comando de mod nasce em duas partes, como o painel: <code>$.command.register</code> <strong class="text-purple-400">declara</strong> o <code>/nome</code> e um hook <code>command.run</code> com o matcher <code>{ command: 'nome' }</code> <strong class="text-purple-400">responde</strong>. Sem o hook, rodar o comando sêÂ³ diz que ninguêÂ©m respondeu.</p>
-      <p data-ARCKHê-block="m3-4-t1-p2" class="text-neutral-300 mb-6 leading-relaxed">O registro vai no <code>session.start</code>, que roda uma vez quando a sessêÂ£o fica pronta, antes do primeiro prompt. O comando aparece na lista do <code>/</code> a partir da prêÂ³xima tecla.</p>
+      <p data-ARCKHÉ-block="m3-4-t1-p1" class="text-neutral-300 mb-4 leading-relaxed">Um comando de mod nasce em duas partes, como o painel: <code>$.command.register</code> <strong class="text-purple-400">declara</strong> o <code>/nome</code> e um hook <code>command.run</code> com o matcher <code>{ command: 'nome' }</code> <strong class="text-purple-400">responde</strong>. Sem o hook, rodar o comando sêÂ³ diz que ninguêÂ©m respondeu.</p>
+      <p data-ARCKHÉ-block="m3-4-t1-p2" class="text-neutral-300 mb-6 leading-relaxed">O registro vai no <code>session.start</code>, que roda uma vez quando a sessêÂ£o fica pronta, antes do primeiro prompt. O comando aparece na lista do <code>/</code> a partir da prêÂ³xima tecla.</p>
 
       <div class="bg-purple-900/20 rounded-xl border border-purple-500/30 p-6 mb-6">
         <h3 class="text-base font-semibold text-purple-400 mb-3 flex items-center"><span class="mr-2">ê°Å¸â â¢</span> Novo aqui? Os campos de CommandSpec</h3>
@@ -81,7 +81,7 @@
       </div>
 
       <div class="bg-dark-800 rounded-xl border border-purple-500/30 overflow-hidden mb-6">
-        <div class="px-5 py-3 bg-purple-900/20 border-b border-purple-500/30"><span class="text-purple-400 font-semibold text-sm">ê°Å¸ââ ARCKHê-mods/mods/recibo-sessao/hooks/register.tsx (trecho)</span></div>
+        <div class="px-5 py-3 bg-purple-900/20 border-b border-purple-500/30"><span class="text-purple-400 font-semibold text-sm">ê°Å¸ââ ARCKHÉ-mods/mods/recibo-sessao/hooks/register.tsx (trecho)</span></div>
         <div class="p-5">
           <pre class="font-mono text-sm text-neutral-200 whitespace-pre-wrap bg-dark-900/60 rounded-lg p-4 border border-dark-600">on('session.start', async ($, e, next) =&gt; {
   await $.command.register({
@@ -94,21 +94,21 @@
         <div class="px-5 py-3 bg-dark-700/40 border-t border-dark-600 text-neutral-300 text-sm"><strong class="text-purple-400">O que olhar:</strong> o registro êÂ© aguardado (<code>await</code>) antes do <code>next</code>. Registrar o mesmo nome de novo substitui; o nome de um comando embutido do Claude Code êÂ© recusado. O têÂ³pico 6 mostra o que falta aqui.</div>
       </div>
       <div class="flex justify-start mt-6">
-        <button type="button" data-ARCKHê-read-toggle aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-purple-500/20 border border-purple-500/30 text-purple-400 hover:bg-purple-500/30 transition-colors">
-          <span class="ARCKHê-read-icon" aria-hidden="true">ê¢ââ¹</span><span class="ARCKHê-read-label">Marcar como lido</span>
+        <button type="button" data-ARCKHÉ-read-toggle aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-purple-500/20 border border-purple-500/30 text-purple-400 hover:bg-purple-500/30 transition-colors">
+          <span class="ARCKHÉ-read-icon" aria-hidden="true">ê¢ââ¹</span><span class="ARCKHÉ-read-label">Marcar como lido</span>
         </button>
       </div>
     </section>
 
     <!-- ===================== TOPICO 2 ===================== -->
-    <section id="topico-2" data-ARCKHê-topic="modulo-3-4#topico-2" class="mb-16">
+    <section id="topico-2" data-ARCKHÉ-topic="modulo-3-4#topico-2" class="mb-16">
       <div class="flex flex-wrap items-center gap-4 mb-6">
         <span class="flex items-center justify-center w-12 h-12 rounded-full bg-purple-500/20 text-purple-400 font-bold text-xl">2</span>
         <h2 class="text-2xl font-bold flex-1">Responda o command.run</h2>
-        <button type="button" data-ARCKHê-doubt-toggle aria-pressed="false" class="inline-flex items-center gap-1 px-3 py-1.5 rounded-lg bg-dark-700 border border-dark-600 text-neutral-300 hover:bg-dark-600 transition-colors text-sm"><span aria-hidden="true">?</span><span>Tenho dêÂºvida</span></button>
+        <button type="button" data-ARCKHÉ-doubt-toggle aria-pressed="false" class="inline-flex items-center gap-1 px-3 py-1.5 rounded-lg bg-dark-700 border border-dark-600 text-neutral-300 hover:bg-dark-600 transition-colors text-sm"><span aria-hidden="true">?</span><span>Tenho dêÂºvida</span></button>
       </div>
-      <p data-ARCKHê-block="m3-4-t2-p1" class="text-neutral-300 mb-4 leading-relaxed">O <code>e</code> do <code>command.run</code> traz <code>command</code>, <code>args</code> (o texto depois do nome), <code>origin</code> (quem rodou) e <code>presentation</code> (<code>isFullscreen</code> e <code>columns</code> da tela). O hook devolve <code>{ text, context? }</code> e <strong class="text-purple-400">nenhum modelo êÂ© chamado</strong>.</p>
-      <p data-ARCKHê-block="m3-4-t2-p2" class="text-neutral-300 mb-6 leading-relaxed"><code>text</code> vira a linha de saêÂ­da na conversa, que o modelo tambêÂ©m lêÂª depois. <code>context</code> êÂ© uma lista de notas que <strong>sêÂ³ o modelo lêÂª</strong>, gravadas depois da saêÂ­da. E <code>exitCode</code> sêÂ³ vale quando o comando êÂ© o prompt inteiro de um <code>claude -p</code>: vira o cêÂ³digo de saêÂ­da do processo.</p>
+      <p data-ARCKHÉ-block="m3-4-t2-p1" class="text-neutral-300 mb-4 leading-relaxed">O <code>e</code> do <code>command.run</code> traz <code>command</code>, <code>args</code> (o texto depois do nome), <code>origin</code> (quem rodou) e <code>presentation</code> (<code>isFullscreen</code> e <code>columns</code> da tela). O hook devolve <code>{ text, context? }</code> e <strong class="text-purple-400">nenhum modelo êÂ© chamado</strong>.</p>
+      <p data-ARCKHÉ-block="m3-4-t2-p2" class="text-neutral-300 mb-6 leading-relaxed"><code>text</code> vira a linha de saêÂ­da na conversa, que o modelo tambêÂ©m lêÂª depois. <code>context</code> êÂ© uma lista de notas que <strong>sêÂ³ o modelo lêÂª</strong>, gravadas depois da saêÂ­da. E <code>exitCode</code> sêÂ³ vale quando o comando êÂ© o prompt inteiro de um <code>claude -p</code>: vira o cêÂ³digo de saêÂ­da do processo.</p>
 
       <div class="rounded-2xl border border-purple-500/30 bg-dark-900/40 p-3 sm:p-4 mb-3 overflow-hidden">
         <svg viewBox="0 0 800 230" class="w-full h-auto" role="img" aria-label="O caminho de um comando de mod. A pessoa digita barra recibo. O evento command.run chega ao hook do mod, que devolve text e context. O text vira a linha de saêÂ­da na conversa, visêÂ­vel para a pessoa e para o modelo. O context vira uma nota escondida que sêÂ³ o modelo lêÂª. O modelo nêÂ£o êÂ© chamado em nenhum momento.">
@@ -137,8 +137,8 @@
         <div class="px-5 py-3 bg-purple-900/20 border-b border-purple-500/30"><span class="text-purple-400 font-semibold text-sm">ê°Å¸Å½Â¯ Objetivo: rodar um comando de mod sem abrir sessêÂ£o nem gastar modelo</span></div>
         <div class="p-5">
           <p class="text-sm text-neutral-400 mb-3">No terminal, na pasta onde vocêÂª guarda projetos (uma linha de cada vez):</p>
-          <pre class="font-mono text-sm text-neutral-200 whitespace-pre-wrap bg-dark-900/60 rounded-lg p-4 border border-dark-600">git clone https://github.com/linnoff88-dev/ARCKHê-mods
-cd ARCKHê-mods
+          <pre class="font-mono text-sm text-neutral-200 whitespace-pre-wrap bg-dark-900/60 rounded-lg p-4 border border-dark-600">git clone https://github.com/linnoff88-dev/ARCKHÉ-mods
+cd ARCKHÉ-mods
 claude -p "/recibo" --plugin-dir mods/recibo-sessao</pre>
           <p class="text-sm text-neutral-400 mt-3">SaêÂ­da real (Claude Code 2.1.289, 05/10/2026):</p>
           <pre class="font-mono text-sm text-neutral-200 whitespace-pre-wrap bg-dark-900/60 rounded-lg p-4 border border-dark-600">recibo-sessao: Nesta sessêÂ£o: nenhum arquivo criado ou alterado.</pre>
@@ -146,21 +146,21 @@ claude -p "/recibo" --plugin-dir mods/recibo-sessao</pre>
         <div class="px-5 py-3 bg-dark-700/40 border-t border-dark-600 text-neutral-300 text-sm"><strong class="text-purple-400">Como verificar:</strong> a linha comeêÂ§a com o nome do plugin (<code>recibo-sessao:</code>) seguido do <code>text</code> que o hook devolveu. Volta em poucos segundos: nêÂ£o houve chamada ao modelo. êâ° o teste de fumaêÂ§a mais barato que existe para um mod.</div>
       </div>
       <div class="flex justify-start mt-6">
-        <button type="button" data-ARCKHê-read-toggle aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-purple-500/20 border border-purple-500/30 text-purple-400 hover:bg-purple-500/30 transition-colors">
-          <span class="ARCKHê-read-icon" aria-hidden="true">ê¢ââ¹</span><span class="ARCKHê-read-label">Marcar como lido</span>
+        <button type="button" data-ARCKHÉ-read-toggle aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-purple-500/20 border border-purple-500/30 text-purple-400 hover:bg-purple-500/30 transition-colors">
+          <span class="ARCKHÉ-read-icon" aria-hidden="true">ê¢ââ¹</span><span class="ARCKHÉ-read-label">Marcar como lido</span>
         </button>
       </div>
     </section>
 
     <!-- ===================== TOPICO 3 ===================== -->
-    <section id="topico-3" data-ARCKHê-topic="modulo-3-4#topico-3" class="mb-16">
+    <section id="topico-3" data-ARCKHÉ-topic="modulo-3-4#topico-3" class="mb-16">
       <div class="flex flex-wrap items-center gap-4 mb-6">
         <span class="flex items-center justify-center w-12 h-12 rounded-full bg-purple-500/20 text-purple-400 font-bold text-xl">3</span>
         <h2 class="text-2xl font-bold flex-1">Desenhe a saêÂ­da do comando</h2>
-        <button type="button" data-ARCKHê-doubt-toggle aria-pressed="false" class="inline-flex items-center gap-1 px-3 py-1.5 rounded-lg bg-dark-700 border border-dark-600 text-neutral-300 hover:bg-dark-600 transition-colors text-sm"><span aria-hidden="true">?</span><span>Tenho dêÂºvida</span></button>
+        <button type="button" data-ARCKHÉ-doubt-toggle aria-pressed="false" class="inline-flex items-center gap-1 px-3 py-1.5 rounded-lg bg-dark-700 border border-dark-600 text-neutral-300 hover:bg-dark-600 transition-colors text-sm"><span aria-hidden="true">?</span><span>Tenho dêÂºvida</span></button>
       </div>
-      <p data-ARCKHê-block="m3-4-t3-p1" class="text-neutral-300 mb-4 leading-relaxed">A linha de saêÂ­da de um comando êÂ© um componente como outro qualquer: <code>CommandOutput</code>. Com um <code>ui.render</code> nele, o mod troca o texto simples por <strong class="text-purple-400">uma êÂ¡rvore desenhada dentro da conversa</strong>, onde ficariam as linhas de um comando embutido.</p>
-      <p data-ARCKHê-block="m3-4-t3-p2" class="text-neutral-300 mb-6 leading-relaxed">O matcher filtra pelo nome: <code>{ component: 'CommandOutput', props: { command: 'rafa-ping' } }</code>. O que o modelo lêÂª continua sendo o <code>text</code> que o <code>command.run</code> devolveu; a êÂ¡rvore êÂ© sêÂ³ para os olhos.</p>
+      <p data-ARCKHÉ-block="m3-4-t3-p1" class="text-neutral-300 mb-4 leading-relaxed">A linha de saêÂ­da de um comando êÂ© um componente como outro qualquer: <code>CommandOutput</code>. Com um <code>ui.render</code> nele, o mod troca o texto simples por <strong class="text-purple-400">uma êÂ¡rvore desenhada dentro da conversa</strong>, onde ficariam as linhas de um comando embutido.</p>
+      <p data-ARCKHÉ-block="m3-4-t3-p2" class="text-neutral-300 mb-6 leading-relaxed">O matcher filtra pelo nome: <code>{ component: 'CommandOutput', props: { command: 'rafa-ping' } }</code>. O que o modelo lêÂª continua sendo o <code>text</code> que o <code>command.run</code> devolveu; a êÂ¡rvore êÂ© sêÂ³ para os olhos.</p>
 
       <div class="overflow-x-auto mb-6 rounded-xl border border-dark-600">
         <table class="w-full text-sm text-left">
@@ -194,21 +194,21 @@ claude -p "/recibo" --plugin-dir mods/recibo-sessao</pre>
         <p class="text-neutral-300 text-sm">A linha de saêÂ­da fica na conversa para sempre. Uma lista grande ou algo com botêÂµes cabe melhor num painel aberto pelo prêÂ³prio comando, como o <code>/recibo</code> faz: abre o painel e devolve um <code>text</code> curto de resumo.</p>
       </div>
       <div class="flex justify-start mt-6">
-        <button type="button" data-ARCKHê-read-toggle aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-purple-500/20 border border-purple-500/30 text-purple-400 hover:bg-purple-500/30 transition-colors">
-          <span class="ARCKHê-read-icon" aria-hidden="true">ê¢ââ¹</span><span class="ARCKHê-read-label">Marcar como lido</span>
+        <button type="button" data-ARCKHÉ-read-toggle aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-purple-500/20 border border-purple-500/30 text-purple-400 hover:bg-purple-500/30 transition-colors">
+          <span class="ARCKHÉ-read-icon" aria-hidden="true">ê¢ââ¹</span><span class="ARCKHÉ-read-label">Marcar como lido</span>
         </button>
       </div>
     </section>
 
     <!-- ===================== TOPICO 4 ===================== -->
-    <section id="topico-4" data-ARCKHê-topic="modulo-3-4#topico-4" class="mb-16">
+    <section id="topico-4" data-ARCKHÉ-topic="modulo-3-4#topico-4" class="mb-16">
       <div class="flex flex-wrap items-center gap-4 mb-6">
         <span class="flex items-center justify-center w-12 h-12 rounded-full bg-purple-500/20 text-purple-400 font-bold text-xl">4</span>
         <h2 class="text-2xl font-bold flex-1">DêÂª uma ferramenta ao modelo</h2>
-        <button type="button" data-ARCKHê-doubt-toggle aria-pressed="false" class="inline-flex items-center gap-1 px-3 py-1.5 rounded-lg bg-dark-700 border border-dark-600 text-neutral-300 hover:bg-dark-600 transition-colors text-sm"><span aria-hidden="true">?</span><span>Tenho dêÂºvida</span></button>
+        <button type="button" data-ARCKHÉ-doubt-toggle aria-pressed="false" class="inline-flex items-center gap-1 px-3 py-1.5 rounded-lg bg-dark-700 border border-dark-600 text-neutral-300 hover:bg-dark-600 transition-colors text-sm"><span aria-hidden="true">?</span><span>Tenho dêÂºvida</span></button>
       </div>
-      <p data-ARCKHê-block="m3-4-t4-p1" class="text-neutral-300 mb-4 leading-relaxed">O comando êÂ© para a pessoa. Para o <strong class="text-purple-400">modelo</strong>, o mod declara uma ferramenta com <code>$.tool.register({ name, description, inputSchema })</code>. Ela aparece na lista do modelo como <code>mcp__&lt;plugin&gt;__&lt;name&gt;</code>, sem servidor MCP nenhum.</p>
-      <p data-ARCKHê-block="m3-4-t4-p2" class="text-neutral-300 mb-6 leading-relaxed">Quem atende êÂ© um hook <code>tool.call</code> com o matcher no nome completo. Os campos de entrada chegam direto no <code>e</code>; o hook devolve <code>{ result }</code>. Registrada e aguardada no <code>session.start</code>, a ferramenta jêÂ¡ estêÂ¡ na lista no primeiro turno.</p>
+      <p data-ARCKHÉ-block="m3-4-t4-p1" class="text-neutral-300 mb-4 leading-relaxed">O comando êÂ© para a pessoa. Para o <strong class="text-purple-400">modelo</strong>, o mod declara uma ferramenta com <code>$.tool.register({ name, description, inputSchema })</code>. Ela aparece na lista do modelo como <code>mcp__&lt;plugin&gt;__&lt;name&gt;</code>, sem servidor MCP nenhum.</p>
+      <p data-ARCKHÉ-block="m3-4-t4-p2" class="text-neutral-300 mb-6 leading-relaxed">Quem atende êÂ© um hook <code>tool.call</code> com o matcher no nome completo. Os campos de entrada chegam direto no <code>e</code>; o hook devolve <code>{ result }</code>. Registrada e aguardada no <code>session.start</code>, a ferramenta jêÂ¡ estêÂ¡ na lista no primeiro turno.</p>
 
       <div class="rounded-2xl border border-purple-500/30 bg-dark-900/40 p-3 sm:p-4 mb-3 overflow-hidden">
         <svg viewBox="0 0 800 220" class="w-full h-auto" role="img" aria-label="Linha do tempo de uma ferramenta de mod. No session.start, o mod chama tool.register com o nome contar_linhas. O modelo passa a ver a ferramenta mcp__meus-comandos__contar_linhas. Quando o modelo a chama, o evento tool.call com esse matcher chega ao hook do mod, que devolve result.">
@@ -276,21 +276,21 @@ on("tool.call", { tool: "mcp__session-bookmarks__bookmark_session" }, async ($, 
         </div>
       </div>
       <div class="flex justify-start mt-6">
-        <button type="button" data-ARCKHê-read-toggle aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-purple-500/20 border border-purple-500/30 text-purple-400 hover:bg-purple-500/30 transition-colors">
-          <span class="ARCKHê-read-icon" aria-hidden="true">ê¢ââ¹</span><span class="ARCKHê-read-label">Marcar como lido</span>
+        <button type="button" data-ARCKHÉ-read-toggle aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-purple-500/20 border border-purple-500/30 text-purple-400 hover:bg-purple-500/30 transition-colors">
+          <span class="ARCKHÉ-read-icon" aria-hidden="true">ê¢ââ¹</span><span class="ARCKHÉ-read-label">Marcar como lido</span>
         </button>
       </div>
     </section>
 
     <!-- ===================== TOPICO 5 ===================== -->
-    <section id="topico-5" data-ARCKHê-topic="modulo-3-4#topico-5" class="mb-16">
+    <section id="topico-5" data-ARCKHÉ-topic="modulo-3-4#topico-5" class="mb-16">
       <div class="flex flex-wrap items-center gap-4 mb-6">
         <span class="flex items-center justify-center w-12 h-12 rounded-full bg-purple-500/20 text-purple-400 font-bold text-xl">5</span>
         <h2 class="text-2xl font-bold flex-1">Leia as opêÂ§êÂµes do /config</h2>
-        <button type="button" data-ARCKHê-doubt-toggle aria-pressed="false" class="inline-flex items-center gap-1 px-3 py-1.5 rounded-lg bg-dark-700 border border-dark-600 text-neutral-300 hover:bg-dark-600 transition-colors text-sm"><span aria-hidden="true">?</span><span>Tenho dêÂºvida</span></button>
+        <button type="button" data-ARCKHÉ-doubt-toggle aria-pressed="false" class="inline-flex items-center gap-1 px-3 py-1.5 rounded-lg bg-dark-700 border border-dark-600 text-neutral-300 hover:bg-dark-600 transition-colors text-sm"><span aria-hidden="true">?</span><span>Tenho dêÂºvida</span></button>
       </div>
-      <p data-ARCKHê-block="m3-4-t5-p1" class="text-neutral-300 mb-4 leading-relaxed">O que a pessoa pode ajustar vai no <code>userConfig</code> do <code>plugin.json</code> (mêÂ³dulo 1.2). Cada campo que nêÂ£o êÂ© segredo <strong class="text-purple-400">vira uma linha no <code>/config</code></strong>. O valor escolhido chega no segundo parêÂ¢metro de <code>register(on, options)</code>.</p>
-      <p data-ARCKHê-block="m3-4-t5-p2" class="text-neutral-300 mb-6 leading-relaxed">Mudar a opêÂ§êÂ£o no <code>/config</code> recarrega o mêÂ³dulo com o novo <code>options</code>. Por isso o mod lêÂª as opêÂ§êÂµes no corpo do <code>register</code> e nêÂ£o precisa vigiar nada. Um campo <code>string</code> com <code>options</code> vira um seletor sêÂ³ com aqueles valores.</p>
+      <p data-ARCKHÉ-block="m3-4-t5-p1" class="text-neutral-300 mb-4 leading-relaxed">O que a pessoa pode ajustar vai no <code>userConfig</code> do <code>plugin.json</code> (mêÂ³dulo 1.2). Cada campo que nêÂ£o êÂ© segredo <strong class="text-purple-400">vira uma linha no <code>/config</code></strong>. O valor escolhido chega no segundo parêÂ¢metro de <code>register(on, options)</code>.</p>
+      <p data-ARCKHÉ-block="m3-4-t5-p2" class="text-neutral-300 mb-6 leading-relaxed">Mudar a opêÂ§êÂ£o no <code>/config</code> recarrega o mêÂ³dulo com o novo <code>options</code>. Por isso o mod lêÂª as opêÂ§êÂµes no corpo do <code>register</code> e nêÂ£o precisa vigiar nada. Um campo <code>string</code> com <code>options</code> vira um seletor sêÂ³ com aqueles valores.</p>
 
       <div class="grid grid-cols-1 md:grid-cols-2 gap-6 mb-6">
         <div class="bg-dark-800 rounded-xl border border-purple-500/30 overflow-hidden">
@@ -339,21 +339,21 @@ on("tool.call", { tool: "mcp__session-bookmarks__bookmark_session" }, async ($, 
         <p class="text-neutral-300 text-sm">Cada linha do <code>/config</code>, do engine e de todo plugin, pode ser lida com <code>$.config.list()</code>. êÅ¡til para um mod que se adapta ao tema da pessoa. Mudar a de outro (<code>$.config.set</code>) êÂ© possêÂ­vel, mas êÂ© o tipo de coisa que precisa estar escrita no README.</p>
       </div>
       <div class="flex justify-start mt-6">
-        <button type="button" data-ARCKHê-read-toggle aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-purple-500/20 border border-purple-500/30 text-purple-400 hover:bg-purple-500/30 transition-colors">
-          <span class="ARCKHê-read-icon" aria-hidden="true">ê¢ââ¹</span><span class="ARCKHê-read-label">Marcar como lido</span>
+        <button type="button" data-ARCKHÉ-read-toggle aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-purple-500/20 border border-purple-500/30 text-purple-400 hover:bg-purple-500/30 transition-colors">
+          <span class="ARCKHÉ-read-icon" aria-hidden="true">ê¢ââ¹</span><span class="ARCKHÉ-read-label">Marcar como lido</span>
         </button>
       </div>
     </section>
 
     <!-- ===================== TOPICO 6 ===================== -->
-    <section id="topico-6" data-ARCKHê-topic="modulo-3-4#topico-6" class="mb-16">
+    <section id="topico-6" data-ARCKHÉ-topic="modulo-3-4#topico-6" class="mb-16">
       <div class="flex flex-wrap items-center gap-4 mb-6">
         <span class="flex items-center justify-center w-12 h-12 rounded-full bg-purple-500/20 text-purple-400 font-bold text-xl">6</span>
         <h2 class="text-2xl font-bold flex-1">Evite colisêÂ£o de nomes</h2>
-        <button type="button" data-ARCKHê-doubt-toggle aria-pressed="false" class="inline-flex items-center gap-1 px-3 py-1.5 rounded-lg bg-dark-700 border border-dark-600 text-neutral-300 hover:bg-dark-600 transition-colors text-sm"><span aria-hidden="true">?</span><span>Tenho dêÂºvida</span></button>
+        <button type="button" data-ARCKHÉ-doubt-toggle aria-pressed="false" class="inline-flex items-center gap-1 px-3 py-1.5 rounded-lg bg-dark-700 border border-dark-600 text-neutral-300 hover:bg-dark-600 transition-colors text-sm"><span aria-hidden="true">?</span><span>Tenho dêÂºvida</span></button>
       </div>
-      <p data-ARCKHê-block="m3-4-t6-p1" class="text-neutral-300 mb-4 leading-relaxed">Visto ao vivo no kit ARCKHê: <code>$.command.register</code> êÂ© <strong class="text-purple-400">recusado</strong> quando a pessoa jêÂ¡ tem uma skill ou comando com o mesmo nome. A recusa rejeita a promessa e, sem tratamento, <strong>derruba o hook <code>session.start</code> inteiro</strong>: os registros que viriam depois nêÂ£o acontecem.</p>
-      <p data-ARCKHê-block="m3-4-t6-p2" class="text-neutral-300 mb-6 leading-relaxed">O registro do <code>recibo-sessao</code> (têÂ³pico 1) nêÂ£o tem essa proteêÂ§êÂ£o: ele sêÂ³ registra um comando, mas com uma skill <code>/recibo</code> instalada o hook falharia. A correêÂ§êÂ£o êÂ© pequena: <strong>cada registro com o seu prêÂ³prio <code>.catch</code></strong>, e nomes pouco comuns.</p>
+      <p data-ARCKHÉ-block="m3-4-t6-p1" class="text-neutral-300 mb-4 leading-relaxed">Visto ao vivo no kit ARCKHÉ: <code>$.command.register</code> êÂ© <strong class="text-purple-400">recusado</strong> quando a pessoa jêÂ¡ tem uma skill ou comando com o mesmo nome. A recusa rejeita a promessa e, sem tratamento, <strong>derruba o hook <code>session.start</code> inteiro</strong>: os registros que viriam depois nêÂ£o acontecem.</p>
+      <p data-ARCKHÉ-block="m3-4-t6-p2" class="text-neutral-300 mb-6 leading-relaxed">O registro do <code>recibo-sessao</code> (têÂ³pico 1) nêÂ£o tem essa proteêÂ§êÂ£o: ele sêÂ³ registra um comando, mas com uma skill <code>/recibo</code> instalada o hook falharia. A correêÂ§êÂ£o êÂ© pequena: <strong>cada registro com o seu prêÂ³prio <code>.catch</code></strong>, e nomes pouco comuns.</p>
 
       <div class="grid grid-cols-1 md:grid-cols-2 gap-6 mb-6">
         <div class="bg-dark-800 rounded-xl p-6 border border-purple-500/30">
@@ -453,18 +453,18 @@ claude -p "/rafa-palavras um dois trêÂªs" --plugin-dir meus-comandos</pre>
         <p class="text-neutral-300 text-sm">O <code>.catch</code> da registration do <code>on(...)</code> (mêÂ³dulo 2.2) responde pelo hook inteiro: êÂ© tarde demais para salvar o segundo comando. Aqui o <code>.catch</code> êÂ© o da promessa de cada <code>register</code>, para uma recusa nêÂ£o levar as outras junto.</p>
       </div>
 
-      <div class="bg-dark-800 rounded-xl border border-dark-600 p-6 mb-6" data-ARCKHê-check="modulo-3-4#q1">
+      <div class="bg-dark-800 rounded-xl border border-dark-600 p-6 mb-6" data-ARCKHÉ-check="modulo-3-4#q1">
         <p class="font-medium mb-4">Teste rêÂ¡pido (opcional): o mod do Rafa registra <code>/status</code> e depois <code>/rafa-relatorio</code> no mesmo <code>session.start</code>, sem <code>.catch</code>. Nenhum dos dois aparece. O que houve?</p>
         <div class="space-y-2">
-          <button type="button" data-ARCKHê-check-option="0" class="block w-full text-left px-4 py-2 rounded-lg bg-dark-700 border border-dark-600 hover:bg-dark-600 transition-colors text-sm">O registro de <code>/status</code> foi recusado e derrubou o hook antes do segundo registro.</button>
-          <button type="button" data-ARCKHê-check-option="1" class="block w-full text-left px-4 py-2 rounded-lg bg-dark-700 border border-dark-600 hover:bg-dark-600 transition-colors text-sm">Um mod sêÂ³ pode registrar um comando por sessêÂ£o.</button>
-          <button type="button" data-ARCKHê-check-option="2" class="block w-full text-left px-4 py-2 rounded-lg bg-dark-700 border border-dark-600 hover:bg-dark-600 transition-colors text-sm">Comandos de mod sêÂ³ aparecem depois do primeiro prompt.</button>
+          <button type="button" data-ARCKHÉ-check-option="0" class="block w-full text-left px-4 py-2 rounded-lg bg-dark-700 border border-dark-600 hover:bg-dark-600 transition-colors text-sm">O registro de <code>/status</code> foi recusado e derrubou o hook antes do segundo registro.</button>
+          <button type="button" data-ARCKHÉ-check-option="1" class="block w-full text-left px-4 py-2 rounded-lg bg-dark-700 border border-dark-600 hover:bg-dark-600 transition-colors text-sm">Um mod sêÂ³ pode registrar um comando por sessêÂ£o.</button>
+          <button type="button" data-ARCKHÉ-check-option="2" class="block w-full text-left px-4 py-2 rounded-lg bg-dark-700 border border-dark-600 hover:bg-dark-600 transition-colors text-sm">Comandos de mod sêÂ³ aparecem depois do primeiro prompt.</button>
         </div>
-        <div data-ARCKHê-check-feedback class="mt-4 text-sm" role="status" aria-live="polite"></div>
+        <div data-ARCKHÉ-check-feedback class="mt-4 text-sm" role="status" aria-live="polite"></div>
       </div>
       <div class="flex justify-start mt-6">
-        <button type="button" data-ARCKHê-read-toggle aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-purple-500/20 border border-purple-500/30 text-purple-400 hover:bg-purple-500/30 transition-colors">
-          <span class="ARCKHê-read-icon" aria-hidden="true">ê¢ââ¹</span><span class="ARCKHê-read-label">Marcar como lido</span>
+        <button type="button" data-ARCKHÉ-read-toggle aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-purple-500/20 border border-purple-500/30 text-purple-400 hover:bg-purple-500/30 transition-colors">
+          <span class="ARCKHÉ-read-icon" aria-hidden="true">ê¢ââ¹</span><span class="ARCKHÉ-read-label">Marcar como lido</span>
         </button>
       </div>
     </section>
@@ -493,8 +493,8 @@ claude -p "/rafa-palavras um dois trêÂªs" --plugin-dir meus-comandos</pre>
   </main>
 
   <aside class="hidden lg:block">
-    <nav data-ARCKHê-toc aria-label="êÂndice da pêÂ¡gina" class="sticky top-24">
-      <p class="text-sm text-neutral-400 mb-3"><span data-ARCKHê-section-counter>SeêÂ§êÂ£o 1 de 6</span></p>
+    <nav data-ARCKHÉ-toc aria-label="êÂndice da pêÂ¡gina" class="sticky top-24">
+      <p class="text-sm text-neutral-400 mb-3"><span data-ARCKHÉ-section-counter>SeêÂ§êÂ£o 1 de 6</span></p>
       <ol class="space-y-2 text-sm">
         <li><a href="#topico-1" class="text-neutral-400 hover:text-purple-400">1. Registrar</a></li>
         <li><a href="#topico-2" class="text-neutral-400 hover:text-purple-400">2. command.run</a></li>
@@ -507,7 +507,7 @@ claude -p "/rafa-palavras um dois trêÂªs" --plugin-dir meus-comandos</pre>
   </aside>
   </div>
 <!--CHECKS-->
-        ARCKHê.registerCheck('modulo-3-4#q1', { answer: 0, explain: {
+        ARCKHÉ.registerCheck('modulo-3-4#q1', { answer: 0, explain: {
           '0': 'Isso. /status êÂ© nome comum (e de comando embutido): o registro êÂ© recusado, a promessa rejeita e o session.start cai antes do segundo. Um .catch por registro resolve.',
           '1': 'Um mod pode registrar vêÂ¡rios; o session-bookmarks do kit registra comando e duas ferramentas.',
           '2': 'Registrados no session.start, aparecem na lista do / desde a primeira tecla.'
