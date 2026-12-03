@@ -14,7 +14,7 @@ Skill de formato: `~/.claude/skills/formato-curso-v2/` (erros crêÂ­ticos #1
 1. ReferêÂªncia oficial (vem com o Claude Code): `/tmp/claude-1000/bundled-skills/2.1.289/4a690ea2f793d25136db54dac3d94b2a/plugin-authoring/reference.md` (182 linhas) e `.../plugin-authoring/examples/{band.tsx,band-state.d.ts,pane.tsx,pane-state.d.ts,tool-call.ts}`.
 2. Tipos (20 422 linhas ê¢â¬â use grep): `.../plugin-authoring/types/claude-code.d.ts`.
 3. Kit da Prompt Advisers (MIT, **dar crêÂ©dito**): `~/projetos/claude-mods-starter-kit` ê¢â¬â 10 plugins em `plugins/`, `templates/starter-mod/`, `scripts/{check.sh,try.sh,manage.sh}`, `prompts/`, `.claude-plugin/marketplace.json`.
-4. Kit ARCKHÉ: `~/projetos/ARCKHÉ-mods` ê¢â¬â 18 mods em `mods/`, `docs/COMO-FAZER-UM-MOD.md` (estrutura, verificaêÂ§êÂ£o e **23 pegadinhas** ê¢â¬â copiar o sentido, citar a fonte), `scripts/checar-mod.sh`, modelo `mods/recibo-sessao/`.
+4. Kit ARCKHÉ: `~/projetos/arckhe-inema-mods` ê¢â¬â 18 mods em `mods/`, `docs/COMO-FAZER-UM-MOD.md` (estrutura, verificaêÂ§êÂ£o e **23 pegadinhas** ê¢â¬â copiar o sentido, citar a fonte), `scripts/checar-mod.sh`, modelo `mods/recibo-sessao/`.
 
 ## PêÂºblico e tom
 
@@ -50,7 +50,7 @@ Tier B = da referêÂªncia oficial ou da documentaêÂ§êÂ£o dos kits 
 |---|---|---|---|
 | `claude --version` | ê¢â¬â | A | `2.1.289 (Claude Code)` |
 | `git clone https://github.com/linnoff88-dev/claude-mods-starter-kit` êÂ· `cd claude-mods-starter-kit` | README do kit | ê¢â¬â | ê¢â¬â |
-| `git clone https://github.com/linnoff88-dev/ARCKHÉ-mods` êÂ· `cd ARCKHÉ-mods` | README ARCKHÉ-mods | ê¢â¬â | ê¢â¬â |
+| `git clone https://github.com/linnoff88-dev/arckhe-inema-mods` êÂ· `cd ARCKHÉ-mods` | README ARCKHÉ-mods | ê¢â¬â | ê¢â¬â |
 | `claude plugin validate templates/starter-mod` | kit | A | bloco VALIDATE |
 | `claude plugin test templates/starter-mod` | kit | A | bloco TEST |
 | `claude plugin validate <pasta-do-mod>` êÂ· `claude plugin test <pasta-do-mod>` | reference.md | A | `ê¢Åâ Validation passed` êÂ· `N pass` / `0 fail` |
@@ -250,4 +250,4 @@ Um mod prêÂ³prio do Rafa: comando `/x` + faixa ou painel + estado em `$.sta
 ## PrêÂ³ximos passos (4.4 têÂ³pico 6, e landing)
 
 - Curso bêÂ¡sico de mods (v6) ê¢â¬â "em breve" (sem link atêÂ© existir).
-- `https://linnoff88-dev.github.io/arckhe-ccmods-tecnico/ (hooks clêÂ¡ssicos), `https://linnoff88-dev.github.io/arckhe-ccmods-tecnico/ (plugins de produêÂ§êÂ£o), `https://linnoff88-dev.github.io/arckhe-ccmods-tecnico/ (trilha 4: guarda e painel), repos `https://github.com/linnoff88-dev/ARCKHÉ-mods` e `https://github.com/linnoff88-dev/claude-mods-starter-kit`.
+- `https://linnoff88-dev.github.io/arckhe-ccmods-tecnico/ (hooks clêÂ¡ssicos), `https://linnoff88-dev.github.io/arckhe-ccmods-tecnico/ (plugins de produêÂ§êÂ£o), `https://linnoff88-dev.github.io/arckhe-ccmods-tecnico/ (trilha 4: guarda e painel), repos `https://github.com/linnoff88-dev/arckhe-inema-mods` e `https://github.com/linnoff88-dev/claude-mods-starter-kit`.
