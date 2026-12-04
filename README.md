@@ -21,8 +21,8 @@ Tudo foi rodado no **Claude Code 2.1.289**, em 05/10/2026. A API de mods está e
 
 ## Material usado
 
-- [Claude Mods Starter Kit](https://github.com/promptadvisers/claude-mods-starter-kit) — da Prompt Advisers, licença MIT (espelho: [linnoff88-dev/claude-mods-starter-kit](https://github.com/linnoff88-dev/claude-mods-starter-kit)).
-- [linnoff88-dev/arckhe-mods](https://github.com/linnoff88-dev/arckhe-mods) — 18 mods em português com testes e o guia das pegadinhas.
+- [Claude Mods Starter Kit](https://github.com/promptadvisers/claude-mods-starter-kit) — da Prompt Advisers, licença MIT (espelho: [linnoff88-dev/claude-mods-starter-kit](https://github.com/linnoff88-dev/arckhe-claude-mods-starter-kit)).
+- [linnoff88-dev/arckhe-mods](https://github.com/linnoff88-dev/arckhe-ccmods-tecnico) — 18 mods em português com testes e o guia das pegadinhas.
 - A referência `plugin-authoring` que vem com o Claude Code.
 
 ## Manutenção
@@ -32,6 +32,6 @@ Edite `context/corpos/`, rode `python3 scripts/montar.py` e `python3 scripts/lin
 
 ## Mais no ARCKHÉ AI
 
-- [Ficha completa deste curso](https://linnoff88-dev.github.io/arckhe-ccmods-tecnico/cursos/314-mods-do-claude-code-o-curso-tecnico/)
-- [Guia: como aprender inteligência artificial](https://linnoff88-dev.github.io/arckhe-ccmods-tecnico/aprender-inteligencia-artificial/)
-- [Todos os cursos](https://linnoff88-dev.github.io/arckhe-ccmods-tecnico/cursos/)
+- [Ficha completa deste curso](https://linnoff88-dev.github.io/arckhe-ccmods-tecnico/)
+- [Guia: como aprender inteligência artificial](https://linnoff88-dev.github.io/arckhe-ccmods-tecnico/)
+- [Todos os cursos](https://linnoff88-dev.github.io/arckhe-ccmods-tecnico/)

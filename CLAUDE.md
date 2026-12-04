@@ -1,11 +1,11 @@
-# CLAUDE.md ê¢â¬â ccmods-tecnico
+# CLAUDE.md — ccmods-tecnico
 
-Curso "Mods do Claude Code ê¢â¬â o curso têÂ©cnico" no formato `formato-curso-v2` (4 trilhas êâ 4 mêÂ³dulos êâ 6 têÂ³picos). courseId `ccmt`.
+Curso "Mods do Claude Code — o curso técnico" no formato `formato-curso-v2` (4 trilhas × 4 módulos × 6 tópicos). courseId `ccmt`.
 
-- Regras, mapa congelado e comandos permitidos: `context/SPEC.md`. Todo comando e todo nome de API do curso tem de existir (Tier A rodado em 05/10/2026 no Claude Code 2.1.289, ou na referêÂªncia oficial / docs dos kits).
-- As pêÂ¡ginas sêÂ£o **montadas**: edite `context/corpos/*.html` e rode `python3 scripts/montar.py` e `python3 scripts/lint.py` (precisa `LINT OK`; o lint confere `$.noun.mêÂ©todo`, `on('evento'` e subcomandos `claude` contra o `claude-code.d.ts` 2.1.289). NêÂ£o edite `curso/**/*.html` nem `index.html` êÂ  mêÂ£o.
-- Fontes: referêÂªncia `plugin-authoring` do Claude Code, `~/projetos/claude-mods-starter-kit` (Prompt Advisers, MIT ê¢â¬â dar crêÂ©dito) e `~/projetos/arckhe-inema-mods`. NêÂ£o editar os kits.
-- Sem API externa sem autorizaêÂ§êÂ£o explêÂ­cita.
+- Regras, mapa congelado e comandos permitidos: `context/SPEC.md`. Todo comando e todo nome de API do curso tem de existir (Tier A rodado em 05/10/2026 no Claude Code 2.1.289, ou na referência oficial / docs dos kits).
+- As páginas são **montadas**: edite `context/corpos/*.html` e rode `python3 scripts/montar.py` e `python3 scripts/lint.py` (precisa `LINT OK`; o lint confere `$.noun.método`, `on('evento'` e subcomandos `claude` contra o `claude-code.d.ts` 2.1.289). Não edite `curso/**/*.html` nem `index.html` à mão.
+- Fontes: referência `plugin-authoring` do Claude Code, `~/projetos/claude-mods-starter-kit` (Prompt Advisers, MIT — dar crédito) e `~/projetos/arckhe-inema-mods`. Não editar os kits.
+- Sem API externa sem autorização explícita.
 - Conta git: `linnoff88-dev <linnoff88-dev@gmail.com>`. Publicar = push; GitHub Pages via Actions (raiz).
 
 ## Self-learning
@@ -14,4 +14,4 @@ When I correct you, or you catch yourself making a mistake: before continuing, a
 
 ## Lessons
 
-- Agentes paralelos copiam do modelo congelado (`context/corpos/modulo-1-1.html`) por marcador de texto, nunca por nêÂºmero de linha; ninguêÂ©m edita o modelo durante o lote.
+- Agentes paralelos copiam do modelo congelado (`context/corpos/modulo-1-1.html`) por marcador de texto, nunca por número de linha; ninguém edita o modelo durante o lote.
