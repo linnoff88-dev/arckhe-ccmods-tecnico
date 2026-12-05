@@ -59,7 +59,7 @@ T = {
  ('✍️', 'on adiciona, options lê a config', 'A função exportada recebe on, para registrar hooks, e options, com os valores dos campos que o manifesto declara em userConfig.', 'É a única porta de entrada do mod: tudo o que ele faz começa nessa função.', 'register, on(evento, matcher?, hook), options, userConfig.'),
  ('🎛️', '$, e e next', 'Todo hook tem a forma ($, e, next): $ é a interface do engine, e é a entrada do evento e next(e) passa adiante na cadeia.', 'Esses três nomes aparecem em todo exemplo do curso; dominá-los é ler qualquer mod.', '$, e, next, cadeia, resultado do evento.'),
  ('📦', 'sem DOM, sem Node', 'O módulo é um ES module que roda num ambiente próprio, sem DOM e sem Node; tudo fora dele é alcançado pelo $.', 'Evita o erro mais comum de quem chega: importar fs do Node ou usar import() dinâmico, que não carregam.', 'ES module, ambiente isolado, $ como única saída, import estático.'),
- ('🗺️', 'quatro trilhas, dois kits', 'O caminho do curso, do primeiro mod ao marketplace, e os dois kits usados: o Claude Mods Starter Kit (Prompt Advisers, MIT) e o inema-mods.', 'Você sabe de onde vem cada exemplo e em que versão foi conferido: Claude Code 2.1.289.', 'starter kit, inema-mods, versão 2.1.289, acesso antecipado.'),
+ ('🗺️', 'quatro trilhas, dois kits', 'O caminho do curso, do primeiro mod ao marketplace, e os dois kits usados: o Claude Mods Starter Kit (Prompt Advisers, MIT) e o arckhe-mods.', 'Você sabe de onde vem cada exemplo e em que versão foi conferido: Claude Code 2.1.289.', 'starter kit, arckhe-mods, versão 2.1.289, acesso antecipado.'),
 ],
 '1-2': [
  ('🌳', 'três arquivos', 'A pasta do mod com .claude-plugin/plugin.json, hooks/hooks.json e o módulo de hooks, mais tests/ quando houver teste.', 'Com a árvore certa o Claude Code acha o mod; com um nome trocado, nada carrega e nada avisa alto.', 'pasta do plugin, .claude-plugin, hooks/, tests/.'),
@@ -155,7 +155,7 @@ T = {
  ('🙋', '$.ui.ask', 'Perguntar ao humano com opções antes de seguir, com a opção segura primeiro e um .catch para quando não há tela.', 'Sem tela (claude -p) ou sem resposta, o mod precisa de um padrão seguro e explícito.', '$.ui.ask, opção segura, .catch, afk.'),
  ('🔀', 'agent.spawn', 'Hookar agent.spawn para escolher o modelo de um subagente antes de ele rodar, como faz o roteador-subagente.', 'Tarefas simples em modelo menor economizam uso sem mudar o fluxo.', 'agent.spawn, subagente, modelo, roteador-subagente.'),
  ('🔐', 'não passar por cima', 'Um mod não deve afrouxar o que o usuário configurou: negar é ok, liberar o que estava bloqueado não.', 'Mod que fura permissão vira risco de segurança para quem instala.', 'permissões, classic.PreToolUse, menor privilégio.'),
- ('🧯', 'freio-de-mao', 'Ler a guarda do inema-mods que mede o estrago de um comando destrutivo e pergunta antes: prosseguir, lixeira, backup ou cancelar.', 'É um mod de controle real, curto, com teste e caminho para sessão sem tela.', 'freio-de-mao, $.process.run, $.ui.ask, $.ui.toast.'),
+ ('🧯', 'freio-de-mao', 'Ler a guarda do arckhe-mods que mede o estrago de um comando destrutivo e pergunta antes: prosseguir, lixeira, backup ou cancelar.', 'É um mod de controle real, curto, com teste e caminho para sessão sem tela.', 'freio-de-mao, $.process.run, $.ui.ask, $.ui.toast.'),
 ],
 '4-2': [
  ('🧪', 'o engine sem modelo', 'O claude plugin test roda os *.test.ts com o engine de verdade; os hooks do teste ficam abaixo do plugin e fazem o papel do engine.', 'Testa o mod como ele roda numa sessão, sem gastar modelo.', 'claude plugin test, claude-code/testing, test, expect, mock.'),
@@ -170,7 +170,7 @@ T = {
  ('📃', 'plugin, evento, motivo', 'A linha do hook pulado traz o plugin, o evento e o nome do erro; o texto da primeira, encurtado, aparece na transcrição.', 'Ler essa linha é metade da depuração.', 'hook pulado, motivo, transcrição.'),
  ('🧱', 'import() e sufixo', 'Módulo com import() dinâmico, arquivo com sufixo fora da lista ou caminho errado no hooks.json não carregam.', 'São as causas mais comuns de "o mod sumiu".', 'import(), sufixo, hooks.json, validate.'),
  ('🪟', 'elemento que não existe', 'Achar no log a linha da árvore que não valida e trocar o elemento ou a prop que a superfície não aceita.', 'Sem isso o engine continua desenhando o dele e você não vê o seu.', 'ui.render refused, elemento, prop.'),
- ('📋', '23 pegadinhas', 'A lista do docs/COMO-FAZER-UM-MOD.md do inema-mods: funções com $ no topo, mocks, opção segura primeiro e as outras.', 'Cada pegadinha foi um erro real; ler antes poupa o mesmo erro.', 'COMO-FAZER-UM-MOD.md, pegadinhas, checar-mod.sh.'),
+ ('📋', '23 pegadinhas', 'A lista do docs/COMO-FAZER-UM-MOD.md do arckhe-mods: funções com $ no topo, mocks, opção segura primeiro e as outras.', 'Cada pegadinha foi um erro real; ler antes poupa o mesmo erro.', 'COMO-FAZER-UM-MOD.md, pegadinhas, checar-mod.sh.'),
  ('💨', 'o comando responde?', 'Rodar o comando do mod com claude -p e --plugin-dir e conferir a resposta sem abrir sessão interativa.', 'Fumaça rápida antes de qualquer commit.', 'claude -p, --plugin-dir, teste de fumaça.'),
 ],
 '4-4': [
@@ -273,7 +273,7 @@ def trilha(n):
     emo, nome = NOMES[n]
     mids = [f'{n}-{k}' for k in range(1, 5)]
     out = [f'<!--TITLE: Trilha {n} · {nome} -->']
-    out.append(f'''  <header class="bg-gradient-to-br from-{cor}-900/30 via-dark-800 to-dark-800 py-12 border-b border-dark-600" data-inema-track="{n}">
+    out.append(f'''  <header class="bg-gradient-to-br from-{cor}-900/30 via-dark-800 to-dark-800 py-12 border-b border-dark-600" data-arckhe-track="{n}">
     <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 lg:grid lg:grid-cols-[1fr_380px] lg:gap-10 lg:items-center">
       <div>
         <span class="inline-block px-3 py-1 bg-{cor}-500/20 text-{cor}-400 text-xs font-semibold rounded-full mb-4">TRILHA {n}</span>
@@ -285,9 +285,9 @@ def trilha(n):
           <div class="bg-dark-800/50 rounded-lg p-3 border border-dark-600"><div class="text-xl font-bold text-{cor}-400">~2h20</div><div class="text-xs text-neutral-400">Duração</div></div>
           <div class="bg-dark-800/50 rounded-lg p-3 border border-dark-600"><div class="text-xl font-bold text-{cor}-400">{NIVEL[n]}</div><div class="text-xs text-neutral-400">Nível</div></div>
         </div>
-        <div data-inema-meter="trilha:{n}" class="mt-6 max-w-2xl" role="progressbar" aria-valuemin="0" aria-valuemax="100" aria-label="Progresso da trilha {n}">
-          <div class="flex justify-between text-xs text-neutral-400 mb-1"><span data-inema-meter-frac>0 de 24</span><span data-inema-meter-pct>0%</span></div>
-          <div class="inema-bar"><div class="inema-bar__fill" data-inema-meter-fill></div></div>
+        <div data-arckhe-meter="trilha:{n}" class="mt-6 max-w-2xl" role="progressbar" aria-valuemin="0" aria-valuemax="100" aria-label="Progresso da trilha {n}">
+          <div class="flex justify-between text-xs text-neutral-400 mb-1"><span data-arckhe-meter-frac>0 de 24</span><span data-arckhe-meter-pct>0%</span></div>
+          <div class="arckhe-bar"><div class="arckhe-bar__fill" data-arckhe-meter-fill></div></div>
         </div>
       </div>
       <div class="mt-8 lg:mt-0 rounded-2xl border border-{cor}-500/30 bg-dark-900/40 p-3 overflow-hidden">
@@ -296,7 +296,7 @@ def trilha(n):
     </div>
   </header>
 
-  <main id="conteudo" class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-12" data-inema-track="{n}">
+  <main id="conteudo" class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-12" data-arckhe-track="{n}">
 
     <section class="mb-12">
       <h2 class="text-2xl font-bold mb-6">Mapa da trilha</h2>
@@ -316,14 +316,14 @@ def trilha(n):
     for mid in mids:
         M = MODS[mid]; num = mid.replace('-', '.')
         out.append(f'''    <!-- ===== MODULO {num} ===== -->
-    <div id="modulo-{mid}" data-inema-module="{mid}" data-inema-track="{n}" class="bg-dark-800 rounded-xl border border-dark-600 mb-6">
+    <div id="modulo-{mid}" data-arckhe-module="{mid}" data-arckhe-track="{n}" class="bg-dark-800 rounded-xl border border-dark-600 mb-6">
       <div class="p-6 border-b border-dark-600">
         <div class="flex items-center justify-between mb-2"><span class="text-{cor}-400 font-bold">{num}</span><span class="text-xs text-neutral-500">{M['tipo']} · ~35 min</span></div>
         <h3 class="text-2xl font-bold mb-2">{M['emoji']} {E(M['titulo'])}</h3>
         <p class="text-neutral-400 text-sm">{E(MOD_DESC[mid])}</p>
-        <div data-inema-meter="modulo:{mid}" class="mt-4" role="progressbar" aria-valuemin="0" aria-valuemax="100" aria-label="Progresso do módulo {num}">
-          <div class="flex justify-between text-xs text-neutral-400 mb-1"><span data-inema-meter-frac>0 de 6</span><span data-inema-meter-pct>0%</span></div>
-          <div class="inema-bar"><div class="inema-bar__fill" data-inema-meter-fill></div></div>
+        <div data-arckhe-meter="modulo:{mid}" class="mt-4" role="progressbar" aria-valuemin="0" aria-valuemax="100" aria-label="Progresso do módulo {num}">
+          <div class="flex justify-between text-xs text-neutral-400 mb-1"><span data-arckhe-meter-frac>0 de 6</span><span data-arckhe-meter-pct>0%</span></div>
+          <div class="arckhe-bar"><div class="arckhe-bar__fill" data-arckhe-meter-fill></div></div>
         </div>
       </div>
       <div class="divide-y divide-dark-600">''')

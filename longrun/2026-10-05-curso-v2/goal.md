@@ -14,7 +14,7 @@ Curso v2 "Mods do Claude Code — o curso técnico" publicado em https://linnoff
 **Regressão**
 - [ ] `context/corpos/modulo-1-1.html` sem mudança depois do lote (modelo congelado): `git diff --stat <commit-modelo> -- context/corpos/modulo-1-1.html` → vazio
 **Limite**
-- [ ] nada editado em ~/projetos/arckhe-inema-mods nem ~/projetos/claude-mods-starter-kit (`git -C … status --short` igual ao início)
+- [ ] nada editado em ~/projetos/arckhe-arckhe-mods nem ~/projetos/claude-mods-starter-kit (`git -C … status --short` igual ao início)
 - [ ] portal: só as linhas do curso (courses.ts, Portal.tsx trilha Claude Code, courses.data.json)
 
 **Teste rápido por ciclo**: `LINT_SEM_LINKS=1 python3 scripts/lint.py <arquivo>`

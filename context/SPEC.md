@@ -14,7 +14,7 @@ Skill de formato: `~/.claude/skills/formato-curso-v2/` (erros críticos #1–#31
 1. Referência oficial (vem com o Claude Code): `/tmp/claude-1000/bundled-skills/2.1.289/4a690ea2f793d25136db54dac3d94b2a/plugin-authoring/reference.md` (182 linhas) e `.../plugin-authoring/examples/{band.tsx,band-state.d.ts,pane.tsx,pane-state.d.ts,tool-call.ts}`.
 2. Tipos (20 422 linhas — use grep): `.../plugin-authoring/types/claude-code.d.ts`.
 3. Kit da Prompt Advisers (MIT, **dar crédito**): `~/projetos/claude-mods-starter-kit` — 10 plugins em `plugins/`, `templates/starter-mod/`, `scripts/{check.sh,try.sh,manage.sh}`, `prompts/`, `.claude-plugin/marketplace.json`.
-4. Kit ARCKHÉ AI: `~/projetos/inema-mods` — 18 mods em `mods/`, `docs/COMO-FAZER-UM-MOD.md` (estrutura, verificação e **23 pegadinhas** — copiar o sentido, citar a fonte), `scripts/checar-mod.sh`, modelo `mods/recibo-sessao/`.
+4. Kit ARCKHÉ AI: `~/projetos/arckhe-mods` — 18 mods em `mods/`, `docs/COMO-FAZER-UM-MOD.md` (estrutura, verificação e **23 pegadinhas** — copiar o sentido, citar a fonte), `scripts/checar-mod.sh`, modelo `mods/recibo-sessao/`.
 
 ## Público e tom
 
@@ -27,7 +27,7 @@ Skill de formato: `~/.claude/skills/formato-curso-v2/` (erros críticos #1–#31
 ## Forma do código (congelado)
 
 - **Primeiro mod (T1)**: a forma do kit, `hooks/starter.mjs` com `export function register(on) {…}` — sem compilação, sem tipos.
-- **A partir da T2**: a forma tipada dos exemplos oficiais e do inema-mods: `hooks/register.tsx` (ou `.ts`) com `import type { Register } from 'claude-code'` e `export const register: Register = (on, options) => {…}`; JSX com `h` como fábrica; tipos de estado em `types/index.d.ts` apontado por `"types"` no `plugin.json`.
+- **A partir da T2**: a forma tipada dos exemplos oficiais e do arckhe-mods: `hooks/register.tsx` (ou `.ts`) com `import type { Register } from 'claude-code'` e `export const register: Register = (on, options) => {…}`; JSX com `h` como fábrica; tipos de estado em `types/index.d.ts` apontado por `"types"` no `plugin.json`.
 - Toda função que recebe `$` é declarada no topo do arquivo (pegadinha 1).
 
 ## Vocabulário fixo (um nome por conceito)
@@ -50,7 +50,7 @@ Tier B = da referência oficial ou da documentação dos kits (mostrar o comando
 |---|---|---|---|
 | `claude --version` | — | A | `2.1.289 (Claude Code)` |
 | `git clone https://github.com/inematds/claude-mods-starter-kit` · `cd claude-mods-starter-kit` | README do kit | — | — |
-| `git clone https://github.com/inematds/inema-mods` · `cd inema-mods` | README inema-mods | — | — |
+| `git clone https://github.com/inematds/inema-mods` · `cd arckhe-mods` | README arckhe-mods | — | — |
 | `claude plugin validate templates/starter-mod` | kit | A | bloco VALIDATE |
 | `claude plugin test templates/starter-mod` | kit | A | bloco TEST |
 | `claude plugin validate <pasta-do-mod>` · `claude plugin test <pasta-do-mod>` | reference.md | A | `✔ Validation passed` · `N pass` / `0 fail` |
@@ -58,8 +58,8 @@ Tier B = da referência oficial ou da documentação dos kits (mostrar o comando
 | `bash scripts/try.sh terminal-pet` | kit START-HERE | B | abre uma sessão temporária só com o mod |
 | `bash scripts/manage.sh install user all` · `bash scripts/manage.sh disable user all` | kit | B | — |
 | `claude -p "/readcount" --plugin-dir templates/starter-mod` | kit | A | `read-counter-example: Successful reads observed: 0` |
-| `claude -p "/recibo" --plugin-dir mods/recibo-sessao` | inema-mods | A | `recibo-sessao: Nesta sessão: nenhum arquivo criado ou alterado.` |
-| `TSC=<caminho do tsc> scripts/checar-mod.sh mods/recibo-sessao` | inema-mods | A | bloco CHECAR |
+| `claude -p "/recibo" --plugin-dir mods/recibo-sessao` | arckhe-mods | A | `recibo-sessao: Nesta sessão: nenhum arquivo criado ou alterado.` |
+| `TSC=<caminho do tsc> scripts/checar-mod.sh mods/recibo-sessao` | arckhe-mods | A | bloco CHECAR |
 | `claude --plugin-dir <pasta>` (repita a flag para vários) | reference.md | B | carrega só nesta sessão; pasta vigiada (hot-reload) |
 | `CLAUDE_CODE_PLUGIN_DIRS=<caminho absoluto>` | reference.md | B | igual ao `--plugin-dir`, para desktop/SDK |
 | `CLAUDE_CODE_PLUGIN_DIR_WATCH=1` | reference.md | B | vigia também sessões headless longas |
@@ -113,7 +113,7 @@ TABELA DO KIT (validate + test por plugin, 2.1.289): auto-handoff 15/0 · change
 - `templates/starter-mod/.claude-plugin/plugin.json` (`name: read-counter-example`).
 - `.claude-plugin/marketplace.json` do kit (`name: claude-mods-kit`, `plugins[].source: ./plugins/<nome>`).
 - `examples/band.tsx` e `examples/pane.tsx` da referência oficial (trechos).
-- `inema-mods/mods/recibo-sessao/` (register.tsx, types, tests/mundo.ts) e `mods/freio-de-mao`, `mods/vigia-api`, `mods/guarda-colisao`, `mods/roteador-subagente` para os exemplos de controle (trechos curtos, sempre com o caminho).
+- `arckhe-mods/mods/recibo-sessao/` (register.tsx, types, tests/mundo.ts) e `mods/freio-de-mao`, `mods/vigia-api`, `mods/guarda-colisao`, `mods/roteador-subagente` para os exemplos de controle (trechos curtos, sempre com o caminho).
 
 ### Nomes de API
 
@@ -250,4 +250,4 @@ Um mod próprio do Rafa: comando `/x` + faixa ou painel + estado em `$.state` + 
 ## Próximos passos (4.4 tópico 6, e landing)
 
 - Curso básico de mods (v6) — "em breve" (sem link até existir).
-- `https://inematds.github.io/cchooks/` (hooks clássicos), `https://inematds.github.io/makeclaudex/` (plugins de produção), `https://inematds.github.io/curso-agent-runtime/` (trilha 4: guarda e painel), repos `https://github.com/inematds/inema-mods` e `https://github.com/inematds/claude-mods-starter-kit`.
+- `https://linnoff88-dev.github.io/arckhe-cchooks/` (hooks clássicos), `https://linnoff88-dev.github.io/arckhe-makeclaudex/` (plugins de produção), `https://linnoff88-dev.github.io/arckhe-curso-agent-runtime/` (trilha 4: guarda e painel), repos `https://github.com/inematds/inema-mods` e `https://github.com/inematds/claude-mods-starter-kit`.
